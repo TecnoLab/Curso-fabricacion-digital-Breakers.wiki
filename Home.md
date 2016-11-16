@@ -1,0 +1,9 @@
+El curso está compuesto por 10 sesiones de 4 horas
+
+# Sesión 1: Kick-off
+* Presentación (20m)
+* Actividad 1: Creación de los nombres
+* Actividad 2: Bolis 3D
+* Descanso: 30min
+* Actividad 3: Icosaedro
+* Actividad 4: Domo de 1.90 de altura
