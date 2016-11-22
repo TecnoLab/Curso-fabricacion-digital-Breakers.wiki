@@ -13,6 +13,16 @@ El curso está compuesto por 10 sesiones de 4 horas
 * Actividad 1: Calcando dibujos
 * Actividad 2: Camisetas personalizadas
 
+# Sesión 3: Diseño en 2D
+TODO
+
+# Sesión 4:
+# Sesión 5:
+# Sesión 6:
+# Sesión 7:
+# Sesión 8:
+# Sesión 9:
+# Sesión 10:
 
 # Curso Breakers 1
 * Fecha comienzo: Lunes, 21-Nov-2016
