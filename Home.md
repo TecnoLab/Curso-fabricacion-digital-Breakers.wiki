@@ -18,4 +18,4 @@ El curso está compuesto por 10 sesiones de 4 horas
 * Fecha comienzo: Lunes, 21-Nov-2016
 * Apuntados: 9
 * Album de fotos
-** Sesion 1: 
+  * Sesion 1: 
