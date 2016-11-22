@@ -8,7 +8,7 @@ El curso está compuesto por 10 sesiones de 4 horas
 
 ## Sesión 1: Kick-off
 * Presentación (20min)
-* Actividad 1: Creación de los nombres
+* Actividad 1: Creación de las acreditaciones
 * Actividad 2: Bolis 3D
 * Descanso: 30min
 * Actividad 3: Icosaedro
