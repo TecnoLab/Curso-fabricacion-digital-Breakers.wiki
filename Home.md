@@ -8,7 +8,7 @@ El curso está compuesto por 10 sesiones de 4 horas
 * Actividad 3: Icosaedro
 * Actividad 4: Domo de 1.90 de altura
 
-# Sesión 2: Diseño en 3D
+# Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
 * Actividad 1: Calcando dibujos
 * Actividad 2: Camisetas personalizadas
