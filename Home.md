@@ -1,3 +1,5 @@
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto.jpg)
+
 # Curso Breakers 1
 * Fecha comienzo: Lunes, 21-Nov-2016
 * Asistentes: 9
