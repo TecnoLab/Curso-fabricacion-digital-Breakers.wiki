@@ -13,3 +13,9 @@ El curso está compuesto por 10 sesiones de 4 horas
 * Actividad 1: Calcando dibujos
 * Actividad 2: Camisetas personalizadas
 
+
+# Curso Breakers 1
+* Fecha comienzo: Lunes, 21-Nov-2016
+* Apuntados: 9
+* Album de fotos
+** Sesion 1: 
