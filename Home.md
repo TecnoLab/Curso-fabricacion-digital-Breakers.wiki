@@ -5,6 +5,7 @@
 ## Ficha
 * **Fecha comienzo**: Lunes, 21-Nov-2016
 * **Apuntados al curso**: 9
+* **Formadores**: Daniel Cañaveral y [Juan González](https://github.com/Obijuan) (Obijuan)
 
 ## Fotos
 * **Album de fotos**
