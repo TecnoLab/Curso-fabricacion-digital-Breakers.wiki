@@ -13,9 +13,9 @@
 
 ## Máquinas y Equipos
 
-|  Foto   | Descripción |
-|---------|-------------|
-| 
+|  Foto   | Cantidad | Descripción |
+|---------|-------------|------------|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-ordenadores.jpg|width=300px]]  | 8 | Ordenadores de mesa. Marca: HP. Intel Core 2 duo. 4GB de RAM. 250GB disco duro. Sistema operativo: **Ubuntu GNU/Linux 16.04**  |  
 
 ### Ordenadores
 
