@@ -20,12 +20,6 @@
 
 ### Ordenadores
 
-* Ordenadores de mesa
-  * Cantidad: 8
-  * Marca: HP
-  * Características: Intel core 2 duo. 4GB RAM. 250GB disco duro.
-  * Sistema operativo: **Ubuntu GNU/Linux 16.04**
-
 * 5 ordenadores portátiles. Marca Lenovo
 
 El curso está compuesto por 10 sesiones de 4 horas
