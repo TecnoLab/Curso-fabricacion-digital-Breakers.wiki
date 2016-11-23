@@ -1,11 +1,27 @@
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto.jpg)
 
 # Curso Breakers 1
+
+## Ficha
 * Fecha comienzo: Lunes, 21-Nov-2016
 * Apuntados al curso: 9
+
+## Fotos
 * Album de fotos
   * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
   * [Sesión 2](https://goo.gl/photos/GDPnvvwpv8DWNuAn7)
+
+## Equipos
+
+### Ordenadores
+
+* Ordenadores
+  * Cantidad: 8
+  * Marca: HP
+  * Características: Intel core 2 duo. 4GB RAM. 250GB disco duro.
+  * Sistema operativo: **Ubuntu GNU/Linux 16.04**
+
+* 5 ordenadores portátiles. Marca Lenovo
 
 El curso está compuesto por 10 sesiones de 4 horas
 
