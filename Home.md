@@ -11,7 +11,11 @@
   * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
   * [Sesión 2](https://goo.gl/photos/GDPnvvwpv8DWNuAn7)
 
-## Equipos
+## Máquinas y Equipos
+
+|  Foto   | Descripción |
+|---------|-------------|
+| 
 
 ### Ordenadores
 
