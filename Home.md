@@ -2,9 +2,10 @@
 
 # Curso Breakers 1
 * Fecha comienzo: Lunes, 21-Nov-2016
-* Asistentes: 9
+* Apuntados al curso: 9
 * Album de fotos
-  * [Sesion 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
+  * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
+  * [Sesión 2]()
 
 El curso está compuesto por 10 sesiones de 4 horas
 
