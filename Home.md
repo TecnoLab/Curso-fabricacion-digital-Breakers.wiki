@@ -65,9 +65,12 @@ Actividad 3: Camisetas
 
 
 ## Sesión 3: Diseño en 2D
-TODO
+Más prácticas con Inkscape
+Paso de inkscape a Freecad. Extrusión desde FreeCAD
 
-## Sesión 4:
+## Sesión 4: Diseño 3D
+FreeCAD: operaciones booleanas. Creación de llaveros simples
+
 ## Sesión 5:
 ## Sesión 6:
 ## Sesión 7:
