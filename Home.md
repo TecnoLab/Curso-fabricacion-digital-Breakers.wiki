@@ -34,6 +34,7 @@
 |---------|-------------|------------|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-ordenadores.jpg|width=400px]]  | 8 | **Ordenadores de mesa**. Marca: HP. Intel Core 2 duo. 4GB de RAM. 250GB disco duro. Sistema operativo: **Ubuntu GNU/Linux 16.04**  |  
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-portatiles.jpg|width=400px]] | 5 | **Ordenadores portátiles**. Marca: IBM Thinkpad. Intel Core Duo 2. 2GB RAM. 80GB disco duro. Sistema operativo: **Ubuntu GNU/Linux 16.04** |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-witbox.jpg|width=400px]] | 1 | **Impresora 3D**. Marca: BQ Witbox I. Nozzle 0.4. PLA 1.75mm. Cama fría
 
 ## Sesión 1: Kick-off
 * Presentación (20min)
