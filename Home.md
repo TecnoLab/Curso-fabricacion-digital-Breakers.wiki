@@ -14,6 +14,12 @@
   * [Sesión 2](https://goo.gl/photos/GDPnvvwpv8DWNuAn7)
   * [Sesión 3](https://goo.gl/photos/CD9GFbYonKFTfP5Y7)
   * [Sesión 4](https://goo.gl/photos/xEQLUFA4un7AcBio7)
+  * Sesión 5
+  * Sesión 6
+  * Sesión 7
+  * Sesión 8
+  * Sesión 9
+  * Sesión 10
 
 ## Máquinas y Equipos
 
