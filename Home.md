@@ -7,11 +7,10 @@
 * **Apuntados al curso**: 9
 * **Formadores**: Daniel Cañaveral y [Juan González](https://github.com/Obijuan) (Obijuan)
 * **Duración**: 40h, dividido en 10 sesiones de 4 horas
-* **Lugar**: [Tecnolab](http://tecnolab.larueca.info/). C/ Betancunia 4. Madrid
+* **Lugar**: [Tecnolab](http://tecnolab.larueca.info/). C/ Betancunia 4, Local. 28017 Madrid
 
 TODO:
 FOTO Tecnolab
-Dirección completa
 
 ## Fotos
 * **Album de fotos**
