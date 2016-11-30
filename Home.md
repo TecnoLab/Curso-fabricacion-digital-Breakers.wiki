@@ -92,7 +92,14 @@ Paso de inkscape a Freecad. Extrusión desde FreeCAD
 ## Sesión 4: Diseño 3D
 FreeCAD: operaciones booleanas. Creación de llaveros simples
 
-## Sesión 5:
+## Sesión 5: Diseño 3D
+
+Propuesta: (De Areeb): 
+
+  https://www.loveoyloquiero.es/producto/calzador-de-medias-y-calcetines-sin-esfuerzo/
+
+  https://youtu.be/9GFOqlAmJUc
+
 ## Sesión 6:
 ## Sesión 7:
 ## Sesión 8:
