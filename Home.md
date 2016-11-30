@@ -105,10 +105,10 @@ Reto: (De Areeb):
 
   https://youtu.be/9GFOqlAmJUc
 
-## Sesión 6:
-## Sesión 7:
-## Sesión 8:
-## Sesión 9:
-## Sesión 10:
+## Sesión 6: Electrónica I
+## Sesión 7: Visita
+## Sesión 8: Proyectos
+## Sesión 9: Proyectos
+## Sesión 10: Proyectos
 
 
