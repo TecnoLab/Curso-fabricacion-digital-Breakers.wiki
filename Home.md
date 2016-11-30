@@ -94,7 +94,12 @@ FreeCAD: operaciones booleanas. Creación de llaveros simples
 
 ## Sesión 5: Diseño 3D
 
-Propuesta: (De Areeb): 
+Diseño por Bocetos
+Llaveros
+Propuesta: Hacer su perfil para una moneda
+Propuesta: Calcar su mano
+
+Reto: (De Areeb): 
 
   https://www.loveoyloquiero.es/producto/calzador-de-medias-y-calcetines-sin-esfuerzo/
 
