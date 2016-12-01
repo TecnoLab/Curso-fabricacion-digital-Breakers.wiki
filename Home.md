@@ -139,4 +139,19 @@ Reto: (De Areeb):
 ## Sesión 9: Proyectos
 ## Sesión 10: Proyectos
 
+# Descargas
+
+## Sesión 1: Kick-off
+
+| Fichero | Descripción
+|---------|------------|
+| Fichero1 | Descripción |
+
+# Licencia
+
+TODO
+
+# Enlaces
+
+TODO
 
