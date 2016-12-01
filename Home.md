@@ -45,7 +45,7 @@ TODO:
 ## Software
 Utilizaremos [software libre](https://es.wikipedia.org/wiki/Software_libre). Esto nos permite dar **autonomía** a las personas, para que sean **autosuficientes**, y no generar dependencias. Cualquier persona, en cualquier parte del mundo, con cualquier equipo, podrá utilizar estas mismas herramientas
 
-Las *aplicaciones* que usaremos son:
+Las **aplicaciones** que usaremos son:
 
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/logos-software-libre.png|width=200px]] | **Sistema Operativo**: [Ubuntu GNU/Linux](https://es.wikipedia.org/wiki/Ubuntu) (16.04)
 |----------|-----------|
