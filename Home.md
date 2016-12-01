@@ -80,6 +80,9 @@ Cada asistente crea su **propia acreditación**, a partir de unas plantillas pro
 
 Cada plantilla de la acreditación contiene un **QR único**. En él hemos puesto la dirección web de algún proyecto interesante, relacionado con el mundo maker, para que ellos investiguen: reprap, clonewars, github, thingiverse...
 
+La plantilla facilitada es esta:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-plantilla.png)
 
 ## Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
