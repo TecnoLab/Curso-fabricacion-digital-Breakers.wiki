@@ -69,7 +69,7 @@ Las **aplicaciones** que usaremos son:
 
 ### Presentación
 
-![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Sesion-1-2.jpg)
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Sesion-1-2.jpg|width=400px]]
 
 **Actividad** de **20 minutos**, donde todos los asistentes al curso de **presentan**, y nos cuentan **qué máquina** les gustaría construir, real o ficticia. Se cuentan los objetivos del curso y el contenido
 
