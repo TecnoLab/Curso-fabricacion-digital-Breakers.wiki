@@ -47,7 +47,9 @@ Utilizaremos [software libre](https://es.wikipedia.org/wiki/Software_libre). Est
 
 Las aplicaciones que usaremos son:
 
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/logos-software-libre.png|width=400px]] | **Sistema Operativo**: [Ubuntu GNU/Linux](https://es.wikipedia.org/wiki/Ubuntu) (16.04)
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/logos-software-libre.png|width=300px]] | **Sistema Operativo**: [Ubuntu GNU/Linux](https://es.wikipedia.org/wiki/Ubuntu) (16.04)
+|----------|-----------|
+
 
 * **Dibujo 2D, vectorial**: [Inkscape](https://inkscape.org/es/)
 * **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES)
