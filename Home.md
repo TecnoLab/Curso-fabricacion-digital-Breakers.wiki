@@ -37,6 +37,11 @@
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-witbox.jpg|width=400px]] | 1 | **Impresora 3D**. Marca: BQ Witbox I. Nozzle 0.4. PLA 1.75mm. Cama fría
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-Prusa-i3.jpg|width=400px]] | 1 | **Impresora 3D**. Prusa i3. Marca: [Kit de Tecnofactorum](http://www.tecnofactorum.com/), ensamblado en el Tecnolab. Nozzle 0.5. PLA/ABS 3mm
 
+TODO:
+1 portatil W10
+1 ordenador W10
+2 pantallas planas grandes (pulgadas?)
+
 ## Software
 TODO
 Sólo software libre: Inkscape, Freecad, Cura, Ubuntu GNU/Linux
