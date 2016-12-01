@@ -51,9 +51,9 @@ Las **aplicaciones** que usaremos son:
 
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/logos-software-libre.png|width=200px]] | **Sistema Operativo**: [Ubuntu GNU/Linux](https://es.wikipedia.org/wiki/Ubuntu) (16.04)
 |----------|-----------|
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/inkscape_logo.png|width=200px]]  | **Dibujo 2D, vectorial**: [Inkscape](https://inkscape.org/es/)
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/freecad-logo.png|width=200px]]  | **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES)
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/cura-logo.png|width=200px]]  | **Laminador para impresión 3D**: [Cura](https://ultimaker.com/en/products/cura-software)
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/inkscape_logo.png|width=200px]]  | **Dibujo 2D, vectorial**: [Inkscape](https://inkscape.org/es/) (0.91)
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/freecad-logo.png|width=200px]]  | **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES) (0.16)
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/cura-logo.png|width=200px]]  | **Laminador para impresión 3D**: [Cura](https://ultimaker.com/en/products/cura-software) (2.3.1)
 
 ## Sesión 1: Kick-off
 
