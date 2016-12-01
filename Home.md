@@ -57,7 +57,7 @@ Las **aplicaciones** que usaremos son:
 
 ## Ficheros fuentes
 
-Todos los **ficheros fuentes** se encuentran en el [repositorio](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers), y en la [sección de descargas de esta wiki](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki#descargas)
+Todos los **ficheros fuentes** creados para este curso se encuentran en el [repositorio](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers), y en la [sección de descargas de esta wiki](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki#descargas)
 
 ## Sesión 1: Kick-off
 
