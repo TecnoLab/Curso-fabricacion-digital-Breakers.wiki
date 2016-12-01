@@ -57,6 +57,8 @@ Las **aplicaciones** que usaremos son:
 
 ## Sesión 1: Kick-off
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Sesion-1-1.jpg)
+
 ### Contenido
 * Presentación (20min)
 * Actividad 1: Creación de las acreditaciones
