@@ -74,6 +74,7 @@ Las **aplicaciones** que usaremos son:
 ### Actividad 1: Creación de las acreditaciones
 Cada asistente crea su **propia acreditación**, a partir de unas plantillas proporcionadas, en **inkscape**. La idea original era cortarlas y grabarlas por láser, pero como al empezar el curso todavía no ha llegado la cortadora láser, se ha propuesto que **ellos hagan de cortadora**. Modifican la plantilla con inkscape, la imprimen en papel y la pegan sobre un trozo de cartón.  El objetivo es que tengan una primera toma de contacto rápida con el inkscape
 
+Cada plantilla de la acreditación contiene un **QR único**. En él hemos puesto la dirección web de algún proyecto interesante, relacionado con el mundo maker, para que ellos investiguen: reprap, clonewars, github, thingiverse...
 
 
 ## Sesión 2: Diseño en 2D
