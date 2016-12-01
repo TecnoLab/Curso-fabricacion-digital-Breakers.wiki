@@ -45,15 +45,13 @@ TODO:
 ## Software
 Utilizaremos [software libre](https://es.wikipedia.org/wiki/Software_libre). Esto nos permite dar **autonomía** a las personas, para que sean **autosuficientes**, y no generar dependencias. Cualquier persona, en cualquier parte del mundo, con cualquier equipo, podrá utilizar estas mismas herramientas
 
-Las aplicaciones que usaremos son:
+Las *aplicaciones* que usaremos son:
 
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/logos-software-libre.png|width=200px]] | **Sistema Operativo**: [Ubuntu GNU/Linux](https://es.wikipedia.org/wiki/Ubuntu) (16.04)
 |----------|-----------|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/inkscape_logo.png|width=200px]]  | **Dibujo 2D, vectorial**: [Inkscape](https://inkscape.org/es/)
-
-
-* **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES)
-* **Laminador para impresión 3D**: [Cura](https://ultimaker.com/en/products/cura-software)
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/freecad-logo.png|width=200px]]  | **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES)
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/cura-logo.png|width=200px]]  | **Laminador para impresión 3D**: [Cura](https://ultimaker.com/en/products/cura-software)
 
 ## Sesión 1: Kick-off
 * Presentación (20min)
