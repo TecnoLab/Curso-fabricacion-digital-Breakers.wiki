@@ -66,7 +66,10 @@ Las **aplicaciones** que usaremos son:
 * Actividad 4: Domo de 1.90 de altura
 
 ### Presentación
-Actividad de 20 minutos, donde todos los asistentes al curso de presentan, y nos cuentan qué máquina les gustaría construir, real o ficticia. Se cuentan los objetivos del curso y el contenido
+**Actividad** de 20 minutos, donde todos los asistentes al curso de **presentan**, y nos cuentan **qué máquina** les gustaría construir, real o ficticia. Se cuentan los objetivos del curso y el contenido
+
+### Actividad 1: Creación de las acreditaciones
+TODO
 
 ## Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
