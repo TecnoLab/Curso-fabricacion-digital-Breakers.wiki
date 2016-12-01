@@ -54,12 +54,17 @@ Las **aplicaciones** que usaremos son:
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/cura-logo.png|width=200px]]  | **Laminador para impresión 3D**: [Cura](https://ultimaker.com/en/products/cura-software)
 
 ## Sesión 1: Kick-off
+
+### Contenido
 * Presentación (20min)
 * Actividad 1: Creación de las acreditaciones
 * Actividad 2: Bolis 3D
 * Descanso: 30min
 * Actividad 3: Icosaedro
 * Actividad 4: Domo de 1.90 de altura
+
+### Presentación
+TODO
 
 ## Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
