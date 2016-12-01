@@ -38,6 +38,7 @@
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-portatiles.jpg|width=400px]] | 5 | **Ordenadores portátiles**. Marca: IBM Thinkpad. Intel Core Duo 2. 2GB RAM. 80GB disco duro. Sistema operativo: **Ubuntu GNU/Linux 16.04** |
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-servidor-W10.jpg|width=400px]] | 1 | **Ordenador de mesa**. Marca: Hyper. Inter i7. 3.60GHz. 16GB RAM. Sistema Operativo: **Windows 10**
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-portatil-W10.jpg|width=400px]] | 1 | **Ordenador Portátil**. Marca: Asus X554L. Intel Core i5 2.7GHz. 4GB RAM. Sistema Operativo: **Windows 10**
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-pantallas.jpg|width=400px]] | 2 | **Pantallas de 48''**. Marca: Samsung, inalámbricas
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-witbox.jpg|width=400px]] | 1 | **Impresora 3D**. Marca: BQ Witbox I. Nozzle 0.4. PLA 1.75mm. Cama fría
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-Prusa-i3.jpg|width=400px]] | 1 | **Impresora 3D**. Prusa i3. Marca: [Kit de Tecnofactorum](http://www.tecnofactorum.com/), ensamblado en el Tecnolab. Nozzle 0.5. PLA/ABS 3mm
 
