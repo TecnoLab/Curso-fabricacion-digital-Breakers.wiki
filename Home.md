@@ -88,6 +88,12 @@ La **plantilla** facilitada es esta:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-plantilla.png)
 
+Los diseños de los Breakers:
+
+|   |  |
+|---|---|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-1.png|width=100px]] | hola
+
 ## Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
 * Actividad 1: Calcando dibujos
