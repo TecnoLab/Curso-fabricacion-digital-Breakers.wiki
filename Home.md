@@ -150,7 +150,15 @@ Reto: (De Areeb):
 
   https://youtu.be/9GFOqlAmJUc
 
-## Sesión 6: Electrónica I
+## Sesión 6: Electrónica
+
+* Polímetro
+* Pelacables
+* Actividad: Conectar un cable USB a la tira de leds
+* Actividad: Soldadura
+* Actividad: Caja de luz
+* Actividad: Diseño de linterna USB
+
 ## Sesión 7: Visita
 ## Sesión 8: Proyectos
 ## Sesión 9: Proyectos
