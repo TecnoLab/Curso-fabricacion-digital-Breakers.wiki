@@ -24,7 +24,7 @@
   * [Sesión 3](https://goo.gl/photos/CD9GFbYonKFTfP5Y7)
   * [Sesión 4](https://goo.gl/photos/xEQLUFA4un7AcBio7)
   * [Sesión 5](https://goo.gl/photos/v7Tk1pzd3nKMY7yo8)
-  * Sesión 6
+  * [Sesión 6](https://goo.gl/photos/Npmxrr7PuLCxQggR9)
   * Sesión 7
   * Sesión 8
   * Sesión 9
