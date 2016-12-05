@@ -82,11 +82,11 @@ El objetivo de la sesión 1 es mostrar de manera práctica lo que se puede hacer
 ### Actividad 1: Creación de las acreditaciones
 Cada asistente crea su **propia acreditación**, a partir de unas plantillas proporcionadas, en **inkscape**. La idea original era cortarlas y grabarlas por láser, pero como al empezar el curso todavía no ha llegado la cortadora láser, se les ha propuesto que lo corten manualmente, **emulando la cortadora** :-) . Modifican la plantilla con inkscape, la imprimen en papel y la pegan sobre un trozo de cartón.  El objetivo es que tengan una primera toma de contacto rápida con el inkscape
 
-Cada plantilla de la acreditación contiene un **QR único**. En él hemos puesto la dirección web de algún proyecto interesante, relacionado con el mundo maker, para que ellos investiguen: reprap, clonewars, github, thingiverse...
-
 La **plantilla** facilitada es esta:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-plantilla.png)
+
+Cada plantilla de la acreditación contiene un **QR único**. En él hemos puesto la dirección web de algún proyecto interesante, relacionado con el mundo maker, para que ellos investiguen: [Arduino](https://www.arduino.cc/), reprap, clonewars, github, thingiverse...
 
 Los diseños de los Breakers:
 
