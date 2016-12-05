@@ -172,6 +172,8 @@ Reto: (De Areeb):
 |---------|------------|
 | [acreditacion-plantilla.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Kick-off/acreditacion/acreditacion-plantilla.svg) | Plantilla de la acreditación, para Inkscape |
 
+TODO
+
 # Licencia
 
 TODO
