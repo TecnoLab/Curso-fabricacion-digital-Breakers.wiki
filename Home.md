@@ -86,9 +86,9 @@ La **plantilla** facilitada es esta:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-plantilla.png)
 
-Cada plantilla de la acreditación contiene un **QR único**. En él hemos puesto la dirección web de algún proyecto interesante, relacionado con el mundo maker, para que ellos investiguen: [Arduino](https://www.arduino.cc/), [CloneWars](http://www.reprap.org/wiki/Proyecto_Clone_Wars), [Reprap](http://www.reprap.org/wiki/Main_Page), [Dome Calculator](https://simplydifferently.org/Geodesic_Dome_Notes?page=3#2V/L2), [Github](https://github.com/), [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), [Instructables](http://www.instructables.com/), 
+Cada plantilla de la acreditación contiene un **QR único**. En él hemos puesto la dirección web de algún proyecto interesante, relacionado con el mundo maker, para que ellos investiguen: [Arduino](https://www.arduino.cc/), [CloneWars](http://www.reprap.org/wiki/Proyecto_Clone_Wars), [Reprap](http://www.reprap.org/wiki/Main_Page), [Dome Calculator](https://simplydifferently.org/Geodesic_Dome_Notes?page=3#2V/L2), [Github](https://github.com/), [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), [Instructables](http://www.instructables.com/), [Thingiverse](https://www.thingiverse.com/), [Youmagine](https://www.youmagine.com/)
 
-Los diseños de los Breakers:
+Algunos de los **diseños de los Breakers**:
 
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-1.png|width=100px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-5.png|width=100px]] |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-2.png|width=100px]] |
 |---|---|-----|
