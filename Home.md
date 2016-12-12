@@ -96,9 +96,9 @@ Algunos de los **diseños de los Breakers**:
 
 Como todavía no disponemos de cortadora láser, el proceso de fabricación ha sido **manual**: Se imprimen los diseños en 2D y se pegan sobre un trozo de cartón de 4mm. Por los agujero se coloca la cinta para colgársela del cuello
 
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-7.jpg|witdh=200px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-8.jpg|width=200px]]    |
-|------------------|---------|
-| hola       |   Hola
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-8.jpg|width=100px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-7.jpg|width=100px]] |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-2.png|width=100px]] |
+|---|---|-----|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-3.png|width=100px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-obijuan.png|width=100px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-daniel.png|width=100px]]  |
 
 ## Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
