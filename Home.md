@@ -88,7 +88,7 @@ La **plantilla** facilitada es esta:
 
 Cada plantilla de la acreditación contiene un **QR único**. En él hemos puesto la dirección web de algún proyecto interesante, relacionado con el mundo maker, para que ellos investiguen: [Arduino](https://www.arduino.cc/), [CloneWars](http://www.reprap.org/wiki/Proyecto_Clone_Wars), [Reprap](http://www.reprap.org/wiki/Main_Page), [Dome Calculator](https://simplydifferently.org/Geodesic_Dome_Notes?page=3#2V/L2), [Github](https://github.com/), [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), [Instructables](http://www.instructables.com/), [Thingiverse](https://www.thingiverse.com/), [Youmagine](https://www.youmagine.com/)
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-11.jpg|width=300px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-11.jpg|width=400px]]
 
 Algunos de los **diseños de los Breakers**:
 
