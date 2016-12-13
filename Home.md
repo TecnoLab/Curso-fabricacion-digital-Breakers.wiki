@@ -82,6 +82,12 @@ El objetivo de la sesión 1 es mostrar de manera práctica lo que se puede hacer
 ### Actividad 1: Creación de las acreditaciones
 Cada asistente crea su **propia acreditación**, a partir de unas plantillas proporcionadas, en **inkscape**. La idea original era cortarlas y grabarlas por láser, pero como al empezar el curso todavía no ha llegado la cortadora láser, se les ha propuesto que lo corten manualmente, **emulando la cortadora** :-) . Modifican la plantilla con inkscape, la imprimen en papel y la pegan sobre un trozo de cartón.  El objetivo es que tengan una primera toma de contacto rápida con el inkscape
 
+#### Material necesario:
+
+TODO
+
+#### Diseño con inkscape
+
 La **plantilla** facilitada es esta:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-plantilla.png)
@@ -95,6 +101,8 @@ Algunos de los **diseños de los Breakers**:
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-1.png|width=100px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-5.png|width=100px]] |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-2.png|width=100px]] |
 |---|---|-----|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-3.png|width=100px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-obijuan.png|width=100px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-daniel.png|width=100px]]  |
+
+#### Fabricación de la acreditación
 
 Como todavía no disponemos de cortadora láser, el proceso de fabricación ha sido **manual**: Se imprimen los diseños en 2D y se pegan sobre un trozo de cartón de 4mm. Por los agujero se coloca la cinta para colgársela del cuello
 
