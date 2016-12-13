@@ -88,7 +88,7 @@ TODO
 
 #### Diseño con inkscape
 
-La **plantilla** facilitada es esta:
+La [plantilla facilitada](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Kick-off/acreditacion/acreditacion-plantilla.svg) es esta:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-plantilla.png)
 
