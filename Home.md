@@ -108,7 +108,7 @@ Como todavía no disponemos de cortadora láser, el proceso de fabricación ha s
 
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-8.jpg|width=200px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-7.jpg|width=200px]] |
 |---|---|
-| fff | gggg | 
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-11.jpg|width=200px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-10.jpg|width=200px]] | 
 
 ## Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
