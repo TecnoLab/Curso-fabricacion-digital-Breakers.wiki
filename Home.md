@@ -87,6 +87,10 @@ Cada asistente crea su **propia acreditación**, a partir de unas plantillas pro
 
 #### Material necesario:
 
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenador con Inkscape instalado  |
+|-------------------------------------|-----------------------------------|
+|hola                                 | hola                              |
+
 * Ordenadores con inkscape instalado
 * Impresora 2D
 * Tijeras
