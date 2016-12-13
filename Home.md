@@ -84,7 +84,11 @@ Cada asistente crea su **propia acreditación**, a partir de unas plantillas pro
 
 #### Material necesario:
 
-TODO
+* Ordenadores con inkscape instalado
+* Impresora 2D
+* Tijeras
+* Cuters
+* Cajas de cartón (de 4mm de grosor)
 
 #### Diseño con inkscape
 
