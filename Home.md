@@ -41,8 +41,9 @@ Relación de máquinas y equipos disponibles en el **Fablab Tecnolab** de La Rue
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-servidor-W10.jpg|width=400px]] | 1 | **Ordenador de mesa**. Marca: Hyper. Inter i7. 3.60GHz. 16GB RAM. Sistema Operativo: **Windows 10**
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-portatil-W10.jpg|width=400px]] | 1 | **Ordenador Portátil**. Marca: Asus X554L. Intel Core i5 2.7GHz. 4GB RAM. Sistema Operativo: **Windows 10**
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-pantallas.jpg|width=400px]] | 2 | **Pantallas de 48''**. Marca: Samsung, inalámbricas
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-witbox.jpg|width=400px]] | 1 | **Impresora 3D**. Marca: BQ Witbox I. Nozzle 0.4. PLA 1.75mm. Cama fría
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-witbox.jpg|width=400px]] | 1 | **Impresora 3D**. Modelo: BQ Witbox I. Nozzle 0.4. PLA 1.75mm. Cama fría
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-Prusa-i3.jpg|width=400px]] | 1 | **Impresora 3D**. Prusa i3. Marca: [Kit de Tecnofactorum](http://www.tecnofactorum.com/), ensamblado en el Tecnolab. Nozzle 0.5. PLA/ABS 3mm
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg|width=400px]]   | 1  | **Impresora Láser**. Modelo: [HP Laserjet-P2055dn](http://h20564.www2.hp.com/hpsc/swd/public/readIndex?sp4ts.oid=3662059). Blanco y negro
 
 ## Software
 Utilizaremos [software libre](https://es.wikipedia.org/wiki/Software_libre). Esto nos permite dar **autonomía** a las personas, para que sean **autosuficientes**, y no generar dependencias. Cualquier persona, en cualquier parte del mundo, con cualquier equipo, podrá utilizar estas mismas herramientas
