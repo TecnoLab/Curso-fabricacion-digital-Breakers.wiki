@@ -17,8 +17,8 @@
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=500px]]
 
 
-## Fotos
-* **Album de fotos**
+## Albumes de fotos
+
   * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
   * [Sesión 2](https://goo.gl/photos/GDPnvvwpv8DWNuAn7)
   * [Sesión 3](https://goo.gl/photos/CD9GFbYonKFTfP5Y7)
