@@ -115,7 +115,7 @@ Algunos de los **diseños de los Breakers**:
 
 #### Fabricación de la acreditación
 
-Como todavía no disponemos de cortadora láser, el proceso de fabricación ha sido **manual**: Se imprimen los diseños en 2D y se pegan sobre un trozo de cartón de 4mm. Por los agujero se coloca la cinta para colgársela del cuello
+Como todavía no disponemos de cortadora láser, el proceso de fabricación ha sido **manual**: Se imprimen los diseños 2D en **papel** y se pegan sobre un trozo de **cartón de 4mm**, usando el **pegamento en barra**. Se hacen un par de agujeros para pasar las **cintas** y poder colgarse la acreditación al cuello.
 
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-8.jpg|width=200px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-7.jpg|width=200px]] |
 |---|---|
