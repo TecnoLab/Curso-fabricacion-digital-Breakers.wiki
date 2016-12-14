@@ -93,10 +93,8 @@ Cada asistente crea su **propia acreditación**, a partir de unas plantillas pro
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg|width=200px]] | Impresora 2D                      |
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/tijeras.jpg|width=200px]] | Tijeras      |
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cuter.jpg|width=200px]]   | Cuter
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cartones.jpg|width=200px]]   | Cajas de cartón (de 4mm de grosor)
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cinta.jpg|width=200px]]
-
-* Cintas o cuerdas
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cartones.jpg|width=200px]]   | Cajas de cartón (de 4mm de grosor). Cuerpo de la acreditación
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cinta.jpg|width=200px]]  | Cintas o cuerdas para colgar las acreditaciones del cuello |
 
 #### Diseño con inkscape
 
