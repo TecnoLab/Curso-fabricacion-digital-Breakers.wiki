@@ -1,4 +1,21 @@
+# Introducción
+
+El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hacer con la **fabricación digital**, y lograr que los jóvenes se **enganchen y se motiven**. Se da una pincelada de diseño 2D, 3D, impresión 3D y se termina montando un **domo** de 3.8m de diámetro y 1.9m de altura :-)
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Sesion-1-1.jpg|width=400px]]
+
 # Contenido
+
+* Presentación
+* Actividad 1: Creación de las acreditaciones (1h)
+* Actividad 2: Bolis 3D (1h)
+* Descanso: 30min
+* Actividad 3: Icosaedro (30min)
+* Actividad 4: Domo de 1.90 de altura (1h)
+
+# Fotos
+
+ * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
 
 # Actividad 1: Creación de las acreditaciones
 Cada asistente crea su **propia acreditación**, a partir de unas plantillas proporcionadas, en **inkscape**. La idea original era cortarlas y grabarlas por láser, pero como al empezar el curso todavía no ha llegado la cortadora láser, se les ha propuesto que lo corten manualmente, **emulando la cortadora** :-) . Modifican la plantilla con inkscape, la imprimen en papel y la pegan sobre un trozo de cartón.  El objetivo es que tengan una primera toma de contacto rápida con el inkscape
@@ -38,3 +55,25 @@ Como todavía no disponemos de cortadora láser, el proceso de fabricación ha s
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-8.jpg|width=200px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-7.jpg|width=200px]] |
 |---|---|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-10.jpg|width=200px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-11.jpg|width=200px]] | 
+
+# Actividad 2
+
+
+TODO
+
+# Descargas
+
+| Fichero | Descripción
+|---------|------------|
+| [acreditacion-plantilla.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Kick-off/acreditacion/acreditacion-plantilla.svg) | Plantilla de la acreditación, para Inkscape |
+
+TODO
+
+# Licencia
+
+TODO
+
+# Enlaces
+
+TODO
+
