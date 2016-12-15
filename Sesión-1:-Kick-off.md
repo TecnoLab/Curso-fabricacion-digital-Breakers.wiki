@@ -8,7 +8,7 @@ El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hac
 
 * Presentación
 * [Actividad 1: Creación de las acreditaciones](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off#actividad-1-creaci%C3%B3n-de-las-acreditaciones) (1h)
-* Actividad 2: Bolis 3D (1h)
+* Actividad 2: Bolígrafos personalizados (1h)
 * Descanso: 30min
 * Actividad 3: Icosaedro (30min)
 * Actividad 4: Domo de 1.90 de altura (1h)
