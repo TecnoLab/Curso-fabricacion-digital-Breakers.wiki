@@ -62,25 +62,12 @@ Las **aplicaciones** que usaremos son:
 
 Todos los **ficheros fuentes** creados para este curso se encuentran en el [repositorio](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers), y en la [sección de descargas de esta wiki](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki#descargas)
 
-## Sesión 1: Kick-off
+## Contenido
 
-El objetivo de la sesión 1 es mostrar de manera práctica lo que se puede hacer con la **fabricación digital**, y lograr que los jóvenes se **enganchen y se motiven**. Se da una pincelada de diseño 2D, 3D, impresión 3D y se termina montando un **domo** de 3.8m de diámetro y 1.9m de altura :-)
+| Sesión  | Descripción  |
+|---------|--------------|
+| [Sesión 1](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off) | Kick-off |
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Sesion-1-1.jpg|width=400px]]
-
-### Contenido
-* Presentación
-* Actividad 1: Creación de las acreditaciones
-* Actividad 2: Bolis 3D
-* Descanso: 30min
-* Actividad 3: Icosaedro
-* Actividad 4: Domo de 1.90 de altura
-
-### Presentación
-
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Sesion-1-2.jpg|width=400px]]
-
-**Actividad** de **20 minutos**, donde todos los asistentes al curso de **presentan**, y nos cuentan **qué máquina** les gustaría construir, real o ficticia. Se cuentan los objetivos del curso y el contenido
 
 ## Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
