@@ -6,6 +6,7 @@
 
 ## Ficha
 * **Fecha comienzo**: Lunes, 21-Nov-2016
+* **Fecha de fin**: Lunes, 19-Dic-2016
 * **Apuntados al curso**: 9
 * **Formadores**: Daniel Cañaveral y [Juan González](https://github.com/Obijuan) (Obijuan)
 * **Duración**: 40h, dividido en 10 sesiones de 4 horas
