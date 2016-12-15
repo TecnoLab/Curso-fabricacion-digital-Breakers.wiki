@@ -68,6 +68,14 @@ Todos los **ficheros fuentes** creados para este curso se encuentran en el [repo
 |---------|--------------|
 | [Sesión 1](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off) | Kick-off |
 | Sesión 2 | Diseño en 2D |
+| Sesión 3 | Diseño en 2D |
+| Sesión 4 | Diseño en 3D |
+| Sesión 5 | Diseño en 3D |
+| Sesión 6 | Electrónica  |
+| Sesión 7 | Proyecto     |
+| Sesión 8 | Proyecto     |
+| Sesión 9 | Proyecto     |
+| Sesión 10| Excursión    |
 
 # TODO
 
