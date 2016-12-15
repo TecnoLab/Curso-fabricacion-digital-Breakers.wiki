@@ -4,7 +4,7 @@ El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hac
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Sesion-1-1.jpg|width=400px]]
 
-# Contenido
+# Contenido de la sesión
 
 * Presentación
 * Actividad 1: Creación de las acreditaciones (1h)
