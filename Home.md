@@ -62,12 +62,14 @@ Las **aplicaciones** que usaremos son:
 
 Todos los **ficheros fuentes** creados para este curso se encuentran en el [repositorio](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers), y en la [sección de descargas de esta wiki](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki#descargas)
 
-## Contenido
+## Contenido del curso
 
 | Sesión  | Descripción  |
 |---------|--------------|
 | [Sesión 1](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off) | Kick-off |
+| Sesión 2 | Diseño en 2D |
 
+# TODO
 
 ## Sesión 2: Diseño en 2D
 * Aprendizaje de Inkscape
