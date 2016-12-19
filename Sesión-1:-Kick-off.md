@@ -1,3 +1,5 @@
+Sesión inicial del curso Breakers de la Fundación Orange, impartido en el Tecnolab de La Rueca Asociación
+
 # Introducción
 
 El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hacer con la **fabricación digital**, y lograr que los jóvenes se **enganchen y se motiven**. Se da una pincelada de diseño 2D, 3D, impresión 3D y se termina montando un **domo** de 3.8m de diámetro y 1.9m de altura :-)
