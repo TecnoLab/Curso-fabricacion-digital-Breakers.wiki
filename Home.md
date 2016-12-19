@@ -29,7 +29,7 @@
   * Sesión 7
   * Sesión 8
   * Sesión 9
-  * Sesión 10
+  * [Sesión 10](https://goo.gl/photos/YNWGqF1nLn2115Kk8). Visita al [Fablab Madrid CEU](https://fablabmadridceu.com/)
 
 ## Máquinas y Equipos
 
