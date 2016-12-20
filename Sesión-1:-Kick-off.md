@@ -20,13 +20,13 @@ El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hac
  * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
 
 # Actividad 1: Creación de las acreditaciones
-Cada asistente crea su **propia acreditación**, a partir de unas plantillas proporcionadas, en **inkscape**. La idea original era cortarlas y grabarlas por láser, pero como al empezar el curso todavía no ha llegado la cortadora láser, se les ha propuesto que lo corten manualmente, **emulando la cortadora** :-) . Modifican la plantilla con inkscape, la imprimen en papel y la pegan sobre un trozo de cartón.  El objetivo es que tengan una primera toma de contacto rápida con el inkscape
+Cada asistente crea su **propia acreditación**, a partir de unas plantillas proporcionadas, en [Inkscape](https://inkscape.org/es/). La idea original era cortarlas y grabarlas por láser, pero como al empezar el curso todavía no ha llegado la cortadora láser, se les ha propuesto que lo corten manualmente, **emulando la cortadora** :-) . Modifican la plantilla con inkscape, la imprimen en papel y la pegan sobre un trozo de cartón.  El objetivo es que tengan una primera toma de contacto rápida con el inkscape
 
 ## Material necesario:
 
 |                 |              |
 |-----------------|--------------|
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenador con Inkscape instalado  |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenador con [Inkscape](https://inkscape.org/es/) instalado  |
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg|width=200px]] | Impresora 2D                      |
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/tijeras.jpg|width=200px]] | Tijeras      |
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cuter.jpg|width=200px]]   | Cuter
