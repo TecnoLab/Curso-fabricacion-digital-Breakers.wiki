@@ -67,9 +67,9 @@ En esta actividad cada participante se **personaliza su propio bolígrafo**, usa
 
 |              |            |
 |-----------------|--------------|
-| [[|width=200px]] | Ordenador con [FreeCAD 0.16](http://www.freecadweb.org) instalado  |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-2-bolis/ordenador-freecad.jpg|width=200px]] | Ordenador con [FreeCAD 0.16](http://www.freecadweb.org) instalado  |
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-Prusa-i3.jpg|width=200px]] | Impresora 3D
-|  [[|width=200px]] | Bolígrafo Bic      |
+|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-2-bolis/boli-bic.jpg|width=200px]] | Bolígrafo Bic      |
 
 ### Personalizando con FreeCAD
 TODO
