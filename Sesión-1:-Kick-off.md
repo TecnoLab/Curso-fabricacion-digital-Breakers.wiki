@@ -34,6 +34,7 @@ Cada asistente crea su **propia acreditación**, a partir de unas plantillas pro
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cinta.jpg|width=200px]]  | Cintas o cuerdas para colgar las acreditaciones del cuello |
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/pegamento_barra.jpg|width=200px]] | Pegamento en barra
 
+
 ## Diseño con inkscape
 
 La [plantilla facilitada](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Kick-off/acreditacion/acreditacion-plantilla.svg) es esta:
@@ -67,7 +68,7 @@ En esta actividad cada participante se **personaliza su propio bolígrafo**, usa
 |              |            |
 |-----------------|--------------|
 | [[|width=200px]] | Ordenador con [FreeCAD 0.16](http://www.freecadweb.org) instalado  |
-| [[|width=200px]] | Impresora 3D                      |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-Prusa-i3.jpg|width=400px]] | 1 | **Impresora 3D**
 |  [[|width=200px]] | Bolígrafo Bic      |
 
 ### Personalizando con FreeCAD
