@@ -70,6 +70,10 @@ En esta actividad cada participante se **personaliza su propio bolígrafo**, usa
 | [[|width=200px]] | Impresora 3D                      |
 |  [[|width=200px]] | Bolígrafo Bic      |
 
+### Personalizando con FreeCAD
+TODO
+
+### Fabricando el Bolígrafo
 
 TODO
 
