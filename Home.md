@@ -157,6 +157,8 @@ Reto: (De Areeb):
 | Fichero | Descripción
 |---------|------------|
 | [acreditacion-plantilla.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Kick-off/acreditacion/acreditacion-plantilla.svg) | Plantilla de la acreditación, para Inkscape |
+| [Bolígrafo personalizado](https://github.com/TecnoLab/Objetos-3D/wiki/Bol%C3%ADgrafos-personalizados#descargas) | Enlace a la wiki del boli, donde están los ficheros para su descarga
+
 
 TODO
 
