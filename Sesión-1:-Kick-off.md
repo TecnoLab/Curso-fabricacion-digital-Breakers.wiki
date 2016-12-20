@@ -60,6 +60,15 @@ Como todavía no disponemos de cortadora láser, el proceso de fabricación ha s
 
 # Actividad 2: Bolígrafos personalizados
 
+En esta actividad cada participante se **personaliza su propio bolígrafo**, usando la herramientas FreeCAD. El objetivo es que tengan un primer contacto con esta aplicación y que véan cómo **funciona una impresora 3D**. Al final del día cada uno se lleva un boli **personalizado con su nombre**
+
+## Material necesario:
+
+|              |            |
+|-----------------|--------------|
+| [[|width=200px]] | Ordenador con [FreeCAD 0.16](http://www.freecadweb.org) instalado  |
+| [[|width=200px]] | Impresora 3D                      |
+|  [[|width=200px]] | Bolígrafo Bic      |
 
 
 TODO
