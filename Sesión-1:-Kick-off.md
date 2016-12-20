@@ -76,7 +76,9 @@ Toda la información sobre la personalización del Bolígrafo está disponible e
 
 ### Fabricando el Bolígrafo
 
-TODO
+Estos son algunos de los bolígrafos personalizados, impresos:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-2-bolis/bolis-breakers.jpg)
 
 # Descargas
 
