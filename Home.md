@@ -37,8 +37,8 @@ Relación de máquinas y equipos disponibles en el **Fablab Tecnolab** de La Rue
 
 |  Foto   | Cantidad | Descripción |
 |---------|-------------|------------|
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-ordenadores.jpg|width=400px]]  | 8 | **Ordenadores de mesa**. Marca: HP. Intel Core 2 duo. 4GB de RAM. 250GB disco duro. Sistema operativo: **Ubuntu GNU/Linux 16.04**  |  
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-portatiles.jpg|width=400px]] | 5 | **Ordenadores portátiles**. Marca: IBM Thinkpad. Intel Core Duo 2. 2GB RAM. 80GB disco duro. Sistema operativo: **Ubuntu GNU/Linux 16.04** |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-ordenadores.jpg|width=400px]]  | 8 | **Ordenadores de mesa**. Modelo: HP. Intel Core 2 duo. 4GB de RAM. 250GB disco duro. Sistema operativo: **Ubuntu GNU/Linux 16.04**  |  
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-portatiles.jpg|width=400px]] | 5 | **Ordenadores portátiles**. Modelo: IBM Thinkpad T60. Intel Core Duo 2. 2GB RAM. 80GB disco duro. Sistema operativo: **Ubuntu GNU/Linux 16.04** |
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-servidor-W10.jpg|width=400px]] | 1 | **Ordenador de mesa**. Marca: Hyper. Inter i7. 3.60GHz. 16GB RAM. Sistema Operativo: **Windows 10**
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-portatil-W10.jpg|width=400px]] | 1 | **Ordenador Portátil**. Marca: Asus X554L. Intel Core i5 2.7GHz. 4GB RAM. Sistema Operativo: **Windows 10**
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-pantallas.jpg|width=400px]] | 2 | **Pantallas de 48''**. Marca: Samsung, inalámbricas
