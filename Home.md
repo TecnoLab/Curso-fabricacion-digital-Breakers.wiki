@@ -1,5 +1,10 @@
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto.jpg)
 
+# Curso Breakers 2
+* Fotos Sesión 1: Kick-off
+* Fotos sesión 2: Diseño 2D (I)
+* Fotos sesión 3: Diseño 2D (II)
+
 # Curso Breakers 1
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-breakers.jpg)
