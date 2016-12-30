@@ -12,7 +12,7 @@
 * [Programa Breakers](http://www.fundacionorange.es/fablabs/breakers/), de la **Fundación Orange**
 
 ## Albumes de fotos
-* Fotos Sesión 1: Kick-off
+* [Sesión 1: Kick-off](https://goo.gl/photos/N4fupvNoSJFCsr7e9)
 * Fotos sesión 2: Diseño 2D (I)
 * Fotos sesión 3: Diseño 2D (II)
 
