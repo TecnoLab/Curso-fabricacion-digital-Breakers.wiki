@@ -117,13 +117,19 @@ Estas son algunas fotos del montaje:
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-04.jpg|width=400px]]   | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-05.jpg|width=400px]]   |
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-06.jpg|width=400px]]   | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-07.jpg|width=400px]] |
 
-
-
 # Actividad 4: Construyendo un domo
+
+## Material necesario
+
+TODO
+
+## Documentación técnica
 
 [Documentación del domo](https://github.com/TecnoLab/domocraft)
 
 TODO
+
+## Construyendo el domo
 
 # Descargas
 
