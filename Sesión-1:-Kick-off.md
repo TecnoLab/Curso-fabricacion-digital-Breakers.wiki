@@ -87,7 +87,7 @@ Estos son algunos de los bolígrafos personalizados, impresos:
 
 El objetivo es **construir un icosaedro entre todos**, como equipo. Se les da todo el material y una imagen del icosaedro, para que ellos lo construyan por su cuenta. Tienen que organizarse, entender cómo es el icosaedro y construirlo
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-01.jpg)
 
 ## Material necesario
 
