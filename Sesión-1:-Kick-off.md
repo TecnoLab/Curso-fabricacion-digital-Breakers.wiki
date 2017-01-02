@@ -1,4 +1,4 @@
-Sesión inicial del curso **Breakers** de la **Fundación Orange**, impartido en el **Tecnolab** de **La Rueca Asociación**
+Sesión inicial del curso [Breakers](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki) de la **Fundación Orange**, impartido en el **Tecnolab** de **La Rueca Asociación**
 
 # Introducción
 
