@@ -91,7 +91,11 @@ El objetivo es **construir un icosaedro entre todos**, como equipo. Se les da to
 
 ## Material necesario
 
-TODO
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/ordenador-freecad-icosaedro.jpg|width=200px]]             |  Ordenador con el modelo 3D del icosaedro en Freecad, o una imagen fija, para usar de consulta mientras se construye          |
+|-----------------|--------------|
+| [[|width=200px]] |   |
+| [[|width=200px]] |    |
+|  [[|width=200px]] |   |
 
 ## Documentación técnica
 
