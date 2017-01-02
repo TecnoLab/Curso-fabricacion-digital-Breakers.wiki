@@ -115,7 +115,7 @@ Estas son algunas fotos del montaje:
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-02.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-03.jpg|width=400px]]    |
 |-----|------|
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-04.jpg|width=400px]]   | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-05.jpg|width=400px]]   |
-
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-06.jpg|width=400px]]   | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-07.jpg|width=400px]] |
 
 
 
@@ -123,14 +123,15 @@ Estas son algunas fotos del montaje:
 
 [Documentación del domo](https://github.com/TecnoLab/domocraft)
 
+TODO
+
 # Descargas
 
 | Fichero | Descripción
 |---------|------------|
-| [acreditacion-plantilla.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Kick-off/acreditacion/acreditacion-plantilla.svg) | Plantilla de la acreditación, para Inkscape |
-| [Bolígrafo personalizado](https://github.com/TecnoLab/Objetos-3D/wiki/Bol%C3%ADgrafos-personalizados#descargas) | Enlace a la wiki del boli, donde están los ficheros para su descarga
-
-TODO
+| [Acreditacion-plantilla.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Kick-off/acreditacion/acreditacion-plantilla.svg) | Plantilla de la acreditación, para Inkscape |
+| [Bolígrafo personalizado](https://github.com/TecnoLab/Objetos-3D/wiki/Bol%C3%ADgrafos-personalizados#descargas) | Enlace a la wiki del boli, donde están los ficheros para su descarga |
+[Icosaedro-3D.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/icosaedro-3D.fcstd) | Modelo 3D del icosaedro, en FreeCAD
 
 # Licencia
 
