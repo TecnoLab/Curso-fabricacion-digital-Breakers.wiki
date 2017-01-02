@@ -108,12 +108,11 @@ Toda la documentación del icosaedro está disponible: planos 3D en Freecad, fot
 
 En un ordenador se abre el [diseño 3D del dodecaedro en FreeCAD](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/icosaedro-3D.fcstd), para que lo usen de documentación. Se les dan todas las piezas y comienzan el montaje. Tienen que **atornillar** las varillas de madera a las piezas de unión usando los destornilladores
 
-
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-3D-1.png)
 
 Estas son algunas fotos del montaje:
 
-|     |      |
+|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-02.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-03.jpg|width=400px]]    |
 |-----|------|
 |  Foto   | Foto     |
 
