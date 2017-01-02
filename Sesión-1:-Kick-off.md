@@ -119,9 +119,17 @@ Estas son algunas fotos del montaje:
 
 # Actividad 4: Construyendo un domo
 
+Finalizamos la primera sesión **construyendo un domo**: una cúpula geodésica de 3.8m de diámtro y 1.9m de altura. La construcción es más complicada que la del icosaedro y lleva más tiempo
+
 ## Material necesario
 
-TODO
+|                 |              |
+|-----------------|--------------|
+| [[|width=200px]]             |  Ordenador con el **modelo 3D del domo 3D en Freecad** para usar de consulta mientras se construye          |
+| [[|width=200px]] | **6 piezas de unión pentagonales**, impresas en 3D, con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
+| [[|width=200px]]  | xx piezas de unión hexagonales, impresas en 3D,  con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
+| [[|width=200px]] |  xx Listones de madera, de 1m de largo y sección de 10cm  |
+|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/destornilladores.jpg|width=200px]] | Destornilladores  |
 
 ## Documentación técnica
 
@@ -130,6 +138,8 @@ TODO
 TODO
 
 ## Construyendo el domo
+
+![Domo 3D en FreeCAD](https://github.com/TecnoLab/domocraft/raw/master/domo-3D.fcstd)
 
 # Descargas
 
