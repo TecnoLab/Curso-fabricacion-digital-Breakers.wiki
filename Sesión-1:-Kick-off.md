@@ -8,7 +8,7 @@ El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hac
 
 # Contenido de la sesión
 
-* [Presentación]() (15min)
+* [Presentación](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off#presentaci%C3%B3n) (15min)
 * [Actividad 1: Creación de las acreditaciones](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off#actividad-1-creaci%C3%B3n-de-las-acreditaciones) (45min)
 * [Actividad 2: Bolígrafos personalizados](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off#actividad-2-bol%C3%ADgrafos-personalizados) (1h)
 * Descanso: 30min
