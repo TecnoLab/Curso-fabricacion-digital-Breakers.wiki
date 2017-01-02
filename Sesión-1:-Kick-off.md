@@ -1,4 +1,4 @@
-Sesión inicial del curso **Breakers** de la **Fundación Orange**, impartido en el **Tecnolab** de **La Rueca Asociación**
+https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/piezas-union-icosaedro.jpgSesión inicial del curso **Breakers** de la **Fundación Orange**, impartido en el **Tecnolab** de **La Rueca Asociación**
 
 # Introducción
 
