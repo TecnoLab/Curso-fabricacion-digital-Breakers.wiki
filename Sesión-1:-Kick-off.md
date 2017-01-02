@@ -85,7 +85,26 @@ Estos son algunos de los bolígrafos personalizados, impresos:
 
 # Actividad 3: Construyendo un icosaedro
 
+El objetivo es **construir un icosaedro entre todos**, como equipo. Se les da todo el material y una imagen del icosaedro, para que ellos lo construyan por su cuenta. Tienen que organizarse, entender cómo es el icosaedro y construirlo
+
+![]()
+
+## Material necesario
+
+TODO
+
+## Documentación técnica
+
+Toda la documentación del icosaedro está disponible: planos 3D en Freecad, fotos, dibujos, piezas, etc.
+
 [Documentación del icosaedro](https://github.com/TecnoLab/Objetos-3D/wiki/Icosaedro-gigante)
+
+## Construyendo el icosaedro
+
+TODO
+
+
+
 
 # Actividad 4: Construyendo un domo
 
