@@ -20,7 +20,7 @@ El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hac
  * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
 
 # Presentación
-Actividad de 15 - 20 minutos donde se cuentan los objetivos del curso y los asistentes se presentan, para conocernos mejor. Se les pide que digan su nombre, edad y **qué máquina les gustaría construir**, fictia o real
+Actividad de 15 - 20 minutos donde se cuentan los **objetivos del curso** y los asistentes se **presentan**, para conocernos mejor. Se les pide que digan su nombre, edad y **qué máquina les gustaría construir**, fictia o real
 
 # Actividad 1: Creación de las acreditaciones
 Cada asistente crea su **propia acreditación**, a partir de unas plantillas proporcionadas, en [Inkscape](https://inkscape.org/es/). La idea original era cortarlas y grabarlas por láser, pero como al empezar el curso todavía no ha llegado la cortadora láser, se les ha propuesto que lo corten manualmente, **emulando la cortadora** :-) . Modifican la plantilla con inkscape, la imprimen en papel y la pegan sobre un trozo de cartón.  El objetivo es que tengan una primera toma de contacto rápida con el inkscape
