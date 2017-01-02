@@ -94,9 +94,9 @@ El objetivo es **construir un icosaedro entre todos**, como equipo. Se les da to
 |                 |              |
 |-----------------|--------------|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/ordenador-freecad-icosaedro.jpg|width=200px]]             |  Ordenador con el **modelo 3D del icosaedro en Freecad**, o una imagen fija, para usar de consulta mientras se construye          |
-| [[|width=200px]] |   |
-| [[|width=200px]] |    |
-|  [[|width=200px]] |   |
+| [[|width=200px]] | **12 piezas de unión**, impresas en 3D, de 5 ó 6 tetones (es indiferente), con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
+| [[|width=200px]] |  30 listones de madera, de 1m de largo y sección de 10cm  |
+|  [[|width=200px]] | Destornilladores  |
 
 ## Documentación técnica
 
