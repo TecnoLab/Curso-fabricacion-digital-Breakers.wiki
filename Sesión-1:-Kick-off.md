@@ -85,11 +85,11 @@ Estos son algunos de los bolígrafos personalizados, impresos:
 
 # Actividad 3: Construyendo un icosaedro
 
-TODO
+[Documentación del icosaedro](https://github.com/TecnoLab/Objetos-3D/wiki/Icosaedro-gigante)
 
 # Actividad 4: Construyendo un domo
 
-TODO
+[Documentación del domo](https://github.com/TecnoLab/domocraft)
 
 # Descargas
 
