@@ -135,9 +135,11 @@ Finalizamos la primera sesión **construyendo un domo**: una cúpula geodésica 
 
 ## Documentación técnica
 
-[Documentación del domo](https://github.com/TecnoLab/domocraft/wiki)
+[[https://github.com/TecnoLab/domocraft/raw/master/images/domo-01.png|width=400px]]
 
-TODO
+Toda la documentación del domo está disponible: planos 3D en Freecad, fotos, dibujos, piezas, instrucciones de montaje, etc.
+
+[Documentación del domo](https://github.com/TecnoLab/domocraft/wiki)
 
 ## Construyendo el domo
 
