@@ -121,7 +121,7 @@ Estas son algunas fotos del montaje:
 
 # Actividad 4: Construyendo un domo
 
-Finalizamos la primera sesión **construyendo un domo**: una cúpula geodésica de 3.8m de diámtro y 1.9m de altura. La construcción es más complicada que la del icosaedro y lleva más tiempo
+Finalizamos la primera sesión **construyendo un domo**: una cúpula geodésica de **3.8m de diámtro** y **1.9m de altura**. La construcción es más complicada que la del icosaedro y lleva más tiempo
 
 ## Material necesario
 
