@@ -150,8 +150,8 @@ Estas son algunas **fotos del montaje**:
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-montaje-01.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-montaje-02.jpg|width=400px]]    |
 |-----|------|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-montaje-03.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-montaje-04.jpg|width=400px]]    |
-| [[|width=400px]]   |  [[|width=400px]]    |
-| [[|width=400px]]   |  [[|width=400px]]    |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-montaje-05.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-montaje-06.jpg|width=400px]]    |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-montaje-07.jpg|width=400px]]   |      |
 
 # Descargas
 
