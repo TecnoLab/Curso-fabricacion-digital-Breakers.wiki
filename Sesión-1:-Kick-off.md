@@ -161,6 +161,8 @@ Estas son algunas **fotos del montaje**:
 | [Bolígrafo personalizado](https://github.com/TecnoLab/Objetos-3D/wiki/Bol%C3%ADgrafos-personalizados#descargas) | Enlace a la wiki del boli, donde están los ficheros para su descarga |
 [Icosaedro-3D.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/icosaedro-3D.fcstd) | Modelo 3D del icosaedro, en FreeCAD
 | [Documentación del icosaedro](https://github.com/TecnoLab/Objetos-3D/wiki/Icosaedro-gigante) | En la wiki del icosaedro, junto con más ficheros para descargar
+| [domo-3D.fcstd](https://github.com/TecnoLab/domocraft/raw/master/domo-3D.fcstd)  |  Modelo 3D del domo, en FreeCAD
+| [Documentación del domo](https://github.com/TecnoLab/domocraft/wiki)  | En la wiki del domo, junto con más ficheros para descargar
 
 # Licencia
 
