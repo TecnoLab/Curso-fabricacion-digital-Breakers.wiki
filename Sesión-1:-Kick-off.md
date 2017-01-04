@@ -135,7 +135,7 @@ Finalizamos la primera sesión **construyendo un domo**: una cúpula geodésica 
 
 ## Documentación técnica
 
-[Documentación del domo](https://github.com/TecnoLab/domocraft)
+[Documentación del domo](https://github.com/TecnoLab/domocraft/wiki)
 
 TODO
 
