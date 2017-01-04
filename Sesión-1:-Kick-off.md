@@ -19,7 +19,7 @@ El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hac
 
 # Fotos
 
- * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
+ * [Album con todas las fotos de la Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
 
 # Presentación
 Actividad de 15 - 20 minutos donde se cuentan los **objetivos del curso** y los asistentes se **presentan**, para conocernos mejor. Se les pide que digan su nombre, edad y **qué máquina les gustaría construir**, fictia o real
