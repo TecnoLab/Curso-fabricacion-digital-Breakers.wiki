@@ -143,7 +143,14 @@ Toda la documentación del domo está disponible: planos 3D en Freecad, fotos, d
 
 ## Construyendo el domo
 
-![Domo 3D en FreeCAD](https://github.com/TecnoLab/domocraft/raw/master/domo-3D.fcstd)
+En un ordenador se abre el [diseño 3D del domo en FreeCAD](https://github.com/TecnoLab/domocraft/raw/master/domo-3D.fcstd), para que lo usen de documentación. Se les dan todas las piezas y comienzan el montaje. Tienen que **atornillar** las varillas de madera a las piezas de unión usando los destornilladores
+
+Estas son algunas **fotos del montaje**:
+
+|  [[|width=400px]]   |  [[|width=400px]]    |
+|-----|------|
+| [[|width=400px]]   |  [[|width=400px]]    |
+| [[|width=400px]]   |  [[|width=400px]]    |
 
 # Descargas
 
