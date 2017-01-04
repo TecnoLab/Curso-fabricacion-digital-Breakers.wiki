@@ -114,7 +114,7 @@ En un ordenador se abre el [diseño 3D del dodecaedro en FreeCAD](https://github
 
 Aunque en el modelo 3D del icosaedro se usan piezas pentagonales (de cada vértices salen 5 aristas), también se pueden utilizar las hexagonales, para reutilizar las del domo (y no tener que imprimir más)
 
-Estas son algunas fotos del montaje:
+Estas son algunas **fotos del montaje**:
 
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-02.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-03.jpg|width=400px]]    |
 |-----|------|
