@@ -164,11 +164,15 @@ Estas son algunas **fotos del montaje**:
 | [domo-3D.fcstd](https://github.com/TecnoLab/domocraft/raw/master/domo-3D.fcstd)  |  Modelo 3D del domo, en FreeCAD
 | [Documentación del domo](https://github.com/TecnoLab/domocraft/wiki)  | En la wiki del domo, junto con más ficheros para descargar
 
+# Autor
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
+
+* [Juan González (Obijuan)](https://github.com/Obijuan) -  [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
+
 # Licencia
 
-TODO
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
 
-# Enlaces
-
-TODO
+[Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
