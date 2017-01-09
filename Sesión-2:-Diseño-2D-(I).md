@@ -81,6 +81,10 @@ Volvemos a hacer click para colocar el **tercer punto**, y volvemos a mover el r
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-06.png|width=500px]]
 
+Repetimos para el resto de punto de la estrella. Da igual si la estrella nos queda diferente. Luego los puntos se pueden editar y recolocar
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-07.png|width=500px]]
+
 # TODO
 
 Guión:
