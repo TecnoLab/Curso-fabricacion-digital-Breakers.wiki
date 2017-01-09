@@ -61,7 +61,7 @@ En cualquier momento podemos centramos la hoja pinchando en el icono anterior, o
 
 ## Nuestro primer dibujo con líneas rectas
 
-Empezamos a hacer **nuestro primer dibujo a mano alzada**. Seleccionamos la herramientas de trazo de curvas y rectas, con este icono:
+Empezamos a hacer **nuestro primer dibujo a mano alzada**: Una estrella de 5 puntas, hecha mediante rectas. Seleccionamos la herramientas de **trazo de curvas y rectas**, con este icono:
 
 XX
 
