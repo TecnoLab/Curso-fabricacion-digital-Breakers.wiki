@@ -10,13 +10,16 @@ En la sesión 2 empezamos con el **diseño en 2D**, utilizando la herramienta li
 
 # Contenido de la sesión
 
+* Actividad 1: Aprendizaje de Inkscape (1h30min)
+* Descanso (30min)
+* Actividad 2: Calcando dibujos (1h)
+* Actividad 3: Camisetas personalizadas (1h)
+
+# Fotos
+
+ * [Album con todas las fotos de la Sesión 2](https://goo.gl/photos/GDPnvvwpv8DWNuAn7) 
 
 # TODO
-
-## Sesión 2: Diseño en 2D
-* Aprendizaje de Inkscape
-* Actividad 1: Calcando dibujos
-* Actividad 2: Camisetas personalizadas
 
 Guión:
 
