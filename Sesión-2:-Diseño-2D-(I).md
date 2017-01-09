@@ -127,6 +127,14 @@ Nos colocamos encima de uno de ellos, y con el **botón izquierdo apretado**, de
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-15.png|width=500px]] 
 
+Repetimos para otro punto. Lo movemos a otra posición:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-16.png|width=500px]]
+
+y con dos puntos más, para modificar la forma de la estrella:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-17.png|width=500px]]
+
 # TODO
 
 Guión:
