@@ -63,11 +63,11 @@ En cualquier momento podemos centramos la hoja pinchando en el icono anterior, o
 
 Empezamos a hacer **nuestro primer dibujo a mano alzada**: Una estrella de 5 puntas, hecha mediante rectas. Seleccionamos la herramientas de **trazo de curvas y rectas**, con este icono:
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-dibujar-rectas-curvas.png)
 
 La **forma del puntero del ratón** nos cambiará a la de una **pluma**, para indicar que estamos en el modo de dibujo de curvas y rectas:
 
-[[|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-03.png|width=500px]]
 
 
 
