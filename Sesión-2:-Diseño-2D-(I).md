@@ -177,6 +177,10 @@ Colocamos el dibujo en su nueva posición y **soltamos el botón izquierdo**. La
 
 ## Escalar
 
+Para escalar un dibujo primero lo seleccionamos. En las esquinas y los lados del rectángulo de selección aparecen 8 flechas. 
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-26.jpg|width=500px]]
+
 ## Rotar
 
 # TODO
