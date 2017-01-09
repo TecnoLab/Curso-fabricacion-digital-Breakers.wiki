@@ -119,6 +119,14 @@ y veremos los **puntos de la estrella**:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-13.png|width=500px]]
 
+Al pasar por encima de los puntos, cambian a **color rojo**, indicando que están **pre-seleccionados**.
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-14.png|width=500px]]
+
+Nos colocamos encima de uno de ellos, y con el **botón izquierdo apretado**, desplazamos el ratón para **mover el punto**
+
+[[|width=500px]] 
+
 # TODO
 
 Guión:
