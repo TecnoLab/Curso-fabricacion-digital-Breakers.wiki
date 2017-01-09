@@ -103,9 +103,13 @@ El puntero del ratón se transformará en una **flecha blanca**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-09.png|width=500px]]
 
-Ahora podemos seleccionar cualquier objeto que hayamos dibujado. Al pasar por encima del borde de la estrella creada, el puntero cambiará su forma
+Ahora podemos seleccionar cualquier objeto que hayamos dibujado. Al pasar **por encima del borde de la estrella creada**, el puntero cambiará su forma
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-11.png|width=500px]]
+
+Si ahora hacemos click con el botón izquierdo del ratón, la estrella estará seleccionada
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-12.png|width=500px]]
 
 # TODO
 
