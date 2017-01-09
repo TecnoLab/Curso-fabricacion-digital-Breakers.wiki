@@ -123,7 +123,7 @@ Al pasar por encima de los puntos, cambian a **color rojo**, indicando que está
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-14.png|width=500px]]
 
-Nos colocamos encima de uno de ellos, y con el **botón izquierdo apretado**, desplazamos el ratón para **mover el punto**
+Nos colocamos encima de uno de ellos, y con el **botón izquierdo apretado**, desplazamos el ratón para **mover el punto**. Una vez en la nueva posición, soltamos el botón
 
 [[|width=500px]] 
 
