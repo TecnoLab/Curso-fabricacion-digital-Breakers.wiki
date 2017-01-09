@@ -111,7 +111,7 @@ Si ahora hacemos **click con el botón izquierdo** del ratón, la estrella queda
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-12.png|width=500px]]
 
-Para pasar el modo de edición pinchamos en el icono que está debajo del de selección:
+Para pasar al **modo de edición** pinchamos en el icono que está debajo del de selección:
 
 ![]
 
