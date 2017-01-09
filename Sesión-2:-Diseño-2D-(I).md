@@ -115,7 +115,7 @@ Para pasar al **modo de edición** pinchamos en el icono que está debajo del de
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-editar.png)
 
-y veremos los puntos de la estrella:
+y veremos los **puntos de la estrella**:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-13.png|width=500px]]
 
