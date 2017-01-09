@@ -175,6 +175,9 @@ Colocamos el dibujo en su nueva posición y **soltamos el botón izquierdo**. La
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-25.jpg|width=500px]]
 
+## Escalar
+
+## Rotar
 
 # TODO
 
@@ -182,13 +185,12 @@ Guión:
 
 Parte 1: Aprender inkscape:
  
- * Moverla / escalarla / Rotarla
+ * Escalar
+ * Rotar
  * Rellenarla con un color
  * Copiar estrellas: copy / paste  (Control-c, control-V)
  * Duplicar (control - D)
  * Cambiar el colores de las estrellas
- * Escalar
- * Rotar
  * Selección múltiple
  * Dupicar / linkar
  * Rectángulos
