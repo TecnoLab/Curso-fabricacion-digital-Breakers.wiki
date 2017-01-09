@@ -157,6 +157,8 @@ O bien acceder al **menú contextual** con el **botón derecho** y seleccionar *
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-21.png|width=500px]]
 
+## Mover, escalar y rotar
+
 # TODO
 
 Guión:
@@ -164,7 +166,6 @@ Guión:
 Parte 1: Aprender inkscape:
  
  * Moverla / escalarla / Rotarla
- * Me he confundido! Edit/undo. Control-Z Undo. Boton-derecho: undo
  * Rellenarla con un color
  * Copiar estrellas: copy / paste  (Control-c, control-V)
  * Duplicar (control - D)
