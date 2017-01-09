@@ -183,7 +183,7 @@ Para escalar un dibujo primero lo **seleccionamos**. En las esquinas y los lados
 
 Las **flechas horizontales**, situadas a la derecha y la izquierda del dibujo, permite escalar según el **eje x**. Las verticales, según el *eje y*. Las de las esquinas permiten hacerlo en ambos ejes a la vez
 
-Cuando está preseleccionada la flecha inferior derecha, por ejemplo, dejamos apretado el botón izquierdo del ratón y lo arrastramos para escalar la figura
+Cuando está preseleccionada la flecha inferior derecha, por ejemplo, dejamos apretado el **botón izquierdo del ratón** y lo arrastramos para escalar la figura
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-27.png|width=500px]]
 
