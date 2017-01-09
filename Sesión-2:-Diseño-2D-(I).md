@@ -1,0 +1,39 @@
+
+
+
+# TODO
+
+## Sesión 2: Diseño en 2D
+* Aprendizaje de Inkscape
+* Actividad 1: Calcando dibujos
+* Actividad 2: Camisetas personalizadas
+
+Guión:
+
+Parte 1: Aprender inkscape:
+
+
+ * Hacer estrella cerrada
+ * Editar puntos
+ * Rellenarla con un color
+ * Moverla / escalarla / Rotarla
+ * Me he confundido! Edit/undo. Control-Z Undo. Boton-derecho: undo
+ * Copiar estrellas: copy / paste  (Control-c, control-V)
+ * Duplicar (control - D)
+ * Cambiar el colores de las estrellas
+ * Escalar
+ * Rotar
+ * Selección múltiple
+ * Dupicar / linkar
+ * Rectángulos
+ * Hacer fondo. Idea de apilamiento: unos encima de otros
+ * Más figuras: circulos, estrellas...
+ * Actividad: Arbol de navidad, decorado
+
+Parte 2: Calcando
+
+Stormtropper
+
+Actividad 2: Calco de una imagen
+
+Actividad 3: Camisetas
