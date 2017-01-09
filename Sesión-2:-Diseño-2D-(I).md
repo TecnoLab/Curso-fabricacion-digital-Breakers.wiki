@@ -143,6 +143,9 @@ y si ahora pinchamos con el botón izquierdo en cualquier punto fuera del rectá
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-19.png|width=500px]]
 
+## ¡Me he confundido! Deshacer cambios
+
+
 
 # TODO
 
