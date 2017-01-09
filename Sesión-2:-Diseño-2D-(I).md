@@ -149,12 +149,10 @@ y si ahora pinchamos con el botón izquierdo en cualquier punto fuera del rectá
 Guión:
 
 Parte 1: Aprender inkscape:
-
-
- * Editar puntos
- * Rellenarla con un color
+ 
  * Moverla / escalarla / Rotarla
  * Me he confundido! Edit/undo. Control-Z Undo. Boton-derecho: undo
+ * Rellenarla con un color
  * Copiar estrellas: copy / paste  (Control-c, control-V)
  * Duplicar (control - D)
  * Cambiar el colores de las estrellas
