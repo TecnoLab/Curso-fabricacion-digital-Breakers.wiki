@@ -85,6 +85,14 @@ Repetimos para el resto de punto de la estrella. Da igual si la estrella nos que
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-07.png|width=500px]]
 
+Por último hacemos click sobre el primer vértice, para cerrar el contorno y terminar el boceto de la estrella
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-08.png|width=500px]]
+
+Si hacemos click fuera del recuadro de la estrella, dejará de estar seleccionada. Así es como nos ha quedado:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-09.png|width=500px]]
+
 # TODO
 
 Guión:
