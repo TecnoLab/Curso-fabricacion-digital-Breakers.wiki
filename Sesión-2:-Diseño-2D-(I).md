@@ -165,7 +165,12 @@ Para **mover** un dibujo primero lo seleccionamos usando la **herramienta de sel
 
 Ahora nos situamos sobre uno de sus **bordes** hasta que aparezcan **cuatro flechas negras en cruz** en la parte inferior derecha del puntero del ratón. Esto nos indica que **podemos mover el objeto**
 
-[[|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-23.jpg|width=500px]]
+
+Dejamos **apretado el botón izquierdo y arrastramos el ratón**. Las cuatro flechas cambiarán a color blanco
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-24.jpg|width=500px]]
+
 
 # TODO
 
