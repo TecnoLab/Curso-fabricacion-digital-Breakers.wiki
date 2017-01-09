@@ -91,7 +91,7 @@ Por último hacemos click sobre el primer vértice, para cerrar el contorno y te
 
 Si pulsamos la **tecla ESC**, dejará de estar seleccionada, . Así es como nos ha quedado:
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-09.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-10.png|width=500px]]
 
 ## Editando puntos
 
