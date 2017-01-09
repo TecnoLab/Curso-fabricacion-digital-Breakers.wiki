@@ -187,8 +187,9 @@ Cuando está preseleccionada la flecha inferior derecha, por ejemplo, dejamos ap
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-27.png|width=500px]]
 
+Este tipo de escalado **NO ES UNIFORME**, por lo que la figura se **deforma**. Si queremos que se haga un **escalado igual en los ejes x e y**, volvemos a la figura original (control-z) y repetimos el escalado manteniendo pulsadas la tecla **control** junto con el **botón izquierdo del ratón**
 
-
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-28.png|width=500px]]
 
 ## Rotar
 
