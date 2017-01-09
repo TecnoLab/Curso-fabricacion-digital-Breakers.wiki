@@ -95,7 +95,7 @@ Si pulsamos la **tecla ESC**, dejará de estar seleccionada, . Así es como nos 
 
 ## Editando puntos
 
-Los puntos de la estrella los podemos recolocar, para modificar su forma. Lo primero que hacemos es pinchar en el **icono de selección**:
+Los puntos de la estrella los podemos recolocar, para modificar su forma. Lo primero que hacemos es pinchar en el **icono de selección**, en la parte superior izquierda:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-seleccionar.png)
 
