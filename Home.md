@@ -20,15 +20,15 @@
 
 ## Albumes de fotos
 
-  * [Sesión 1](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
-  * [Sesión 2](https://goo.gl/photos/GDPnvvwpv8DWNuAn7)
+  * [Sesión 1: Kick-off](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
+  * [Sesión 2: Diseño en 2D (1/2)](https://goo.gl/photos/GDPnvvwpv8DWNuAn7)
   * [Sesión 3](https://goo.gl/photos/CD9GFbYonKFTfP5Y7)
   * [Sesión 4](https://goo.gl/photos/xEQLUFA4un7AcBio7)
   * [Sesión 5](https://goo.gl/photos/v7Tk1pzd3nKMY7yo8)
   * [Sesión 6](https://goo.gl/photos/Npmxrr7PuLCxQggR9)
   * [Sesión 7: Proyecto 1/3](https://goo.gl/photos/FVCscuyr5CVDN4EW7)
   * [Sesión 8: Proyecto 2/3](https://goo.gl/photos/LCNsc7ep6mzqfwXY9)
-  * Sesión 9
+  * [Sesión 9: Proyecto 3/3](https://goo.gl/photos/NAYmPNRcm9CqjEy99)
   * [Sesión 10](https://goo.gl/photos/YNWGqF1nLn2115Kk8). Visita al [Fablab Madrid CEU](https://fablabmadridceu.com/)
 
 ## Máquinas y Equipos
