@@ -73,6 +73,10 @@ Nos vamos al interior de la hoja y **hacemos *click* con el botón izquierdo del
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-04.png|width=500px]]
 
+Volvemos **a hacer click con el botón izquierdo** para situar el segundo punto de la primera recta. Movemos el ratón (sin paretar ningún botón) para situarnos para la colocación del siguiente punto
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-05.png|width=500px]]
+
 # TODO
 
 Guión:
