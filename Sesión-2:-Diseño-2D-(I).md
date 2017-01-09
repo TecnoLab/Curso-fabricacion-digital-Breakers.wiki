@@ -34,7 +34,11 @@ Para aprender el **manejo de inkscape**, se muestran de manera práctica siguien
 
 ### Navegación básica
 
-Arrancar el inkscape. Pinchar en el siguiente icono en la barra de herramientas situado en el lateral izquierdo de la pantalla:
+Arrancar el inkscape, pinchando en el icono:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-inkscape.png) 
+
+en la barra de herramientas situado en el lateral izquierdo de la pantalla:
 
 ![]()
 
