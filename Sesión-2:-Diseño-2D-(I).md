@@ -34,7 +34,7 @@ Para aprender el **manejo de inkscape**, se muestran de manera práctica siguien
 
 ### Navegación básica
 
-Arrancar el inkscape, pinchando en el icono:
+**Arrancar el inkscape**, pinchando en el icono:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-inkscape.png) 
 
@@ -42,6 +42,11 @@ en la **barra de herramientas** situada en el lateral izquierdo de la pantalla:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-inkscape-resaltado.png|width=500px]]
 
+Una vez abierto, **centramos la página** pinchando en el icono:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-centrar-pagina.png)
+
+situado en la parte superior, aunque también se puede encontrar en algunas versiones en la parte lateral derecha
 
 # TODO
 
