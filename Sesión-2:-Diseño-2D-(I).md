@@ -198,8 +198,7 @@ Este tipo de escalado **NO ES UNIFORME**, por lo que la figura se **deforma**. S
 Guión:
 
 Parte 1: Aprender inkscape:
- 
- * Escalar
+
  * Rotar
  * Rellenarla con un color
  * Copiar estrellas: copy / paste  (Control-c, control-V)
