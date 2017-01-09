@@ -157,7 +157,7 @@ O bien acceder al **menú contextual** con el **botón derecho** y seleccionar *
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-21.png|width=500px]]
 
-## Mover, escalar y rotar
+## Mover el dibujo
 
 Para **mover** un dibujo primero lo seleccionamos usando la **herramienta de selección**
 
@@ -170,6 +170,10 @@ Ahora nos situamos sobre uno de sus **bordes** hasta que aparezcan **cuatro flec
 Dejamos **apretado el botón izquierdo y arrastramos el ratón**. Las cuatro flechas cambiarán a color blanco
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-24.jpg|width=500px]]
+
+Colocamos el dibujo en su nueva posición y **soltamos el botón izquierdo**. Las cuatro flechas cambiarán de nuevo al color negro original
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-25.jpg|width=500px]]
 
 
 # TODO
