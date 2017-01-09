@@ -57,6 +57,8 @@ Para **navegar** por los dibujos, utilizaremos las siguientes combinaciones de t
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-02.png|width=500px]]
 
+En cualquier momento podemos centramos la hoja pinchando en el icono anterior, o bien **pulsando la tecla 5**
+
 # TODO
 
 Guión:
