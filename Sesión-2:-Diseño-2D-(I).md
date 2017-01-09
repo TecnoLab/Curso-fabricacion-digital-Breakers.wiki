@@ -19,6 +19,24 @@ En la sesión 2 empezamos con el **diseño en 2D**, utilizando la herramienta li
 
  * [Album con todas las fotos de la Sesión 2](https://goo.gl/photos/GDPnvvwpv8DWNuAn7) 
 
+# Actividad 1: Aprendizaje de Inkscape
+Aprendizaje de la herramienta Inkscape, de forma práctica
+
+## Material necesario:
+
+|                 |              |
+|-----------------|--------------|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
+
+## Guión
+
+Para aprender el **manejo de inkscape**, se muestran de manera práctica siguientes conceptos, que los asistentes van repitiendo en sus ordenadores
+
+### Navegación básica
+
+
+
+
 # TODO
 
 Guión:
