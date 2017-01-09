@@ -95,6 +95,9 @@ Si pulsamos la **tecla ESC**, dejará de estar seleccionada, . Así es como nos 
 
 ## Editando puntos
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-09.png|width=500px]]
+
+
 # TODO
 
 Guión:
