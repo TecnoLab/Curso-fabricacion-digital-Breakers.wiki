@@ -34,7 +34,7 @@ Para aprender el **manejo de inkscape**, se muestran de manera práctica siguien
 
 ### Navegación básica
 
-
+Arrancar el inkscape 
 
 
 # TODO
