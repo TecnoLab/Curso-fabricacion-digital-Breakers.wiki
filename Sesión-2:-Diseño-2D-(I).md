@@ -177,9 +177,18 @@ Colocamos el dibujo en su nueva posición y **soltamos el botón izquierdo**. La
 
 ## Escalar
 
-Para escalar un dibujo primero lo seleccionamos. En las esquinas y los lados del rectángulo de selección aparecen 8 flechas. 
+Para escalar un dibujo primero lo **seleccionamos**. En las esquinas y los lados del rectángulo de selección aparecen **8 flechas**. Al pasar el puntero por alguna de ellas se pre-seleccionan cambiando su color de negro a **verde**.
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-26.png|width=500px]]
+
+Las **flechas horizontales**, situadas a la derecha y la izquierda del dibujo, permite escalar según el **eje x**. Las verticales, según el *eje y*. Las de las esquinas permiten hacerlo en ambos ejes a la vez
+
+Cuando está preseleccionada la flecha inferior derecha, por ejemplo, dejamos apretado el botón izquierdo del ratón y lo arrastramos para escalar la figura
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-27.png|width=500px]]
+
+
+
 
 ## Rotar
 
