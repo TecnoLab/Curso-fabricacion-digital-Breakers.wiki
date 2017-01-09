@@ -46,7 +46,12 @@ Una vez abierto, **centramos la página** pinchando en el icono:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-centrar-pagina.png)
 
-situado en la parte superior, aunque también se puede encontrar en algunas versiones en la parte lateral derecha
+situado en la parte superior, aunque también se puede encontrar en algunas versiones en la parte lateral derecha. Nos aparecerá la página (Din A4 por defecto) centrada en la pantalla, en blanco:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-01.png)
+
+
+
 
 # TODO
 
