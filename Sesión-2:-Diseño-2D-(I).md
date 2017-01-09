@@ -34,7 +34,9 @@ Para aprender el **manejo de inkscape**, se muestran de manera práctica siguien
 
 ### Navegación básica
 
-Arrancar el inkscape 
+Arrancar el inkscape. Pinchar en el siguiente icono en la barra de herramientas situado en el lateral izquierdo de la pantalla:
+
+![]()
 
 
 # TODO
