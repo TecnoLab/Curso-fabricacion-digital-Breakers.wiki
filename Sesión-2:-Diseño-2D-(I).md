@@ -149,9 +149,9 @@ En cualquier momento podemos **deshacer** los últimos cambios hechos y volver h
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-20.png|width=500px]]
 
-También podemos darle a este icono:
+También podemos darle a este icono, que está en la parte superior:
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-undo.png)
 
 O bien acceder al **menú contextual** con el **botón derecho** y seleccionar **deshacer**
 
