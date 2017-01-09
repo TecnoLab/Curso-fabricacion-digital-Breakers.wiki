@@ -107,7 +107,7 @@ Ahora podemos seleccionar cualquier objeto que hayamos dibujado. Al pasar **por 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-11.png|width=500px]]
 
-Si ahora hacemos click con el botón izquierdo del ratón, la estrella estará seleccionada
+Si ahora hacemos click con el botón izquierdo del ratón, la estrella quedará **seleccionada**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-12.png|width=500px]]
 
