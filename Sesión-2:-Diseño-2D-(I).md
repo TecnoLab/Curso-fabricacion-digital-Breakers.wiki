@@ -40,7 +40,7 @@ Arrancar el inkscape, pinchando en el icono:
 
 en la **barra de herramientas** situada en el lateral izquierdo de la pantalla:
 
-![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-inkscape-resaltado.png)
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-inkscape-resaltado.png|width=500px]]
 
 
 # TODO
