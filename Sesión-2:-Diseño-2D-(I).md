@@ -89,7 +89,7 @@ Por último hacemos click sobre el primer vértice, para cerrar el contorno y te
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-08.png|width=500px]]
 
-Si hacemos click fuera del recuadro de la estrella, dejará de estar seleccionada. Así es como nos ha quedado:
+Si pulsamos la **tecla ESC**, dejará de estar seleccionada, . Así es como nos ha quedado:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-09.png|width=500px]]
 
@@ -100,7 +100,6 @@ Guión:
 Parte 1: Aprender inkscape:
 
 
- * Hacer estrella cerrada
  * Editar puntos
  * Rellenarla con un color
  * Moverla / escalarla / Rotarla
