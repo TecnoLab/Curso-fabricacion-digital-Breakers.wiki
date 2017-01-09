@@ -145,7 +145,7 @@ y si ahora pinchamos con el botón izquierdo en cualquier punto fuera del rectá
 
 ## ¡Me he confundido! Deshacer cambios
 
-En cualquier momento podemos deshacer los últimos cambios hechos y volver hacia atrás. Lo podemos hacer de varias formas. Por un lado le podemos dar al control-Z. Si le damos 4 veces volvemos a la estrella original:
+En cualquier momento podemos **deshacer** los últimos cambios hechos y volver hacia atrás. Lo podemos hacer de varias formas. Por un lado le podemos dar al **control-Z**. Si le damos 4 veces volvemos a la estrella original:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-20.png|width=500px]]
 
@@ -153,7 +153,7 @@ También podemos darle a este icono:
 
 ![]()
 
-O bien acceder al menú contextual con el botón derecho y seleccionar deshacer
+O bien acceder al **menú contextual** con el **botón derecho** y seleccionar **deshacer**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-21.png|width=500px]]
 
