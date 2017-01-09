@@ -59,6 +59,14 @@ Para **navegar** por los dibujos, utilizaremos las siguientes combinaciones de t
 
 En cualquier momento podemos centramos la hoja pinchando en el icono anterior, o bien **pulsando la tecla 5**
 
+## Nuestro primer dibujo con líneas rectas
+
+Empezamos a hacer **nuestro primer dibujo a mano alzada**. Seleccionamos la herramientas de trazo de curvas y rectas, con este icono:
+
+XX
+
+
+
 # TODO
 
 Guión:
