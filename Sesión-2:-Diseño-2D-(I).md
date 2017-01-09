@@ -77,6 +77,10 @@ Volvemos **a hacer click con el botón izquierdo** para situar el segundo punto 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-05.png|width=500px]]
 
+Volvemos a hacer click para colocar el **tercer punto**, y volvemos a mover el ratón para ir al siguiente vértice
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-06.png|width=500px]]
+
 # TODO
 
 Guión:
