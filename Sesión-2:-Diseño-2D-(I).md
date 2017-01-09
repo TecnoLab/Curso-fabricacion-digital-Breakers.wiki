@@ -10,7 +10,7 @@ En la sesión 2 empezamos con el **diseño en 2D**, utilizando la herramienta li
 
 # Contenido de la sesión
 
-* Actividad 1: Aprendizaje de Inkscape (1h30min)
+* [Actividad 1: Aprendizaje de Inkscape](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-2:-Dise%C3%B1o-2D-(I)#actividad-1-aprendizaje-de-inkscape) (1h30min)
 * Descanso (30min)
 * Actividad 2: Calcando dibujos (1h)
 * Actividad 3: Camisetas personalizadas (1h)
