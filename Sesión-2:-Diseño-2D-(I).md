@@ -52,7 +52,7 @@ situado en la parte superior, aunque también se puede encontrar en algunas vers
 
 Para **navegar** por los dibujos, utilizaremos las siguientes combinaciones de teclado y ratón:
 
-* ***Desplazamiento de la hoja**: Presionar el **botón central del ratón** y arrastrar el ratón en la dirección a desplazar
+* **Desplazamiento de la hoja**: Presionar el **botón central del ratón** y arrastrar el ratón en la dirección a desplazar
 * **Zoom dentro/fuera**: Mover la **rueda del ratón** con la **tecla control** pulsada
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-02.png|width=500px]]
