@@ -71,7 +71,7 @@ La **forma del puntero del ratón** nos cambiará a la de una **pluma**, para in
 
 Nos vamos al interior de la hoja y hacemos click con el botón izquierdo del ratón para situar el primer vértice de la primera recta del dibujo. Moviendo el ratón vemos que este primer vértice queda fijado y la posición del siguiente todavía no. *¡IMPORTANTE!* Para fijar los vértices hay que hacer **click con el botón izquierdo** (apretar y soltar el botón), **de forma rápida y sin mover el ratón**. Si dejamos apretado el botón izquierdo y movemos el ratón, lo que haremos será una curva de Bezier, que de momento **NO** es lo que queremos. Si ocurre esto, hay que dar a la **tecla ESC para abortar** y volver a comenzar.
 
-[[|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-04.png|width=500px]]
 
 # TODO
 
