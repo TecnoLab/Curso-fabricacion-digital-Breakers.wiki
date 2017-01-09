@@ -159,6 +159,14 @@ O bien acceder al **menú contextual** con el **botón derecho** y seleccionar *
 
 ## Mover, escalar y rotar
 
+Para **mover** un dibujo primero lo seleccionamos usando la **herramienta de selección**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-22.jpg|width=500px]]
+
+Ahora nos situamos sobre uno de sus **bordes** hasta que aparezcan **cuatro flechas negras en cruz** en la parte inferior derecha del puntero del ratón. Esto nos indica que **podemos mover el objeto**
+
+[[|width=500px]]
+
 # TODO
 
 Guión:
