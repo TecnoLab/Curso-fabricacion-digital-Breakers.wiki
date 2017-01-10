@@ -193,10 +193,13 @@ Este tipo de escalado **NO ES UNIFORME**, por lo que la figura se **deforma**. S
 
 ## Rotar
 
-Partimos de la estrella original y la seleccionamos
+Partimos de la estrella original y la **seleccionamos**
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-22.jpg|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-29.png|width=500px]]
 
+Si nos situamos sobre uno de sus bordes y volvemos a hacer click, **las flechas de las esquinas cambian**. Ahora las de las esquinas están curvadas, indicando que estamos en el **modo rotación**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-30.png|width=500px]]
 
 
 # TODO
