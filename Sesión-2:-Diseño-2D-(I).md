@@ -287,7 +287,7 @@ Para **crear un rectángulo** pinchamos en este icono:
 
 que se encuentra en la barra de herramientas de la izquierda
 
-El puntero del ratón cambiará de forma a **una cruz con un rectángulo**, para indicar que tenemos seleccionada la herramienta de creación de rectángulos
+El puntero del ratón cambiará de forma a **una cruz con un rectángulo**, para indicar que tenemos seleccionada la herramienta de creación de rectángulos. El rectángulo es del color actual, que estaba fijado en amarillo
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-48.jpg|width=500px]]
 
