@@ -240,7 +240,13 @@ Esto nos crea una **copia del objeto actual**, pero no lo vemos porque **se sit�
 
 ## Selección múltiple
 
+Se pueden **seleccionar múltiples objetos** para moverlos, escalarlos, rotalos, cambiar el color, etc, todos a la vez
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-39.jpg|width=500px]]
+
+Con la **herramienta de selección** activa, nos vamos a la parte superior izquierda del rectángulo que contendrá a todos los objetos y **dejamos apretado el botón izquierdo** mientras arrastramos el ratón para definir el rectángulo
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-40.jpg|width=500px]]
 
 ## Objetos predefinidos: Rectángulos, círculos y estrellas
 
