@@ -256,6 +256,25 @@ y **soltamos el botón izquierdo**. Ambas figuras quedan seleccionadas, como si 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-42.jpg|width=500px]]
 
+Y ahora podemos aplicar un **escalado**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-43.jpg|width=500px]]
+
+Una **rotación**:
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-44.jpg|width=500px]]
+
+Un **desplazamiento**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-45.jpg|width=500px]]
+
+Una **duplicación**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-46.jpg|width=500px]]
+
+Y un **cambio de color** entre otros:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-47.jpg|width=500px]]
+
 ## Objetos predefinidos: Rectángulos, círculos y estrellas
 
 ## Apilando objetos
