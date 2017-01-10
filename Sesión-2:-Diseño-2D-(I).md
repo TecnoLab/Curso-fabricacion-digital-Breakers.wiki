@@ -193,6 +193,12 @@ Este tipo de escalado **NO ES UNIFORME**, por lo que la figura se **deforma**. S
 
 ## Rotar
 
+Partimos de la estrella original y la seleccionamos
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-22.jpg|width=500px]]
+
+
+
 # TODO
 
 Guión:
