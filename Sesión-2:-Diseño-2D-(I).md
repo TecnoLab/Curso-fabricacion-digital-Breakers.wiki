@@ -213,27 +213,25 @@ Una vez que hemos terminado, **soltamos el botón izquierdo**. Si ahora volvemos
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-33.png|width=500px]]
 
+## Rellenando con color
+
+## Duplicando
+
+(control - D)
+
+## Selección múltiple
+
+## Objetos predefinidos: Rectángulos, círculos y estrellas
+
+## Apilando objetos
+
 # TODO
 
-Guión:
+Actividad 2: Dibujo libre: Arbol de navidad, paisaje
 
-Parte 1: Aprender inkscape:
-
- * Rellenarla con un color
- * Copiar estrellas: copy / paste  (Control-c, control-V)
- * Duplicar (control - D)
- * Cambiar el colores de las estrellas
- * Selección múltiple
- * Dupicar / linkar
- * Rectángulos
- * Hacer fondo. Idea de apilamiento: unos encima de otros
- * Más figuras: circulos, estrellas...
- * Actividad: Arbol de navidad, decorado
-
-Parte 2: Calcando
+Actividad 3: Técnica de calcar
 
 Stormtropper
 
-Actividad 2: Calco de una imagen
+Actividad 4: Camisetas personalizadas
 
-Actividad 3: Camisetas
