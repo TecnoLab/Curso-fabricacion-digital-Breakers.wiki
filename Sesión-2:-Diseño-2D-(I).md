@@ -252,7 +252,7 @@ Nos movemos hasta la esquina inferior derecha del rectángulo, de forma que amba
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-41.jpg|width=500px]]
 
-y *soltamos el botón izquierdo*. Ambas figuras quedan seleccionadas, como si se tratase de una sola
+y **soltamos el botón izquierdo**. Ambas figuras quedan seleccionadas, como si se tratase de una sola
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-42.jpg|width=500px]]
 
