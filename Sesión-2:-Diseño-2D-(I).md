@@ -232,11 +232,11 @@ Si queremos otro color, por ejemplo el rojo, sólo hay que volver a hacer click 
 
 Para duplicar un objeto, primero lo **seleccionamos** y después pulsamos **control-D**
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-37.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-37.jpg|width=500px]]
 
 Esto nos crea una **copia del objeto actual**, pero no lo vemos porque **se sitúa exactamente encima del original**. Nos situamos encima y lo **movemos** a otra parte del dibujo para verlo
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-38.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-38.jpg|width=500px]]
 
 ## Selección múltiple
 
