@@ -275,7 +275,26 @@ Y un **cambio de color** entre otros:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-47.jpg|width=500px]]
 
-## Objetos predefinidos: Rectángulos, círculos y estrellas
+## Objetos predefinidos
+
+Inkscape incluye **objetos predefinidos**: rectángulos, círculos / óvalos, estrellas, etc, que podemos usar en nuestros diseños 2D. Veremos cómo hacer algunos de ellos
+
+### Rectángulos
+
+Para **crear un rectángulo** pinchamos en este icono:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-rectangulo.png)
+
+que se encuentra en la barra de herramientas de la izquierda
+
+El puntero del ratón cambiará de forma a **una cruz con un rectángulo**, para indicar que tenemos seleccionada la herramienta de creación de rectángulos
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-48.jpg|width=500px]]
+
+
+### Círculos / Óvalos
+
+## Estrellas / Polígonos regulares
 
 ## Apilando objetos
 
