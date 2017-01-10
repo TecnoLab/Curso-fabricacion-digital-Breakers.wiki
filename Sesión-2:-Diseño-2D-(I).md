@@ -226,6 +226,8 @@ y luego hacemos **click en el color que queremos**, en la **paleta** de la parte
 
 Si queremos otro color, por ejemplo el rojo, sólo hay que volver a hacer click en el nuevo color
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-36.png|width=500px]]
+
 ## Duplicando
 
 (control - D)
