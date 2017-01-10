@@ -248,6 +248,14 @@ Con la **herramienta de selección** activa, nos vamos a la parte superior izqui
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-40.jpg|width=500px]]
 
+Nos movemos hasta la esquina inferior derecha del rectángulo, de forma que ambas figuras estén contenidas en él
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-41.jpg|width=500px]]
+
+y *soltamos el botón izquierdo*. Ambas figuras quedan seleccionadas, como si se tratase de una sola
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-42.jpg|width=500px]]
+
 ## Objetos predefinidos: Rectángulos, círculos y estrellas
 
 ## Apilando objetos
