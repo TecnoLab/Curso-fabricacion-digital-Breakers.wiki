@@ -216,6 +216,16 @@ Una vez que hemos terminado, **soltamos el botón izquierdo**. Si ahora volvemos
 
 ## Rellenando con color
 
+Para dar **color a nuestra** estrella, primero la **seleccionamos**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-34.png|width=500px]]
+
+y luego hacemos **click en el color que queremos**, en la **paleta** de la parte inferior
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-35.png|width=500px]]
+
+Si queremos otro color, por ejemplo el rojo, sólo hay que volver a hacer click en el nuevo color
+
 ## Duplicando
 
 (control - D)
