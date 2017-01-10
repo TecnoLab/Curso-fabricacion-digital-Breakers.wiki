@@ -197,10 +197,21 @@ Partimos de la estrella original y la **seleccionamos**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-29.png|width=500px]]
 
-Si nos situamos sobre uno de sus bordes y volvemos a hacer click, **las flechas de las esquinas cambian**. Ahora las de las esquinas están curvadas, indicando que estamos en el **modo rotación**. En el centro aparece una cruz: es el **centro de rotación**
+Si nos situamos sobre uno de sus bordes y volvemos a hacer *click*, **las flechas de las esquinas cambian**. Ahora las de las esquinas están curvadas, indicando que estamos en el **modo rotación**. En el centro aparece una cruz: es el **centro de rotación**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-30.png|width=500px]]
 
+Para rotar llevamos el ratón a una de las **flechas curvas** de las esquinas:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-31.png|width=500px]]
+
+Dejamos apretado el **botón izquierdo** y arrastramos el ratón para realizar la rotación:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-32.png|width=500px]]
+
+Una vez que hemos terminado, **soltamos el botón izquierdo**. Si ahora volvemos a pinchar en uno de los bordes, cambiamos al modo de escalado
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-33.png|width=500px]]
 
 # TODO
 
@@ -208,7 +219,6 @@ Guión:
 
 Parte 1: Aprender inkscape:
 
- * Rotar
  * Rellenarla con un color
  * Copiar estrellas: copy / paste  (Control-c, control-V)
  * Duplicar (control - D)
