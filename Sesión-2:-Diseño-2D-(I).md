@@ -240,6 +240,8 @@ Esto nos crea una **copia del objeto actual**, pero no lo vemos porque **se sit�
 
 ## Selección múltiple
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-39.jpg|width=500px]]
+
 ## Objetos predefinidos: Rectángulos, círculos y estrellas
 
 ## Apilando objetos
