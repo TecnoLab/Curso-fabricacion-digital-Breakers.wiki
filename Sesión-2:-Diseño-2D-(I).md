@@ -291,7 +291,7 @@ El puntero del ratón cambiará de forma a **una cruz con un rectángulo**, para
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-48.jpg|width=500px]]
 
-Colocamos el puntero del ratón en la zona de la pantalla donde queremos colocar la **esquina superior izquierda del rectángulo**. Dejamos apretado el **botón izquierdo** y movemos el ratón hacia la **esquina inferior derecha**. Vemos cómo el rectángulo amarillo va apareciendo.
+Ponemos el puntero del ratón en la zona de la pantalla donde queremos colocar la **esquina superior izquierda del rectángulo**. Dejamos apretado el **botón izquierdo** y movemos el ratón hacia la **esquina inferior derecha**. Vemos cómo el rectángulo amarillo va apareciendo.
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-49.jpg|width=500px]]
 
