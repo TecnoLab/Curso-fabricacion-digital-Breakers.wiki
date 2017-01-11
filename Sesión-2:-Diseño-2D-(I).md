@@ -333,6 +333,18 @@ Para crear un círculo hacemos lo mismo, pero en vez de un rectángulo, ahora ha
 
 ## Estrellas / Polígonos regulares
 
+Para crear estrellas pinchamos en este icono:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-estrella.png)
+
+El puntero del ratón cambiará de forma a **una cruz con una estrella**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-57.jpg|width=500px]]
+
+ Posicionamos el puntero del ratón donde queremos que esté el **centro de la estrella** y dejamos apretado el botón izquierdo
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-58.jpg|width=500px]]
+
 ## Apilando objetos
 
 # TODO
