@@ -309,6 +309,16 @@ Apretando la **tecla ESC** se quita la selección
 
 ### Círculos / Óvalos
 
+Para crear un **círculo** o un **óvalo** pinchamos en este icono:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-circulo.png)
+
+que se encuentra en la barra de herramientas de la izquierda
+
+El puntero del ratón cambiará de forma a **una cruz con un círculo**, para indicar que tenemos seleccionada la herramienta de creación de círculos/óvalos. El círculo es del color actual, que estaba fijado en azul
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-53.jpg|width=500px]]
+
 ## Estrellas / Polígonos regulares
 
 ## Apilando objetos
