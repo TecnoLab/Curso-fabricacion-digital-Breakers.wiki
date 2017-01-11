@@ -325,7 +325,7 @@ Primero crearemos un **óvalo**. Se hace igual que con los rectángulos. Nos sit
 
 Nos situamos en la esquina inferior derecha del rectángulo que contiene al óvalo y **soltamos** el botón izquierdo. Nos aparecerá un óvalo que está seleccionado. Podemos cambiar el aspecto del óvalo moviendo las flechas de la selección
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-55.jpg|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-55.png|width=500px]]
 
 Para crear un círculo hacemos lo mismo, pero en vez de un rectángulo, ahora hay que definir un cuadrado
 
