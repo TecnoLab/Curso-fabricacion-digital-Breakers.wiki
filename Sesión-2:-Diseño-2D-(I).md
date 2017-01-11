@@ -341,11 +341,11 @@ El puntero del ratón cambiará de forma a **una cruz con una estrella**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-57.jpg|width=500px]]
 
- Posicionamos el puntero del ratón donde queremos que esté el **centro de la estrella** y dejamos apretado el botón izquierdo. Arrastramos el ratón hasta la posición donde queremos situar una de las puntas de la estrella
+ Posicionamos el puntero del ratón donde queremos que esté el **centro de la estrella** y dejamos apretado el botón izquierdo. Arrastramos el ratón hasta la posición donde queremos situar una de sus puntas
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-58.jpg|width=500px]]
 
-Soltamos el botón izquierdo, y tenemos nuestra estrella, que estará seleccionada
+**Soltamos el botón izquierdo**. Ya tenemos nuestra estrella, que estará seleccionada
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-59.jpg|width=500px]]
 
