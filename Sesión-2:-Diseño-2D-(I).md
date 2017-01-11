@@ -319,6 +319,11 @@ El puntero del ratón cambiará de forma a **una cruz con un círculo**, para in
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-53.jpg|width=500px]]
 
+Primero crearemos un **óvalo**. Se hace igual que con los rectángulos. Nos situamos en la esquina superior izquierda del rectángulo que contedrá el óvalo, dejamos pulsado el botón izquierdo y arrastramos el ratón
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-54.jpg|width=500px]]
+
+
 ## Estrellas / Polígonos regulares
 
 ## Apilando objetos
