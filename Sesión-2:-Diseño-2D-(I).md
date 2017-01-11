@@ -349,6 +349,16 @@ El puntero del ratón cambiará de forma a **una cruz con una estrella**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-59.jpg|width=500px]]
 
+Para hacer un **pentágono**, primero creamos una estrella, igual que antes:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-60.jpg|width=500px]]
+
+A continuación nos vamos a la barra superior y pinchamos en el **pentágono** que está a la izquierda de la estrella
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-61.jpg|width=500px]]
+
+Podemos crear cualquier **otro polígono regular** cambiando el número de esquinas en la caja que está en la parte superior a la derecha de la estrella
+
 ## Apilando objetos
 
 # TODO
