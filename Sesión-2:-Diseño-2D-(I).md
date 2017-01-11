@@ -295,6 +295,15 @@ Ponemos el puntero del ratón en la zona de la pantalla donde queremos colocar l
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-49.jpg|width=500px]]
 
+**Soltamos el botón izquierdo** para finalizar el rectángulo. Cambiamos el color a azul
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-50.jpg|width=500px]]
+
+Apretando la **tecla ESC** se quita la selección
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-51.jpg|width=500px]]
+
+
 ### Círculos / Óvalos
 
 ## Estrellas / Polígonos regulares
