@@ -396,6 +396,7 @@ Ahora le damos a la **tecla de retroceso de página** para traer el rectángulo 
 
 Para que practiquen lo aprendido, se les deja que dibujen lo que quieran. Para los que no están inspirados y no saben qué hacer, se les propone un **árbol de navidad** para que lo decoren con estrellas y círculos de colores
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-2/arbol-navidad-modelo.png|width=500px]]
 
 # TODO
 
