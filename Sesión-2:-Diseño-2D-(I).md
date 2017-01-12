@@ -404,7 +404,7 @@ Este es un dibujo hecho por uno de breakers: **Daniel**. Es una galaxia
 
 Algunos breakers trabajando en sus dibujos:
 
-| [[|width=400px]]  |  [[|width=400px]]  |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-2/sesion-2-actividad-2-foto-01.jpg|width=400px]]  |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-2/sesion-2-actividad-2-foto-02.jpg|width=400px]]  |
 |-------|---------|
 
 # Actividad 3: Calcando dibujos
