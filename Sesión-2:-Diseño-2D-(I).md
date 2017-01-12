@@ -398,9 +398,11 @@ Para que practiquen lo aprendido, se les deja que dibujen lo que quieran. Para l
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-2/arbol-navidad-modelo.png|width=500px]]
 
-# TODO
+Este es un dibujo hecho por uno de breakers: Daniel. Es una galaxia
 
-Actividad 2: Dibujo libre: Arbol de navidad, paisaje
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-2/galaxia-dani.png|width=500px]]
+
+# TODO
 
 Actividad 3: Técnica de calcar
 
