@@ -409,7 +409,13 @@ Algunos breakers trabajando en sus dibujos:
 
 # Actividad 3: Calcando dibujos
 
-TODO
+Dibujar bien no es fácil. Sin embargo, los que no sabemos dibujar bien, podemos recurrir a la **técnica de calcado**: se saca una foto del objeto que se quiere dibujar, o bien se busca por internet. Se importa la foto en inkscape y sobre ella se van calcando los contornos o las partes que nos interesen, **usando líneas rectas y curvas**. Luego se quita la foto del fondo. Los resultados son alucinantes :-)
+
+En la primera parte de esta actividad se enseña a calcar. Y en la segunda caca uno calca la imagen que quiera, para practicar
+
+## Aprendiendo la técnica de calcado
+
+## Practicando el calcado
 
 # Actividad 4: Camisetas personalizadas
 
