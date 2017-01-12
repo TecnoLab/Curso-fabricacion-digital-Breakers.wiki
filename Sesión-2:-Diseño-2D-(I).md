@@ -436,7 +436,7 @@ Para calcar correctamente, primero hay que **aprender a hacer curvas**. Se hacen
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-dibujar-rectas-curvas.png)
 
-Situamos el **primer vértice**, de la base inferior de un pétalo, haciendo **click en el botón izquierdo**
+Situamos el **primer vértice**, de la base inferior de un pétalo, haciendo **click con el botón izquierdo**
 
 
 
