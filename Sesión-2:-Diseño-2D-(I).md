@@ -375,6 +375,10 @@ El rectángulo se coloca **detrás del pentágono**, que fue la última figura c
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-64.jpg|width=500px]]
 
+Si seguimos dándole a **avance de página** el rectángulo se irá situando detrás de los diferentes objetos hasta llegar al fondo. También se puede llegar directamente al fondo con la **tecla de fin** (end), y al comienzo con la **tecla inicio** (home)
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-65.jpg|width=500px]]
+
 # TODO
 
 Actividad 2: Dibujo libre: Arbol de navidad, paisaje
