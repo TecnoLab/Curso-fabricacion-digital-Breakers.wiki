@@ -371,6 +371,10 @@ Por defecto, el último objeto dibujado siempre aparece **encima de los demás**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-63.jpg|width=500px]]
 
+El rectángulo se coloca **detrás del pentágono**, que fue la última figura creada. Si volvemos a pulsar avance de página, **bajará una posición más** y se colocará detrás de la estrella
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-64.jpg|width=500px]]
+
 # TODO
 
 Actividad 2: Dibujo libre: Arbol de navidad, paisaje
