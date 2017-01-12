@@ -392,7 +392,7 @@ Ahora le damos a la **tecla de retroceso de página** para traer el rectángulo 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-68.png|width=500px]]
 
 
-## Actividad 2: Dibujo libre
+# Actividad 2: Dibujo libre
 
 Para que practiquen lo aprendido, se les deja que dibujen lo que quieran. Para los que no están inspirados y no saben qué hacer, se les propone un **árbol de navidad** para que lo decoren con estrellas y círculos de colores
 
@@ -402,11 +402,11 @@ Este es un dibujo hecho por uno de breakers: Daniel. Es una galaxia
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-2/galaxia-dani.png|width=500px]]
 
-# TODO
+# Actividad 3: Calcando dibujos
 
-Actividad 3: Técnica de calcar
+TODO
 
-Stormtropper
+# Actividad 4: Camisetas personalizadas
 
-Actividad 4: Camisetas personalizadas
+TODO
 
