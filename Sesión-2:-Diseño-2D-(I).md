@@ -389,7 +389,7 @@ Para practicar más, vamos a poner el rectángulo azul **encima de las estrellas
 
 Ahora le damos a la **tecla de retroceso de página** para traer el rectángulo hacia adelante
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-68.jpg|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-68.png|width=500px]]
 
 # TODO
 
