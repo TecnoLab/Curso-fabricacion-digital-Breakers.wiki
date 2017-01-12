@@ -367,6 +367,9 @@ Vamos a poner un **fondo de color** a nuestro dibujo. Seleccionamos el color que
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-62.jpg|width=500px]]
 
+Por defecto, el último objeto dibujado siempre aparece **encima de los demás**. Pero nosotros lo que queremos es que este objeto esté detrás. Con el rectángulo seleccionado, pulsamos la **tecla de avance de página** (av. pag)
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-63.jpg|width=500px]]
 
 # TODO
 
