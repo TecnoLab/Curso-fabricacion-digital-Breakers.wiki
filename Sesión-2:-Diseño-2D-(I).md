@@ -379,9 +379,13 @@ Si seguimos dándole a **avance de página** el rectángulo se irá situando det
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-65.jpg|width=500px]]
 
-Ahora ajustamos el tamaño del rectángulo del fondo para que abarque todas las figuras
+Ahora **ajustamos el tamaño del rectángulo** del fondo para que abarque todas las figuras
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-66.jpg|width=500px]]
+
+Para practicar más, vamos a poner el rectángulo azul **encima de las estrellas**. Lo movemos, y vemos que está por detrás
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-67.jpg|width=500px]]
 
 # TODO
 
