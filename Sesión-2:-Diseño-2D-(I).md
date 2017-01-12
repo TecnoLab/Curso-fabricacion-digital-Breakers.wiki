@@ -379,6 +379,10 @@ Si seguimos dándole a **avance de página** el rectángulo se irá situando det
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-65.jpg|width=500px]]
 
+Ahora ajustamos el tamaño del rectángulo del fondo para que abarque todas las figuras
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-66.jpg|width=500px]]
+
 # TODO
 
 Actividad 2: Dibujo libre: Arbol de navidad, paisaje
