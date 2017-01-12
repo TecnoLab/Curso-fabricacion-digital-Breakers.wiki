@@ -413,7 +413,11 @@ Dibujar bien no es fácil. Sin embargo, los que no sabemos dibujar bien, podemos
 
 En la primera parte de esta actividad se enseña a calcar. Y en la segunda caca uno calca la imagen que quiera, para practicar
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad-3-foto-01.jpg|width=500px]]
+
 ## Aprendiendo la técnica de calcado
+
+
 
 ## Practicando el calcado
 
