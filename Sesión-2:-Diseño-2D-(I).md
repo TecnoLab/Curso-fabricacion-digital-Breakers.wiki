@@ -398,6 +398,13 @@ Para que practiquen lo aprendido, se les deja que dibujen lo que quieran. Para l
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-2/arbol-navidad-modelo.png|width=500px]]
 
+## Material necesario
+|                 |              |
+|-----------------|--------------|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
+
+
+## Fotos
 Este es un dibujo hecho por uno de breakers: **Daniel**. Es una galaxia
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-2/galaxia-dani.png|width=500px]]
@@ -414,6 +421,12 @@ Dibujar bien no es fácil. Sin embargo, los que no sabemos dibujar bien, podemos
 En la primera parte de esta actividad se enseña a calcar. Y en la segunda caca uno calca la imagen que quiera, para practicar
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad-3-foto-01.jpg|width=500px]]
+
+## Material necesario:
+
+|                 |              |
+|-----------------|--------------|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
 
 ## Aprendiendo la técnica de calcado
 
