@@ -391,6 +391,12 @@ Ahora le damos a la **tecla de retroceso de página** para traer el rectángulo 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-68.png|width=500px]]
 
+
+## Actividad 2: Dibujo libre
+
+Para que practiquen lo aprendido, se les deja que dibujen lo que quieran. Para los que no están inspirados y no saben qué hacer, se les propone un **árbol de navidad** para que lo decoren con estrellas y círculos de colores
+
+
 # TODO
 
 Actividad 2: Dibujo libre: Arbol de navidad, paisaje
