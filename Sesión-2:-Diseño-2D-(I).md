@@ -387,6 +387,10 @@ Para practicar más, vamos a poner el rectángulo azul **encima de las estrellas
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-67.jpg|width=500px]]
 
+Ahora le damos a la **tecla de retroceso de página** para traer el rectángulo hacia adelante
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-68.jpg|width=500px]]
+
 # TODO
 
 Actividad 2: Dibujo libre: Arbol de navidad, paisaje
