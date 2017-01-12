@@ -428,9 +428,15 @@ En la primera parte de esta actividad se enseña a calcar. Y en la segunda caca 
 |-----------------|--------------|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
 
+## Aprendiendo a hacer curvas
+
+Flor
+Nube
+
+
 ## Aprendiendo la técnica de calcado
 
-
+stormtroper
 
 ## Practicando el calcado
 
