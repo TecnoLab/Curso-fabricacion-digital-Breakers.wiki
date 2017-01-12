@@ -363,6 +363,11 @@ Podemos crear cualquier **otro polígono regular** cambiando el número de esqui
 
 ## Apilando objetos
 
+Vamos a poner un **fondo de color** a nuestro dibujo. Seleccionamos el color que queremos y hacemos un rectángulo
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-62.jpg|width=500px]]
+
+
 # TODO
 
 Actividad 2: Dibujo libre: Arbol de navidad, paisaje
