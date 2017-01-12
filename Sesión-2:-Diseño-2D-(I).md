@@ -13,7 +13,7 @@ En la sesión 2 empezamos con el **diseño en 2D**, utilizando la herramienta li
 * [Actividad 1: Aprendizaje de Inkscape](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-2:-Dise%C3%B1o-2D-(I)#actividad-1-aprendizaje-de-inkscape) (30min)
 * [Actividad 2: Dibujo libre](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-2:-Dise%C3%B1o-2D-(I)#actividad-2-dibujo-libre) (1h)
 * Descanso (30min)
-* Actividad 3: Calcando dibujos (1h)
+* [Actividad 3: Calcando dibujos](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-2:-Dise%C3%B1o-2D-(I)#actividad-3-calcando-dibujos) (1h)
 * Actividad 4: Camisetas personalizadas (1h)
 
 # Fotos
