@@ -430,6 +430,18 @@ En la primera parte de esta actividad se enseña a calcar. Y en la segunda caca 
 
 ## Aprendiendo a hacer curvas
 
+Para calcar correctamente, primero hay que **aprender a hacer curvas**. Se hacen con la misma herramienta que la usada para las líneas rectas. Como ejemplo, se hará un flor.
+
+ Creamos un documento nuevo y le damos al icono de **dibujar curvas de Bezier** y **líneas rectas**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-dibujar-rectas-curvas.png)
+
+Situamos el **primer vértice**, de la base inferior de un pétalo, haciendo **click en el botón izquierdo**
+
+
+
+
+###Notas
 Flor
 Nube
 
