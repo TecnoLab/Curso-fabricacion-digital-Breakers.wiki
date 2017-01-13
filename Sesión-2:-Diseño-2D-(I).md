@@ -523,6 +523,14 @@ Se *carga* la imagen en inkscape, en la capa actual
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-20.jpg|width=500px]]
 
+La ventana donde están las capas se muestra pulsando en este icono
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/inkscape-icono-capas.jpg)
+
+Aparece la información en la parte de la derecha. De momento sólo tenemos una capa, denominada "Capa 1"
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-21.jpg|width=500px]]
+
 ### Notas
 -Abrir ventana de capas  
 -Bloquear imagen  
