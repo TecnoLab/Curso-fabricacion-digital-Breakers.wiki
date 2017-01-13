@@ -431,19 +431,25 @@ En la primera parte de esta actividad se enseña a calcar. Y en la segunda caca 
 
 ## Aprendiendo a hacer curvas
 
-Para calcar correctamente, primero hay que **aprender a hacer curvas**. Se hacen con la misma herramienta que la usada para las líneas rectas. Como ejemplo, se hará un flor.
+Para calcar correctamente, primero hay que **aprender a hacer curvas**. Se hacen con la misma herramienta que la usada para las líneas rectas. Como ejemplo se hará **una flor**.
 
  Creamos un documento nuevo y le damos al icono de **dibujar curvas de Bezier** y **líneas rectas**:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-icono-dibujar-rectas-curvas.png)
 
-Situamos el **primer vértice**, de la base inferior de un pétalo, haciendo **click con el botón izquierdo**
+Comenzamos **un pétalo**. Situamos el **primer vértice** haciendo **click con el botón izquierdo**
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-02.png|width=500px]]
 
+Ahora colocamos el segundo vértice en la parte superior del pétalo, que queremos que sea curvo. Para ello **dejamos apretado el botón izquierdo** y **arastramos el ratón hacia la derecha**
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-03.png|width=500px]]
+
+Con ello estamos definiendo la **pendiente de la curva** en ese punto. Ahora **soltamos el botón izquierdo** y nos vamos a la base del pétalo
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-04.png|width=500px]]
 
 ###Notas
-Flor
 Nube
 
 
