@@ -461,8 +461,17 @@ Soltamos el botón y nos movemos a la base del nuevo pétalo.
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-07.png|width=500px]]
 
+Vamos a por el tercer pétalo. La única diferencia es la pendiente de la curva
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-08.png|width=500px]]
 
+Hacemos lo mismo el con resto de pétalos, hasta llegar al último
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-09.png|width=500px]]
+
+El último vértice lo hacemos coincidir con el primero, para tener un contorno cerrado. Ya tenemos una primera versión de nuestra flor
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-10.png|width=500px]]
 
 ###Notas
 Nube
