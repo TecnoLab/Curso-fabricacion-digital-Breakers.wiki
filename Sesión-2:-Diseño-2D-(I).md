@@ -532,7 +532,6 @@ Aparece la información en la parte de la derecha. De momento sólo tenemos una 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-22.jpg|width=500px]]
 
 ### Notas
--Abrir ventana de capas  
 -Bloquear imagen  
 -Crear capa nueva  
 -Empezar a calcar  
