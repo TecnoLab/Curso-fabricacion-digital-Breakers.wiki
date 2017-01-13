@@ -524,10 +524,10 @@ Se *carga* la imagen en inkscape, en la capa actual
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-20.jpg|width=500px]]
 
 ### Notas
--Abrir ventana de capas
--Bloquear imagen
--Crear capa nueva
--Empezar a calcar
+-Abrir ventana de capas  
+-Bloquear imagen  
+-Crear capa nueva  
+-Empezar a calcar  
 
 ## Practicando el calcado
 
