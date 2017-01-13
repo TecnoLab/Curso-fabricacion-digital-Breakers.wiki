@@ -260,8 +260,8 @@ Y ahora podemos aplicar un **escalado**:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-43.jpg|width=500px]]
 
-
 Una **rotación**:
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-inkscape-pantallazo-44.jpg|width=500px]]
 
 Un **desplazamiento**:
