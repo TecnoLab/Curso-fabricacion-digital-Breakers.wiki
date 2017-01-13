@@ -511,6 +511,19 @@ En la segunda fila aparece un casco muy chulo. Es el que utilizaremos para calca
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-18.jpg|width=500px]]
 
+Creamos un **documento nuevo** en inkscape y le damos a la opción **archivo/importar**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-19.jpg|width=500px]]
+
+Nos aparecerá un diálogo para **seleccionar el fichero donde está la imagen**. Lo seleccionamos y pulsamos en **Abrir**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-21.jpg|width=500px]]
+
+Se carga la imagen en inkscape, en la capa actual
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-20.jpg|width=500px]]
+
+
 ## Practicando el calcado
 
 # Actividad 4: Camisetas personalizadas
