@@ -489,9 +489,9 @@ Y también podemos hacer lo mismo sobre los **tiradores**, para **cambiar la pen
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-14.png|width=500px]]
 
-###Notas
-Nube
+## Practicando las curvas
 
+Nube
 
 ## Aprendiendo la técnica de calcado
 
