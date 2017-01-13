@@ -459,6 +459,11 @@ Repetimos el proceso. Nos situamos en el extremo del pétalo, dejamos apretado e
 
 Soltamos el botón y nos movemos a la base del nuevo pétalo. 
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-07.png|width=500px]]
+
+
+
+
 ###Notas
 Nube
 
