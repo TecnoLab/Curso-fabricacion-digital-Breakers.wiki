@@ -487,7 +487,7 @@ Si hacemos click en el vértice superior del primer pétalo, aparecerá la **rec
 
 Y también podemos hacer lo mismo sobre los **tiradores**, para **cambiar la pendiente** de la curva
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-13.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-14.png|width=500px]]
 
 ###Notas
 Nube
