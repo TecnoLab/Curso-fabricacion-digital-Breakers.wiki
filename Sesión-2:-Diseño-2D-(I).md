@@ -491,7 +491,13 @@ Y también podemos hacer lo mismo sobre los **tiradores**, para **cambiar la pen
 
 ## Practicando las curvas
 
-Nube
+Para practicar con las curvas, se propone hacer **una nube**. Cada uno hace la suya. Esta es la de referencia:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-15.png|width=500px]]
+
+Y estos son todos sus puntos
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-16.png|width=500px]]
 
 ## Aprendiendo la técnica de calcado
 
