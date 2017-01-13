@@ -501,7 +501,12 @@ Y estos son todos sus puntos
 
 ## Aprendiendo la técnica de calcado
 
-stormtroper
+Para aprender a calcar podemos usar cualquier imagen. Sin embargo, como a mí me gusta mucho **Starwars**, voy a utilizar un **casco de un soldado imperial** :-)
+
+Abrimos el navegador y buscamos en google **soldado imperial**
+
+
+
 
 ## Practicando el calcado
 
