@@ -543,6 +543,7 @@ Vamos a **crear una capa nueva**, encima de la actual, donde **calcaremos** la i
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-25.jpg|width=500px]]
 
+Se abre una ventana de diálogo para introducir el **nombre de la nueva capa**. Dejamos el que está: "Capa 2" y le damos a **"añadir"**
 
 ### Notas
 -Crear capa nueva  
