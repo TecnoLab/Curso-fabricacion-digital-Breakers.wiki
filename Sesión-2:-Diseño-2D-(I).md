@@ -542,7 +542,6 @@ Ahora la imagen ya no está seleccionada, ni lo podremos hacer pinchando con el 
 
 
 ### Notas
--Bloquear imagen  
 -Crear capa nueva  
 -Empezar a calcar  
 
