@@ -473,6 +473,15 @@ El último vértice lo hacemos coincidir con el primero, para tener un contorno 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-10.png|width=500px]]
 
+Si entramos en el **modo edición** podemos ver todos los puntos creados
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-11.png|width=500px]]
+
+Si hacemos click en el vértice superior del primer pétalo, aparecerá la **recta tangente** a la curva que pasa por ese punto. Los puntos de los extremos se llaman **tiradores**
+
+
+
+
 ###Notas
 Nube
 
