@@ -449,6 +449,16 @@ Con ello estamos definiendo la **pendiente de la curva** en ese punto. Ahora **s
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-04.png|width=500px]]
 
+Hacemos **click con el botón izquierdo** para fijar el vértice. Ya tenemos un pétalo terminado y comenzamos el siguiente
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-05.png|width=500px]]
+
+Repetimos el proceso. Nos situamos en el extremo del pétalo, dejamos apretado el botón izquierdo y arastramos el ratón para definir la pendiente de la curva:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-06.png|width=500px]]
+
+Soltamos el botón y nos movemos a la base del nuevo pétalo. 
+
 ###Notas
 Nube
 
