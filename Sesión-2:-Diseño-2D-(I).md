@@ -531,6 +531,16 @@ Aparece la información en la parte de la derecha. De momento sólo tenemos una 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-22.jpg|width=500px]]
 
+Para calcar necesitamos **bloquear la imagen**, de forma que **no se pueda seleccionar**. Esto lo hacemos pinchando en el **candado** de la capa 1
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-23.jpg|width=500px]]
+
+Ahora la imagen ya no está seleccionada, ni lo podremos hacer pinchando con el ratón
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-24.jpg|width=500px]]
+
+
+
 ### Notas
 -Bloquear imagen  
 -Crear capa nueva  
