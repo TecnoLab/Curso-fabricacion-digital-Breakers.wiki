@@ -539,6 +539,9 @@ Ahora la imagen ya no está seleccionada, ni lo podremos hacer pinchando con el 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-24.jpg|width=500px]]
 
+Vamos a **crear una capa nueva**, encima de la actual, donde **calcaremos** la imagen. Pinchamos en el símbolo del más en la ventana de las capas
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-25.jpg|width=500px]]
 
 
 ### Notas
