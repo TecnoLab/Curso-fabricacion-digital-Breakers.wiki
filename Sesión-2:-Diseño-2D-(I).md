@@ -503,10 +503,13 @@ Y estos son todos sus puntos
 
 Para aprender a calcar podemos usar cualquier imagen. Sin embargo, como a mí me gusta mucho **Starwars**, voy a utilizar un **casco de un soldado imperial** :-)
 
-Abrimos el navegador y buscamos en google **soldado imperial**
+Abrimos el navegador y buscamos en google **soldado imperial**. Buscamos en imágenes
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-17.jpg|width=500px]]
 
+En la segunda fila aparece un casco muy chulo. Es el que utilizaremos para calcar. Pinchamos en la imagen y la descargamos con el botón derecho
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-18.jpg|width=500px]]
 
 ## Practicando el calcado
 
