@@ -621,7 +621,7 @@ Estos son algunos de los **dibujos** hechos por los **breakers**:
 
 |    |     |
 |----|-----|
-| Hola | Hola |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/tribalFalcon-1.png]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/tribalFalcon-2.png]] |
 
 
 # Actividad 4: Camisetas personalizadas
