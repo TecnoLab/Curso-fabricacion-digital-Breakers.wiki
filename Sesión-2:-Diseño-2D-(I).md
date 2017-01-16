@@ -575,8 +575,11 @@ Para verlo mejor vamos a **ocultar la imagen**. Para ello pinchamos en el **ojo*
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-33.png|width=500px]]
 
+Volvemos a visualizar la imagen de la capa 1 (Pinchando de nuevo en el icono del ojo) y entrando en el **modo edición** para ver **los puntos del contorno**. Ahora podemos mover los puntos, y modificar los tiradores de las curvas para adaptarlas mejor al contorno. 
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-34.png|width=500px]]
+
 ### Notas
--Empezar a calcar  
 
 ## Practicando el calcado
 
