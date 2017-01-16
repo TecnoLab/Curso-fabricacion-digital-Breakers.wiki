@@ -655,10 +655,11 @@ En la última actividad nos vamos a **crear nuestras propias camisetas personali
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/tabla-madera-cocina.jpg|width=200px]]  | **Tabla de cortar**. IKEA. Dimensiones: 18x21cm. [Enlace en Ikea](http://www.ikea.com/es/es/catalog/products/00309829/) |
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cuter.jpg|width=200px]]   | Cuters
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/camiseta-blanca.jpg|width=200px]]  | Camisetas blancas. Compradas en Decathlon. [Enlace en Decathlon](https://www.decathlon.es/camiseta-mc-de-algodon-hombre-id_3185449.html) |
-|  | Ceras duras |
-|  | Sacapuntas  |
-|  | Plancha     |
-|  | Cartón      |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/ceras-duras.jpg|width=200px]] | Ceras duras |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sacapuntas.jpg|width=200px]] | Sacapuntas  |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/plancha.jpg|width=200px]] | Plancha     |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cartones.jpg|width=200px]]   | Cajas de cartón (de 4mm de grosor), para cortar un trozo de unos 30x40cm
+
 
 
 
