@@ -641,7 +641,10 @@ Este es un **logo** con un **Tigre** hecho por **Mauricio**
 
 # Actividad 4: Camisetas personalizadas
 
-En la última actividad nos vamos a **crear nuestras propias camisetas personalizadas**. Como todavía **NO** tenemos la **cortadora de vinilo**, usaremos un **método manual**: Imprimiremos en un papel los diseños digitales, los cortaremos a mano y usaremos ceras duras para fijar las dibujos a la camiseta, usando una plancha. Se puede encontrar más información en este vídeo de youtube
+En la última actividad nos vamos a **crear nuestras propias camisetas personalizadas**. Como todavía **NO** tenemos la **cortadora de vinilo**, usaremos un **método manual**: Imprimiremos en un papel los diseños digitales, los cortaremos a mano y usaremos ceras duras para fijar las dibujos a la camiseta, usando una plancha. 
+
+[Se puede encontrar más información en este vídeo de youtube](https://www.youtube.com/watch?v=aorJr0wqvjo)
+
 
 # Descargas
 
