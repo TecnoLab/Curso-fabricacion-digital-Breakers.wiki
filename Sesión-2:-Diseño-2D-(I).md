@@ -583,7 +583,26 @@ Pasamos ahora a **los contornos interiores**. Por ejemplo el del **ojo izquierdo
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-35.png|width=500px]]
 
-### Notas
+Al terminar, editamos los puntos y los recolocamos para ajustarlos mejor
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-36.png|width=500px]]
+
+Si desactivamos la imagen podemos ver cómo ha quedado el contorno
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-37.png|width=500px]]
+
+Lo rellenamos de color negro
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-38.png|width=500px]]
+
+Pasamos al ojo derecho. Repetimos el proceso
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-39.png|width=500px]]
+
+Ocultamos la imagen y lo rellenamos de negro. El casco se va pareciendo :-)
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-40.png|width=500px]]
+
 
 ## Practicando el calcado
 
