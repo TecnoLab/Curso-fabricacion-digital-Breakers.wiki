@@ -603,6 +603,14 @@ Ocultamos la imagen y lo rellenamos de negro. El casco se va pareciendo :-)
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-40.png|width=500px]]
 
+Nos fijamos en más detalles del casco y los vamos haciendo. Algunos son simples líneas. Otros son contornos
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-41.png|width=500px]]
+
+Finalmente ocultamos la imagen y **¡Ya tenemos nuestro casco de soldado imperial!**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-42.png|width=500px]]
+
 
 ## Practicando el calcado
 
