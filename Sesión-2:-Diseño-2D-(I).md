@@ -648,6 +648,11 @@ En la última actividad nos vamos a **crear nuestras propias camisetas personali
 [![Click to see the youtube video](http://img.youtube.com/vi/aorJr0wqvjo/0.jpg)](https://www.youtube.com/watch?aorJr0wqvjo)
 
 ## Material necesario
+|                 |              |
+|-----------------|--------------|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
+|   |  Impresora 2D |
+
 
 
 # Descargas
