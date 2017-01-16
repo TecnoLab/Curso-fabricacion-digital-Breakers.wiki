@@ -579,6 +579,10 @@ Volvemos a visualizar la imagen de la capa 1 (Pinchando de nuevo en el icono del
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-34.png|width=500px]]
 
+Pasamos ahora a **los contornos interiores**. Por ejemplo el del **ojo izquierdo**. Hacemos zoom y repetimos el proceso
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-35.png|width=500px]]
+
 ### Notas
 
 ## Practicando el calcado
