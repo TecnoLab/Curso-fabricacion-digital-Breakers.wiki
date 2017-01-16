@@ -623,6 +623,7 @@ Estos son algunos de los **dibujos** hechos por los **breakers**:
 |----|-----|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/tribalFalcon-1.png]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/tribalFalcon-2.png]] |
 
+Esta es un **Halcón trival**, hecho por **Daniel** a partir de una imagen real de un halcón volando. Ha usado las proporciones de la imagen pero reinterpretando por completo el dibujo
 
 # Actividad 4: Camisetas personalizadas
 
