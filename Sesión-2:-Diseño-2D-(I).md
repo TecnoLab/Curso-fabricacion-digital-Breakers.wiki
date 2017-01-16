@@ -551,6 +551,10 @@ Nos aparecerá **una capa nueva** en la ventana de la derecha, encima de la actu
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-27.jpg|width=500px]]
 
+Nos preparamos para calcar. Buscamos un punto donde comenzar. Pinchamos en la **herramienta de dibujar rectar/curvas**. Hacemos zoom para ver mejor el contorno que vamos a calcar
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-28.jpg|width=500px]]
+
 ### Notas
 -Empezar a calcar  
 
