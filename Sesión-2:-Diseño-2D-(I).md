@@ -645,6 +645,8 @@ En la última actividad nos vamos a **crear nuestras propias camisetas personali
 
 [Se puede encontrar más información en este vídeo de youtube](https://www.youtube.com/watch?v=aorJr0wqvjo)
 
+[![Click to see the youtube video](http://img.youtube.com/vi/aorJr0wqvjo/0.jpg)](https://www.youtube.com/watch?aorJr0wqvjo)
+
 ## Material necesario
 
 
