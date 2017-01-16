@@ -666,6 +666,14 @@ En la última actividad nos vamos a **crear nuestras propias camisetas personali
 
 Primero los breakers crean los diseños en 2D que quieren poner en las camisetas, con Inkscape
 
+[[https://raw.githubusercontent.com/TecnoLab/Curso-fabricacion-digital-Breakers/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-43.jpg|width=500px]]
+
+Se exportan a **fichero PDF** y se imprimen en una hoja Din-A4, en blanco y negro
+
+### Paso 2: Crear la plantilla, con el cuter
+
+Usando un **cuter**, se recortan las partes del diseño que se quiere que tengan un color diferente el blanco (que es el de la camiseta). Se usa la **mesa de corte** para apoyar la hoja y realizar los cortes
+
 
 
 ## Fotos
