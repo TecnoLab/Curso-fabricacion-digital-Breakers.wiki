@@ -651,7 +651,8 @@ En la última actividad nos vamos a **crear nuestras propias camisetas personali
 |                 |              |
 |-----------------|--------------|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
-|   |  Impresora 2D |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg|width=200px]] | Impresora 2D                      |
+|   |  Otro |
 
 
 
