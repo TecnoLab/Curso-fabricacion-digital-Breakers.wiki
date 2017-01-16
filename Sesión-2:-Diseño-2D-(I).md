@@ -630,6 +630,13 @@ Esta es un **Halcón trival**, hecho por **Daniel** a partir de una imagen real 
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/Escudo-templario-1.png]]  |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/Escudo-templario-2.png]]  |
 
 
+
+|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/Escudo-templario-1.png]]  |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/Escudo-templario-2.png]]  |
+|-----|-------|
+
+
+
+
 # Actividad 4: Camisetas personalizadas
 
 TODO
