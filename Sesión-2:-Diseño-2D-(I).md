@@ -679,6 +679,12 @@ Usando un **cuter**, se recortan las partes del diseño que se quiere que tengan
 
 ### Paso 3: Planchar la camiseta para quitar arrugas
 
+Antes de poner el dibujo en la camiseta es importante que **no haya arrugas**. Introducimos un trozo de cartón de unos 30x40 cm en su interior y planchamos
+
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso3-plancha-1.jpg|width=400px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso3-plancha-2.jpg|width=400px]] |
+|------|-------|
+
+
 ### Paso 4: Colocar la plantilla y echar los colores
 
 ### Paso 5: Planchar sobre la plantilla
