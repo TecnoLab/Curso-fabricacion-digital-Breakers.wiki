@@ -611,8 +611,18 @@ Finalmente ocultamos la imagen y **¡Ya tenemos nuestro casco de soldado imperia
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-42.png|width=500px]]
 
-
 ## Practicando el calcado
+
+Para practicar la técnica de calcado, se les propone que elijan la imagen que ellos quieran y que la **calquen** y **modifiquen**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-43.png|width=500px]]
+
+Estos son algunos de los dibujos hechos por los brakers:
+
+|    |     |
+|----|-----|
+| Hola | Hola |
+
 
 # Actividad 4: Camisetas personalizadas
 
