@@ -573,7 +573,7 @@ Finalmente hacemos click en el vertice original para completar el contorno
 
 Para verlo mejor vamos a **ocultar la imagen**. Para ello pinchamos en el **ojo** que hay en la derecha de la Capa 1. Sólo nos quedará el contorno
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-32.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-33.png|width=500px]]
 
 ### Notas
 -Empezar a calcar  
