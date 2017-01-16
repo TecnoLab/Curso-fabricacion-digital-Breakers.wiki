@@ -14,7 +14,7 @@ En la sesión 2 empezamos con el **diseño en 2D**, utilizando la herramienta li
 * [Actividad 2: Dibujo libre](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-2:-Dise%C3%B1o-2D-(I)#actividad-2-dibujo-libre) (1h)
 * Descanso (30min)
 * [Actividad 3: Calcando dibujos](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-2:-Dise%C3%B1o-2D-(I)#actividad-3-calcando-dibujos) (1h)
-* Actividad 4: Camisetas personalizadas (1h)
+* [Actividad 4: Camisetas personalizadas](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-2:-Dise%C3%B1o-2D-(I)#actividad-4-camisetas-personalizadas) (1h)
 
 # Fotos
 
@@ -641,7 +641,7 @@ Este es un **logo** con un **Tigre** hecho por **Mauricio**
 
 # Actividad 4: Camisetas personalizadas
 
-TODO
+En la última actividad nos vamos a **crear nuestras propias camisetas personalizadas**. Como todavía **NO** tenemos la **cortadora de vinilo**, usaremos un **método manual**: Imprimiremos en un papel los diseños digitales, los cortaremos a mano y usaremos ceras duras para fijar las dibujos a la camiseta, usando una plancha. Se puede encontrar más información en este vídeo de youtube
 
 # Descargas
 
