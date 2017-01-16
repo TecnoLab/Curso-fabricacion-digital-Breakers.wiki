@@ -555,6 +555,10 @@ Nos preparamos para calcar. Buscamos un punto donde comenzar. Pinchamos en la **
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-28.jpg|width=500px]]
 
+Empezamos a calcar. Hacemos **click** en el primer punto para situar el **vértice** inicial, y a partir de ahí vamos **tirando rectas/curvas** según toque, adaptándolas al contorno. No es necesario que se ajusten perfectamente porque luego podremos mover los puntos para que el ajuste sea mejor. Con que sea aproximado es suficiente
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-29.jpg|width=500px]]
+
 ### Notas
 -Empezar a calcar  
 
