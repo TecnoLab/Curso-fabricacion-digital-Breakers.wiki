@@ -657,6 +657,8 @@ En la última actividad nos vamos a **crear nuestras propias camisetas personali
 |  | Camisetas blancas. Decathlon |
 |  | Ceras duras |
 |  | Plancha     |
+|  | Cartón      |
+
 
 
 # Descargas
