@@ -660,6 +660,15 @@ En la última actividad nos vamos a **crear nuestras propias camisetas personali
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/plancha.jpg|width=200px]] | Plancha     |
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cartones.jpg|width=200px]]   | Cajas de cartón (de 4mm de grosor), para cortar un trozo de unos 30x40cm
 
+## Creando las camisetas
+
+### Paso 1: Creación de los diseños digitales
+
+Primero los breakers crean los diseños en 2D que quieren poner en las camisetas, con Inkscape
+
+
+
+## Fotos
 
 
 
