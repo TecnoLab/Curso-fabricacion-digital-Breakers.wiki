@@ -555,9 +555,25 @@ Nos preparamos para calcar. Buscamos un punto donde comenzar. Pinchamos en la **
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-28.jpg|width=500px]]
 
-Empezamos a calcar. Hacemos **click** en el primer punto para situar el **vértice** inicial, y a partir de ahí vamos **tirando rectas/curvas** según toque, adaptándolas al contorno. No es necesario que se ajusten perfectamente porque luego podremos mover los puntos para que el ajuste sea mejor. Con que sea aproximado es suficiente
+Empezamos a calcar. Hacemos **click** en el primer punto para situar el **vértice** inicial, y a partir de ahí vamos **tirando rectas/curvas** según toque, adaptándolas al contorno
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-29.png|width=500px]]
+
+No es necesario que se ajusten perfectamente porque luego podremos mover los puntos para que el ajuste sea mejor. Con que sea aproximado es suficiente
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-30.png|width=500px]]
+
+Durante el calcado podemos ir **moviendo la imagen** y **haciendo zoom**, para centrar la zona en la que estamos trabajando
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-31.png|width=500px]]
+
+Finalmente hacemos click en el vertice original para completar el contorno
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-32.png|width=500px]]
+
+Para verlo mejor vamos a **ocultar la imagen**. Para ello pinchamos en el **ojo** que hay en la derecha de la Capa 1. Sólo nos quedará el contorno
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-32.png|width=500px]]
 
 ### Notas
 -Empezar a calcar  
