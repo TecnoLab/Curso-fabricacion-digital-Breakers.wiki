@@ -630,6 +630,9 @@ Esta es un **Halcón trival**, hecho por **Daniel** a partir de una imagen real 
 
 Lydia hizo un **escudo de los temparios**, calcando la parte frontal de uno que encontró por internet. Luego añadió las inscripciones
 
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/logo-half-life-1.png]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/logo-half-life-2.png]]
+|-------|-------|
+
 
 
 # Actividad 4: Camisetas personalizadas
