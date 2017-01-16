@@ -672,7 +672,13 @@ Se exportan a **fichero PDF** y se imprimen en una hoja Din-A4, en blanco y negr
 
 ### Paso 2: Crear la plantilla, con el cuter
 
-Usando un **cuter**, se recortan las partes del diseño que se quiere que tengan un color diferente el blanco (que es el de la camiseta). Se usa la **mesa de corte** para apoyar la hoja y realizar los cortes
+Usando un **cuter**, se recortan las partes del diseño que se quiere que tengan un color diferente al blanco (que es el de la camiseta). Se coloca la **mesa de corte** para apoyar la hoja y realizar los cortes
+
+
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso2-recorte-1.jpg|width=400px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso2-recorte-2.jpg|width=400px]] |
+|------|-------|
+
+
 
 
 
