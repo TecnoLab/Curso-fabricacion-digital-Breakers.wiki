@@ -625,15 +625,10 @@ Estos son algunos de los **dibujos** hechos por los **breakers**:
 
 Esta es un **Halcón trival**, hecho por **Daniel** a partir de una imagen real de un halcón volando. Ha usado las proporciones de la imagen pero reinterpretando por completo el dibujo
 
-|     |     |
-|-----|-----|
-|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/Escudo-templario-1.png]]  |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/Escudo-templario-2.png]]  |
-
-
-
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/Escudo-templario-1.png]]  |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/Escudo-templario-2.png]]  |
 |-----|-------|
 
+Lydia hizo un **escudo de los temparios**, calcando la parte frontal de uno que encontró por internet. Luego añadió las inscripciones
 
 
 
