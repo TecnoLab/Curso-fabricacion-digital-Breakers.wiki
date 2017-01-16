@@ -653,7 +653,10 @@ En la última actividad nos vamos a **crear nuestras propias camisetas personali
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg|width=200px]] | Impresora 2D                      |
 |   | **Tabla de cortar**. IKEA. Dimensiones: 18x21cm. [Enlace en Ikea](http://www.ikea.com/es/es/catalog/products/00309829/) |
-
+|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cuter.jpg|width=200px]]   | Cuters
+|  | Camisetas blancas. Decathlon |
+|  | Ceras duras |
+|  | Plancha     |
 
 
 # Descargas
