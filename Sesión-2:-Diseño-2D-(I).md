@@ -633,7 +633,7 @@ Lydia hizo un **escudo de los temparios**, calcando la parte frontal de uno que 
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/logo-half-life-1.png]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/logo-half-life-2.png]]
 |-------|-------|
 
-
+Moisés calcó este **logo** del juego **Half Life**
 
 # Actividad 4: Camisetas personalizadas
 
