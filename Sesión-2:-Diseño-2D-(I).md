@@ -617,7 +617,7 @@ Para practicar la técnica de calcado, se les propone que elijan la imagen que e
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-43.jpg|width=500px]]
 
-Estos son algunos de los dibujos hechos por los brakers:
+Estos son algunos de los **dibujos** hechos por los **breakers**:
 
 |    |     |
 |----|-----|
