@@ -545,8 +545,13 @@ Vamos a **crear una capa nueva**, encima de la actual, donde **calcaremos** la i
 
 Se abre una ventana de diálogo para introducir el **nombre de la nueva capa**. Dejamos el que está: **"Capa 2"** y le damos a **"añadir"**
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-26.jpg|width=500px]]
+
+Nos aparecerá una capa nueva en la ventana de la derecha, encima de la actual, y ya seleccionada. Será sobre la que calcaremos
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-3/sesion-2-actividad3-foto-27.jpg|width=500px]]
+
 ### Notas
--Crear capa nueva  
 -Empezar a calcar  
 
 ## Practicando el calcado
