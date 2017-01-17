@@ -2,6 +2,8 @@ Sesión inicial del curso [Breakers](https://github.com/TecnoLab/Curso-fabricaci
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-breakers.jpg)
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=400px]]
+
 # Introducción
 
 El objetivo de la *sesión 1* es mostrar de manera práctica lo que se puede hacer con la **fabricación digital**, y lograr que los jóvenes se **enganchen y se motiven**. Se da una pincelada de diseño 2D, 3D, impresión 3D y se termina montando un **domo** de 3.8m de diámetro y 1.9m de altura :-)
