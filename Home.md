@@ -4,6 +4,8 @@
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-breakers.jpg)
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=400px]]
+
 ## Ficha
 * **Fecha comienzo**: Lunes, 21-Nov-2016
 * **Fecha de fin**: Lunes, 19-Dic-2016
