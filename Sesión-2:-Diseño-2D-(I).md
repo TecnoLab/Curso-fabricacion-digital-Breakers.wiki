@@ -702,6 +702,12 @@ Colocamos una **hoja** encima de los colores (o papel de horno) y planchamos. **
 
 ### Paso 6: Retirar la plantilla
 
+Por último **retiramos el papel** que recubre los colores **muy lentamente**, con mucho cuidado. Luego quitamos la plantilla y limpiamos las virutas de cera que han caido fuera de la plantilla ¡ya tenemos nuestra camiseta lista!
+
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso6-retirar-1.jpg|width=400px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso6-retirar-2.jpg|width=400px]] |
+|-------|----------|
+
+
 ## Fotos
 
 
