@@ -719,5 +719,18 @@ Estas son algunas fotos de las **camisetas** que se hicieron, junto a su diseño
 
 # Descargas
 
+# Autores
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
+
+* **Daniel Cañizares** - [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
+* [Juan González (Obijuan)](https://github.com/Obijuan) -  [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
+
+# Licencia
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
+
+[Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
 
 
