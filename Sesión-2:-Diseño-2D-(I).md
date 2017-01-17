@@ -719,8 +719,14 @@ Estas son algunas fotos de las **camisetas** que se hicieron, junto a su diseño
 # Descargas
 | Fichero | Descripción
 |---------|------------|
+| [arbol-navidad-modelo.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-2/actividad-2-dibujo-libre/arbol-navidad-modelo.svg) | Arbol de navidad de ejemplo. **SVG** |
+| [Galaxy-dani.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-2/actividad-2-dibujo-libre/Galaxy-dani.svg) | Dibujo de una Galaxia. Por Daniel González. **SVG** |
+| [flor.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-2/actividad-3-calcando/flor.svg) | Flor de ejemplo, para enseñar curvas. **SVG** |
+| [nube.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-2/actividad-3-calcando/nube.svg) | Nube de ejemplo, para practicar curvas. **SVG** |
+| [soldado-imperial.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-2/actividad-3-calcando/soldado-imperial.svg) | Casco de Soldado imperial. Star Wars. Ejemplo de calcado. **SVG** |
 | []() |  |
-
+| []() |  |
+| []() |  |
 
 # Autores
 
