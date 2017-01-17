@@ -15,9 +15,7 @@
 * **Lugar**: [Tecnolab](http://tecnolab.larueca.info/). C/ Betancunia 4, Local. 28017 Madrid
 * [Programa Breakers](http://www.fundacionorange.es/fablabs/breakers/), de la **Fundación Orange**
 
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-tecnolab-1.jpg|width=500px]]  
-|--------
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-tecnolab-1.jpg|width=500px]]  
 
 
 ## Albumes de fotos
