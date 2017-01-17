@@ -710,6 +710,12 @@ Por último **retiramos el papel** que recubre los colores **muy lentamente**, c
 
 ## Fotos
 
+Estas son algunas fotos de las **camisetas** que se hicieron, junto a su diseño digital en Inkscape
+
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/sesion-2-foto-01.jpg|width=500px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-camiseta-2.jpg|width=500px]] |
+|---------------|---------------|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-camiseta-3.jpg|width=500px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-camiseta-4.jpg|width=500px]] |
+
 
 # Descargas
 
