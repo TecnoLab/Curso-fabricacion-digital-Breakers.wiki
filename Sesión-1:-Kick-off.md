@@ -170,7 +170,7 @@ Estas son algunas **fotos del montaje**:
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
 
-* **Daniel Cañaveral** - [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
+* [Daniel Cañaveral](https://es.linkedin.com/in/daniel-ca%C3%B1averal-g%C3%A1lvez-38b74187) - [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
 * [Juan González (Obijuan)](https://github.com/Obijuan) -  [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
 
 # Licencia
