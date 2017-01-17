@@ -697,7 +697,8 @@ Se pueden mezclar colores, o poner diferentes colores en sitios distintos de la 
 
 Colocamos una **hoja** encima de los colores (o papel de horno) y planchamos. **La forma de planchar es diferente**: Apoyamos la plancha en una posición fija, sobre los colores, sin desplazarla. Estamos unos segundos hasta que las ceras se derritan. A continuación levantamos y nos vamos a otra posición. Repetimos este movimiento hasta cubrir toda la superficie, de forma que se derritan todas las ceras. Una vez derretidas ya podemos planchar desplazando la plancha
 
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso5-plancha-1.jpg|width=400px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso5-plancha-2.jpg|width=400px]]
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso5-plancha-1.jpg|width=400px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-2/actividad-4-camisetas/sesion-2-actividad-4-paso5-plancha-2.jpg|width=400px]] |
+|--------|---------|
 
 ### Paso 6: Retirar la plantilla
 
