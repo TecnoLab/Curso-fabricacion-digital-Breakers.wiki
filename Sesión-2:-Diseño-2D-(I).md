@@ -2,6 +2,9 @@ Segunda sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricaci
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-breakers.jpg)
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=400px]]
+
+
 # Introducción
 
 En la sesión 2 empezamos con el **diseño en 2D**, utilizando la herramienta libre [Inkscape](https://inkscape.org/es/). Se enseñan los **conceptos básicos** para empezar a dibujar y la técnica de **calcado digital**, que permite a cualquiera que no sepa dibujar bien hacer unos dibujos muy chulos. Todo lo aprendido se aplica a hacer un dibujo para ponerlo en una **camiseta**
