@@ -22,7 +22,7 @@
 
   * [Sesión 1: Kick-off](https://goo.gl/photos/nry3BLaLJ68Z3V6u6) 
   * [Sesión 2: Diseño en 2D (1/2)](https://goo.gl/photos/GDPnvvwpv8DWNuAn7)
-  * [Sesión 3](https://goo.gl/photos/CD9GFbYonKFTfP5Y7)
+  * [Sesión 3: Diseño en 2D (2/2)](https://goo.gl/photos/CD9GFbYonKFTfP5Y7)
   * [Sesión 4](https://goo.gl/photos/xEQLUFA4un7AcBio7)
   * [Sesión 5](https://goo.gl/photos/v7Tk1pzd3nKMY7yo8)
   * [Sesión 6](https://goo.gl/photos/Npmxrr7PuLCxQggR9)
