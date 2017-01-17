@@ -8,7 +8,7 @@
 * **Fecha comienzo**: Lunes, 21-Nov-2016
 * **Fecha de fin**: Lunes, 19-Dic-2016
 * **Apuntados al curso**: 9
-* **Formadores**: Daniel Cañaveral y [Juan González](https://github.com/Obijuan) (Obijuan)
+* **Formadores**: [Daniel Cañaveral](https://es.linkedin.com/in/daniel-ca%C3%B1averal-g%C3%A1lvez-38b74187) y [Juan González](https://github.com/Obijuan) (Obijuan)
 * **Duración**: 40h, dividido en 10 sesiones de 4 horas
 * **Lugar**: [Tecnolab](http://tecnolab.larueca.info/). C/ Betancunia 4, Local. 28017 Madrid
 * [Programa Breakers](http://www.fundacionorange.es/fablabs/breakers/), de la **Fundación Orange**
