@@ -4,7 +4,14 @@ Tercera sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricaci
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=400px]]
 
-
 # Introducción
+
+# Contenido de la sesión
+
+# Fotos
+
+ * [Album con todas las fotos de la Sesión 3](https://photos.google.com/share/AF1QipM1llL5AeF9hMlC8ZKgTr24bQFHgzQoT_7RhnBuWrsDxP2eNXMgkiN0s2GNdpLkXg?key=VjdEUmVCRmNjVnRfYkUtSkhpOUstVTRsZUFKS0h3) 
+
+# Actividad 1: TODO
 
 
