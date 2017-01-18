@@ -6,6 +6,8 @@ Tercera sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricaci
 
 # Introducción
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/sesion-3-foto-01.jpg|width=500px]]
+
 # Contenido de la sesión
 
 # Fotos
