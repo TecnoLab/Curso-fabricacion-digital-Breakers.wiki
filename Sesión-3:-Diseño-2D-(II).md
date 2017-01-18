@@ -6,6 +6,8 @@ Tercera sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricaci
 
 # Introducción
 
+En la sesión 3 continuamos **practicando con el diseño 2D** e Inkscape, y adelantamos cómo estos diseños 2D se pueden **pasar a 3D** importándolos en **FreeCAD** para darles volumen. Así creamos nuestros primeros objetos 3D.  En la sesión 2 no dió tiempo a terminar todas las camisetas, así que en esta se continuó. Al final se monta un **icosaedro** que se usa como **tendedero** para colgar las camisetas :-)
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/sesion-3-foto-01.jpg|width=500px]]
 
 # Contenido de la sesión
