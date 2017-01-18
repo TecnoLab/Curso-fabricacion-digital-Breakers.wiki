@@ -12,10 +12,17 @@ En la sesión 3 continuamos **practicando con el diseño 2D** e Inkscape, y adel
 
 # Contenido de la sesión
 
+* Actividad 1: Vectorizando imágenes automáticamente (30 min)
+* Actividad 2: Paso del 2D al 3D: Extruyendo ficheros SVG (1h:30min)
+* Descanso (30 min)
+* Actividad 3: Haciendo más camisetas (1h:30min)
+
 # Fotos
 
  * [Album con todas las fotos de la Sesión 3](https://photos.google.com/share/AF1QipM1llL5AeF9hMlC8ZKgTr24bQFHgzQoT_7RhnBuWrsDxP2eNXMgkiN0s2GNdpLkXg?key=VjdEUmVCRmNjVnRfYkUtSkhpOUstVTRsZUFKS0h3) 
 
-# Actividad 1: TODO
+# Actividad 1: Vectorizando imágenes automáticamente
+
+
 
 
