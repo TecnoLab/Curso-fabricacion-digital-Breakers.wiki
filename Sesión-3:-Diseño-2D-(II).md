@@ -23,9 +23,13 @@ En la sesión 3 continuamos **practicando con el diseño 2D** e Inkscape, y adel
 
 # Actividad 1: Aprendiendo más sobre Inkscape
 
+Seguimos aprendiendo **herramientas básicas de inkscape**. Primero veremos cómo **modificar los trazos**, para  cambiar su color, tamaño, tipo, etc. Lo siguiente es aprender a usar la **herramienta de vectorización de imágenes**, que nos permite obtener sus contornos más rápidamente que calcando. Esta actividad fue **sugerida por uno de los breakers** (Mauricio). Buscó información, lo probó y se lo explicó al resto de compañeros
+
 ## Trabajando con trazos
 
--Trabajando con trazos: Modificación de los trazos, cambios de color  
+Partimos de un contorno cerrado, con rectas y curvas, que ya sabemos hacer
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-01.jpg|width=500px]]
 
 ## Vectorizando imágenes automáticamente
 
