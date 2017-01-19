@@ -55,7 +55,13 @@ y **soltamos** el botón izquierdo del ratón
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-06.jpg|width=500px]]
 
-El color del trazo cambia. En este ejemplo se ha puesto verde
+El color del trazo cambia. En este ejemplo se ha puesto verde. El **estilo del trazo** también se puede cambiar. Hay que pinchar en el desplegable que pone **Guiones** en la ventana de la derecha
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-07.jpg|width=500px]]
+
+Seleccionamos por ejemplo el segundo de la lista: **estilo punteado**. El trazo cambia
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-08.jpg|width=500px]]
 
 ## Vectorizando imágenes automáticamente
 
