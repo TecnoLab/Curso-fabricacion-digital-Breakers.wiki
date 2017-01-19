@@ -23,16 +23,16 @@ En la sesión 3 continuamos **practicando con el diseño 2D** e Inkscape, y adel
 
 # Actividad 1: Vectorizando imágenes automáticamente
 
--Propuesto por uno de los breakers
--Bajar la silueta
--Vectorizar
--Simplificar los puntos
+-Propuesto por uno de los breakers  
+-Bajar la silueta  
+-Vectorizar  
+-Simplificar los puntos  
 
 # Actividad 2: Paso del 2D al 3D
 
--Exportar en SVG plano
--Importar como geometría en Freecad
--Extruir
+-Exportar en SVG plano  
+-Importar como geometría en Freecad  
+-Extruir  
 
 # Actividad 3: Haciendo más camisetas
 
