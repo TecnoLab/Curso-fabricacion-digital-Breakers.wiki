@@ -71,7 +71,7 @@ y pulsamos el **icono que tiene una X**. El trazo desaparecerá:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-10.jpg|width=500px]]
 
-Para que vuelva a aparecer pinchamos en el icono que está a la derecha de la X:
+Para que **vuelva a aparecer el trazo** pinchamos en el icono que está a la derecha de la X:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-11.jpg|width=500px]]
 
