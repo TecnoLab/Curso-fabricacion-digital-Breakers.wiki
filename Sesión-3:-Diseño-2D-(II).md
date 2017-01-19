@@ -63,6 +63,14 @@ Seleccionamos por ejemplo el segundo de la lista: **estilo punteado**. El trazo 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-08.jpg|width=500px]]
 
+También se puede eliminar el trazo, quedándose sólo con el interior. Para ello cambiamos a la pestaña **color del trazo** en la ventana de la derecha
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-09.jpg|width=500px]]
+
+y pulsamos el **icono que tiene una X**. El trazo desaparecerá:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-10.jpg|width=500px]]
+
 ## Vectorizando imágenes automáticamente
 
 -Propuesto por uno de los breakers  
