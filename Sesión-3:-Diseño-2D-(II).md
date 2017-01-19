@@ -39,6 +39,10 @@ y se nos abre una **ventana en la derecha** con tres pestañas. Pinchamos en la 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-02.jpg|width=500px]]
 
+Introducimos el **valor 10** en el campo que pone **Ancho**, para tener un trazo más ancho
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-03.jpg|width=500px]]
+
 ## Vectorizando imágenes automáticamente
 
 -Propuesto por uno de los breakers  
