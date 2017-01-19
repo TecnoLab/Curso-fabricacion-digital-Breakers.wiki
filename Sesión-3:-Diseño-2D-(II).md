@@ -31,11 +31,11 @@ Partimos de un contorno cerrado, con rectas y curvas, que ya sabemos hacer
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-01.jpg|width=500px]]
 
-Pinchamos en el icono de **Relleno y borde**
+Pinchamos en el icono de **Relleno y borde**, situado en la barra superior
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/inkscape-icono-trazos.jpg)
 
-y se nos abre una **ventana** en la derecha con tres pestañas. Pinchamos en la que pone **Estilo de trazo**
+y se nos abre una **ventana en la derecha** con tres pestañas. Pinchamos en la que pone **Estilo de trazo**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-02.jpg|width=500px]]
 
