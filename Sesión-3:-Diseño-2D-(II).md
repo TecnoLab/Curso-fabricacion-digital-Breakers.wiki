@@ -53,9 +53,9 @@ Nos colocamos **encima** de la caja que pone **Trazo**, en la parte inferior izq
 
 y **soltamos** el botón izquierdo del ratón
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-04.jpg|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-06.jpg|width=500px]]
 
-El color del trazo se cambia. En este ejemplo se ha puesto verde
+El color del trazo cambia. En este ejemplo se ha puesto verde
 
 ## Vectorizando imágenes automáticamente
 
