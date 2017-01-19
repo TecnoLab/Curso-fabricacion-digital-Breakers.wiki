@@ -43,10 +43,19 @@ Introducimos el **valor 10** en el campo que pone **Ancho**, para tener un trazo
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-03.jpg|width=500px]]
 
-Vemos que el contorno es un objeto independiente del relleno, y que podemos cambiar su tamaño. También podemos cambiar su color. Para ellos pinchamos en la barra inferior en el color que queremos, con el botón izquierdo, sin soltarlo y lo arrastramos
+Vemos que el **contorno es un objeto independiente** del relleno, y que podemos **cambiar su tamaño**. También podemos **cambiar su color**. Para ellos pinchamos en la barra inferior en el color que queremos, con el botón izquierdo, sin soltarlo y lo arrastramos hacia la izquierda. El cursor del ratón cambia de forma a una mano con el símbolo +
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-04.jpg|width=500px]]
 
+Nos colocamos **encima** de la caja que pone **Trazo**, en la parte inferior izquierda
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-05.jpg)
+
+y **soltamos** el botón izquierdo del ratón
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-04.jpg|width=500px]]
+
+El color del trazo se cambia. En este ejemplo se ha puesto verde
 
 ## Vectorizando imágenes automáticamente
 
