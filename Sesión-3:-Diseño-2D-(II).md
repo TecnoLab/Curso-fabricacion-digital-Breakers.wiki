@@ -43,6 +43,11 @@ Introducimos el **valor 10** en el campo que pone **Ancho**, para tener un trazo
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-03.jpg|width=500px]]
 
+Vemos que el contorno es un objeto independiente del relleno, y que podemos cambiar su tamaño. También podemos cambiar su color. Para ellos pinchamos en la barra inferior en el color que queremos, con el botón izquierdo, sin soltarlo y lo arrastramos
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-04.jpg|width=500px]]
+
+
 ## Vectorizando imágenes automáticamente
 
 -Propuesto por uno de los breakers  
