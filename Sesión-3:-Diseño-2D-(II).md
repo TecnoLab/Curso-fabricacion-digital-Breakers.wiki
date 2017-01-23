@@ -103,6 +103,8 @@ Cuando hemos terminado, **soltamos** el botón izquierdo. El trazo lo podemos de
 
 ## Simplificando los trazos
 
+TODO
+
 ## Vectorizando imágenes automáticamente
 
 -Propuesto por uno de los breakers  
