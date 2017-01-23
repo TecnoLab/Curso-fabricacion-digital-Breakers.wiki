@@ -203,7 +203,7 @@ Pinchamos en el icono superior de **Unir los nodos seleccionado**
 
 Se unirán todos los puntos que quedan por unir. Si quitamos el modo edición veremos que la figura ahora **está completa**, y es un contorno cerrado
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-05.jpg|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-06.jpg|width=500px]]
 
 # Actividad 2: Paso del 2D al 3D
 
