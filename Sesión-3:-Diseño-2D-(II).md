@@ -75,6 +75,14 @@ Para que **vuelva a aparecer el trazo** pinchamos en el icono que está a la der
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-11.jpg|width=500px]]
 
+**Quitamos el relleno**, pinchando en el icono X de la pestaña que pone relleno:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-13.jpg|width=500px]]
+
+Por último, volvemos a poner el **trazo continuo** en la pestaña **Estilo del trazo** y salimos del modo edición
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-14.jpg|width=500px]]
+
 ## Trazos manuales
 
 ## Simplificando los trazos
