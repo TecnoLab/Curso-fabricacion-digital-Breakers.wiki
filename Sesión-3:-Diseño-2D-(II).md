@@ -197,7 +197,11 @@ Pasamos a **modo edición**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-03.jpg|width=500px]]
 
-Pinchamos en el icono superior de "Unir los nodos seleccionado"
+Pinchamos en el icono superior de **Unir los nodos seleccionado**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-05.jpg|width=500px]]
+
+Se unirán todos los puntos que quedan por unir. Si quitamos el modo edición veremos que la figura ahora **está completa**, y es un contorno cerrado
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-05.jpg|width=500px]]
 
