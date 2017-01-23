@@ -103,7 +103,16 @@ Cuando hemos terminado, **soltamos** el botón izquierdo. El trazo lo podemos de
 
 ## Simplificando los trazos
 
-TODO
+Los **trazos manuales** tienen el inconveniente de que **contienen muchísimos** puntos. Por ejemplo, si editamos el trazo anterior, veremos esto:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/simplif-01.jpg|width=500px]]
+
+También si **vectorizamos** algunas imágenes complicadas (apartado anterior), aparecen **muchos puntos** y nos puede interesar **reducirlos**. En ambos casos lo logramos con la **herramienta de simplificación de trazos**
+
+Seleccionamos el trazo anterior y nos vamos al menú **Trayecto/Simplificar**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/simplif-02.jpg|width=500px]]
+
 
 ## Vectorizando imágenes automáticamente
 
