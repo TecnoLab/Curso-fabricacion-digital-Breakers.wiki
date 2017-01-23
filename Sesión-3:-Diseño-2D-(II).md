@@ -12,10 +12,10 @@ En la sesión 3 continuamos **practicando con el diseño 2D** e Inkscape, y adel
 
 # Contenido de la sesión
 
-* [Actividad 1: Aprendiendo más sobre Inkscape](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-3:-Dise%C3%B1o-2D-(II)#actividad-1-vectorizando-im%C3%A1genes-autom%C3%A1ticamente) (1h min)
+* [Actividad 1: Aprendiendo más sobre Inkscape](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-3:-Dise%C3%B1o-2D-(II)#actividad-1-vectorizando-im%C3%A1genes-autom%C3%A1ticamente) (1h:30 min)
 * Actividad 2: Paso del 2D al 3D: Extruyendo ficheros SVG (1h)
 * Descanso (30 min)
-* Actividad 3: Haciendo más camisetas (1h:30min)
+* Actividad 3: Haciendo más camisetas (1h)
 
 # Fotos
 
