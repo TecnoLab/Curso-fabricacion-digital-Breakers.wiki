@@ -161,6 +161,26 @@ Le damos a **Aceptar** y cerramos la ventana. Nos dará la sensación de que no 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-07.jpg|width=500px]]
 
+La imagen vectorizada tiene los **trazos ocultos**. Eliminamos el color del fondo, **pinchando en la X** de la parte inferior izquierda, a la izquierda del color negro. Dejaremos de ver la figura, aunque quedará marcado el rectángulo que ocupa
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-08.jpg|width=500px]]
+
+Cambiamos el **color del trazo** a **negro**, para verlo. Para ello pinchamos en el color negro y lo arrastramos hasta la propiedad del color del trazo, como ya sabemos
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-09.jpg|width=500px]]
+
+Si pasamos a **modo edición** podremos ver los puntos:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-10.jpg|width=500px]]
+
+Ahora que tenemos la imagen vectorizada, la podemos modificar. Por ejemplo vamos a poner un **color de fondo amarillo**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-11.jpg|width=500px]]
+
+y cambiamos el **tamaño del trazo a 20px**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-12.jpg|width=500px]]
+
 ## Cerrando trazos
 TODO
 
