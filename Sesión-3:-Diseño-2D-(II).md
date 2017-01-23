@@ -149,6 +149,18 @@ Y le damos a la opción **Trayecto/Vectorizar mapa de bits**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-04.jpg|width=500px]]
 
+Se nos abre una **ventana nueva**. En ella podemos establecer los umbrales y otros parámetros para la vectorización
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-05.jpg|width=500px]]
+
+Para ver cómo es la imagen que se va a vectorizar, activamos la opción **Vista en directo**. Nos aparece el batman en minuatura. Como hemos elegido uno en blanco y negro, lo detecta sin problemas
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-06.jpg|width=500px]]
+
+Le damos a **Aceptar** y cerramos la ventana. Nos dará la sensación de que no ha ocurrido nada. Pero habrá aparecido el **dibujo vectorizado sobre la imagen**. Pinchamos con el ratón y lo **movemos** a la parte inferior, para verlo
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-07.jpg|width=500px]]
+
 ## Cerrando trazos
 TODO
 
