@@ -135,11 +135,9 @@ Ya sabemos cómo **calcar** imágenes manualmente, sin embargo, puede ser muy **
 
 Como ejemplo vectorizaremos el logo de Batman de forma automática. Primero lo buscamos en internet, poniendo "Logo batman" en google:
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-01.jpg|width=500px]]
 
--Bajar la silueta  
--Vectorizar  
--Simplificar los puntos
--Batman
+
 
 ## Cerrando trazos
 TODO
