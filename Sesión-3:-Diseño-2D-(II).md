@@ -141,6 +141,13 @@ Seleccionamos el que está en **blanco y negro**. Lo descargamos y lo importamos
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-02.jpg|width=500px]]
 
+Una vez importado lo seleccionamos
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-03.jpg|width=500px]]
+
+Y le damos a la opción **Trayecto/Vectorizar mapa de bits**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-04.jpg|width=500px]]
 
 ## Cerrando trazos
 TODO
