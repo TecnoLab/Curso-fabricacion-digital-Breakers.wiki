@@ -131,7 +131,11 @@ Podemos aplicar la simplificación tantas veces como queramos, pero llegará un 
 
 ## Vectorizando imágenes automáticamente
 
--Propuesto por uno de los breakers  
+Ya sabemos cómo **calcar** imágenes manualmente, sin embargo, puede ser muy **tedioso** si el logo o imagen que copiamos es muy **complejo**. Existe una manera de hacerlo **automáticamente**. Esto fue propuesto por uno de los breakers, **Mauricio**, que lo descubrió, lo probó y se lo contó a sus compañeros
+
+Como ejemplo vectorizaremos el logo de Batman de forma automática. Primero lo buscamos en internet, poniendo "Logo batman" en google:
+
+
 -Bajar la silueta  
 -Vectorizar  
 -Simplificar los puntos
