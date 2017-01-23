@@ -113,6 +113,13 @@ Seleccionamos el trazo anterior y nos vamos al menú **Trayecto/Simplificar**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/simplif-02.jpg|width=500px]]
 
+Nos aparece un trazo nuevo con **muchos menos puntos**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/simplif-03.jpg|width=500px]]
+
+Si lo comparamos con el original, vemos que **la forma es prácticamente la misma**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/simplif-04.jpg|width=500px]]
 
 ## Vectorizando imágenes automáticamente
 
