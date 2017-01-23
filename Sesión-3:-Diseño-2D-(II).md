@@ -87,11 +87,19 @@ Por último, volvemos a poner el **trazo continuo** en la pestaña **Estilo del 
 
 También se pueden crear **trazos manualmente**, usando la herramienta del **lápiz**. Creamos un documento nuevo de Inkscape y le damos al icono del lápiz
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/inkscape-icono-lapiz.jpg)
 
 El puntero del ratón cambiará su forma a la de un **lápiz con una cruz**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-man-02.jpg|width=500px]]
+
+Dejamos **apretado el botón izquierdo del ratón** y lo empezamos a **arrastrar** para dibujar
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-man-03.jpg|width=500px]]
+
+Cuando hemos terminado, **soltamos** el botón izquierdo. El trazo lo podemos dejar **abierto** o bien **cerrado** si lo soltamos en el punto inicial 
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-man-04.jpg|width=500px]]
 
 ## Simplificando los trazos
 
