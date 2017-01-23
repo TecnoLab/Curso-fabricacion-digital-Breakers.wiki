@@ -75,6 +75,10 @@ Para que **vuelva a aparecer el trazo** pinchamos en el icono que está a la der
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/trazos-11.jpg|width=500px]]
 
+## Trazos manuales
+
+## Simplificando los trazos
+
 ## Vectorizando imágenes automáticamente
 
 -Propuesto por uno de los breakers  
