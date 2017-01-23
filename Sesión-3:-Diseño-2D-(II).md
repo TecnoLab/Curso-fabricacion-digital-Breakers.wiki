@@ -182,7 +182,24 @@ y cambiamos el **tamaño del trazo a 20px**
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-12.jpg|width=500px]]
 
 ## Cerrando trazos
-TODO
+
+Para pasar objetos 2D a 3D es **muy importante que los contornos sean cerrados**. A veces puede ocurrir que un contorno no esté cerrado, pero que no lo veamos (porque tiene muchos puntos). Veremos cómo hacer para obtener un contorno cerrado
+
+Partimos de un dibujo vectorial al que le hemos quitado un punto para que no esté cerrado:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-01.jpg|width=500px]]
+
+Pasamos a **modo edición**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-02.jpg|width=500px]]
+
+**Seleccionamos todos los puntos**. Para ello vamos a la esquina superior izquierda, apretamos el **botón izquierdo** y arrastramos el ratón hasta la esquina inferior derecha. Esto nos crea un rectángulo de selección. Al soltar el botón izquierdo, todos los puntos que estan en el rectángulo estarán seleccionados
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-03.jpg|width=500px]]
+
+Pinchamos en el icono superior de "Unir los nodos seleccionado"
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/cerrar-05.jpg|width=500px]]
 
 # Actividad 2: Paso del 2D al 3D
 
