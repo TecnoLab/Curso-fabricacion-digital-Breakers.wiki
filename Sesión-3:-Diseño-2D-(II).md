@@ -133,10 +133,13 @@ Podemos aplicar la simplificación tantas veces como queramos, pero llegará un 
 
 Ya sabemos cómo **calcar** imágenes manualmente, sin embargo, puede ser muy **tedioso** si el logo o imagen que copiamos es muy **complejo**. Existe una manera de hacerlo **automáticamente**. Esto fue propuesto por uno de los breakers, **Mauricio**, que lo descubrió, lo probó y se lo contó a sus compañeros
 
-Como ejemplo vectorizaremos el logo de Batman de forma automática. Primero lo buscamos en internet, poniendo "Logo batman" en google:
+Como ejemplo **vectorizaremos el logo de Batman** de forma automática. Primero lo buscamos en internet, poniendo "Logo batman" en google:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-01.jpg|width=500px]]
 
+Seleccionamos el que está en **blanco y negro**. Lo descargamos y lo importamos en Inkscape, como ya sabemos:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/vectoriz-02.jpg|width=500px]]
 
 
 ## Cerrando trazos
