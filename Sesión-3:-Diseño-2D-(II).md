@@ -121,6 +121,14 @@ Si lo comparamos con el original, vemos que **la forma es prácticamente la mism
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/simplif-04.jpg|width=500px]]
 
+En esta imagen se puede ver la **diferencia** en el numero de puntos:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/simplif-05.jpg|width=500px]]
+
+Podemos aplicar la simplificación tantas veces como queramos, pero llegará un momento en el que el trazo no se parecerá nada al original. Para aplicar la simplificación podemos usar el **atajo ctrl-L**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-1/simplif-06.jpg|width=500px]]
+
 ## Vectorizando imágenes automáticamente
 
 -Propuesto por uno de los breakers  
