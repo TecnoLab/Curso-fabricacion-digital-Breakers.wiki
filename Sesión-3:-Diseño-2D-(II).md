@@ -109,14 +109,21 @@ Cuando hemos terminado, **soltamos** el botón izquierdo. El trazo lo podemos de
 -Bajar la silueta  
 -Vectorizar  
 -Simplificar los puntos
+-Batman
 
-
+## Cerrando trazos
+TODO
 
 # Actividad 2: Paso del 2D al 3D
 
+Importante: TRAZO CERRADO!!
+
+Ejemplo: Dibujo hecho por nosotros
 -Exportar en SVG plano  
 -Importar como geometría en Freecad  
 -Extruir  
+
+Ejemplo 2: Imagen vectorizada: Logo rebelde
 
 # Actividad 3: Haciendo más camisetas
 
