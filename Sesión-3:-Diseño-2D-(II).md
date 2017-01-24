@@ -259,7 +259,7 @@ Vamos a visualizar primero el **origen de coordenadas**. Buscamos la opción **V
 
 Y la activamos. Nos aparece el **sistema de referencia** en el centro
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-09.jpg|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-10.jpg|width=500px]]
 
 -Importar como geometría en Freecad  
 -Extruir  
