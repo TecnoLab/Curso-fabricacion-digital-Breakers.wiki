@@ -277,7 +277,6 @@ Nos aparece la **nube**, vista desde la parte superior
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-14.jpg|width=500px]]
 
--Importar como geometría en Freecad  
 -Extruir  
 
 ##Ejemplo 2: Imagen vectorizada: Logo rebelde
