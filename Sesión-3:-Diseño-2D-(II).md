@@ -281,7 +281,7 @@ El dibujo está sobre el plano xy. Pinchando en este icono:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/freecad-icono-view.png)
 
-Establecemos la **vista axonométrica** y podemos ver el dibujo en el universo 3D. ¡Bienvenido al mundo 3D! :-)
+establecemos la **vista axonométrica** y podemos ver el dibujo en el universo 3D. ¡Bienvenido al mundo 3D! :-)
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-15.jpg|width=500px]]
 
