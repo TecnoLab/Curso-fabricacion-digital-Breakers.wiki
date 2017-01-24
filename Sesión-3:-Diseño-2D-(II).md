@@ -261,6 +261,22 @@ Y la activamos. Nos aparece el **sistema de referencia** en el centro
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-10.jpg|width=500px]]
 
+Vamos a **importar el fichero SVG**. Para ello vamos a la opción **Archivo/Importar**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-11.jpg|width=500px]]
+
+Al activarla nos aparece una ventana nueva para **seleccionar el fichero** a importar. Marcamos **nube2.svg** y le damos a **abrir**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-12.jpg|width=500px]]
+
+Nos aparece un diálogo preguntando la forma de abrir el SVG. Marcamos la segunda opción: **SVG como geometría** y le damos a **seleccionar**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-13.jpg|width=500px]]
+
+Nos aparece la **nube**, vista desde la parte superior
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-14.jpg|width=500px]]
+
 -Importar como geometría en Freecad  
 -Extruir  
 
