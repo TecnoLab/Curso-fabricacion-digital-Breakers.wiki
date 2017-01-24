@@ -222,7 +222,13 @@ Ejemplo: Dibujo hecho por nosotros
 -Importar como geometría en Freecad  
 -Extruir  
 
-Ejemplo 2: Imagen vectorizada: Logo rebelde
+##Ejemplo 2: Imagen vectorizada: Logo rebelde
+
+TODO
+
+## Las medidas son MUY IMPORTANTES
+
+TODO
 
 # Actividad 3: Haciendo más camisetas
 
