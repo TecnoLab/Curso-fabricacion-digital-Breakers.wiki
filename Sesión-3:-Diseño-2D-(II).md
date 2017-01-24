@@ -249,7 +249,7 @@ para crear un **documento nuevo**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-07.jpg|width=500px]]
 
-Nos aparece una nueva pestaña, con el fondo azul
+Nos aparece una **nueva pestaña**, con el fondo azul
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-08.jpg|width=500px]]
 
