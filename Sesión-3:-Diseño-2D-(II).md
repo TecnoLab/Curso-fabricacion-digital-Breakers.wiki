@@ -293,7 +293,25 @@ Para crear una **figura 3D** a partir de ese dibujo utilizaremos la operación d
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-19.jpg|width=500px]]
 
+Pinchamos en este icono:
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/freecad-icono-extrude.png)
+
+para **extruir la figura**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-20.jpg|width=500px]]
+
+Se nos habre una pestaña nueva en la parte de la izquierda. Ponemos **5mm** en el campo **Longitud** y marcamos la casilla de **Crear sólido**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-22.jpg|width=500px]]
+
+Pinchamos en Aceptar y... ¡Tachán! Nos aparece la **nube sólida**, en 3D
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-24.jpg|width=500px]]
+
+Con el ratón podemos **cambiar la vista**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-25.jpg|width=500px]]
 
 ##Ejemplo 2: Imagen vectorizada: Logo rebelde
 
