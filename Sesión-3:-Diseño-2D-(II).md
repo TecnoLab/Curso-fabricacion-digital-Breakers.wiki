@@ -219,7 +219,15 @@ Vamos a ver cómo hacerlo con un ejemplo. Abrimos **Inkscape** y dibujamos un **
 
 Desplazamos el dibujo a la **esquina superior izquierda** del marco de la hoja. Ese punto coincide con el **origen** en el programa de diseño 3D
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-01-2.jpg|width=500px]]
+
+Guardarmos el fichero en **formato SVG plano**. Para ello nos vamos a la opción **Archivo/Guardar como**
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-02.jpg|width=500px]]
+
+Ponemos un **nombre al archivo**. En este caso es **nube2.svg** y pinchamos en el desplegable inferior para **cambiar el formato**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-03.jpg|width=500px]]
 
 Ejemplo: Dibujo hecho por nosotros
 -Exportar en SVG plano  
