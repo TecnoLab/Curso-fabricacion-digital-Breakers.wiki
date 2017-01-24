@@ -229,8 +229,15 @@ Ponemos un **nombre al archivo**. En este caso es **nube2.svg** y pinchamos en e
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-03.jpg|width=500px]]
 
-Ejemplo: Dibujo hecho por nosotros
--Exportar en SVG plano  
+Nos aparecerá una lista con todos los **formatos** en los que podemos guardar el dibujo. Seleccionamos el segundo: **SVG plano**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-04.jpg|width=500px]]
+
+Y le damos a **Guardar**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-05.jpg|width=500px]]
+
+
 -Importar como geometría en Freecad  
 -Extruir  
 
