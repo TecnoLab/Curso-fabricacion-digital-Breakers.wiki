@@ -253,6 +253,14 @@ Nos aparece una **nueva pestaña**, con el fondo azul
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-08.jpg|width=500px]]
 
+Vamos a visualizar primero el **origen de coordenadas**. Buscamos la opción **Ver/Activar o Desactivar la cruz de los ejes**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-09.jpg|width=500px]]
+
+Y la activamos. Nos aparece el **sistema de referencia** en el centro
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-09.jpg|width=500px]]
+
 -Importar como geometría en Freecad  
 -Extruir  
 
