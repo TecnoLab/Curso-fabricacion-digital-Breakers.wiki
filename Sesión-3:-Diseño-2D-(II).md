@@ -237,6 +237,9 @@ Y le damos a **Guardar**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-05.jpg|width=500px]]
 
+Arrancamos **FreeCAD**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-06.jpg|width=500px]]
 
 -Importar como geometría en Freecad  
 -Extruir  
