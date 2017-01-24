@@ -207,7 +207,15 @@ Se unirán todos los puntos que están separados. Si quitamos el modo edición v
 
 # Actividad 2: Paso del 2D al 3D
 
-Importante: TRAZO CERRADO!!
+El **dibujo 2D es más fácil** que el 3D. Por eso vamos a enseñar a hacer dibujos en 2D con **Inkscape** para luego **darles volumen** y que salgan en 3D, usando **FreeCAD**
+
+Lo que podemos convertir a 3D son **trazos cerrados**. Es importantísimo que estén correctamente cerrados, o de lo contrario no conseguirmos su equivalente 3D
+
+## Ejemplo 1: Nube
+
+Vamos a ver cómo hacerlo con un ejemplo. Abrimos **Inkscape** y dibujamos un contorno cerrado, por ejemplo una **nube**
+
+TODO
 
 Ejemplo: Dibujo hecho por nosotros
 -Exportar en SVG plano  
