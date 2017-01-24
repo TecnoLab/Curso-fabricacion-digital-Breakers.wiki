@@ -285,7 +285,15 @@ establecemos la **vista axonométrica** y podemos ver el dibujo en el universo 3
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-15.jpg|width=500px]]
 
--Extruir  
+Para crear una **figura 3D** a partir de ese dibujo utilizaremos la operación de **Extrusión**. Para acceder a ella tenemos que cambiar al **escenario Part**, pinchando en el **desplegable superior**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-17.jpg|width=500px]]
+
+**Seleccionamos la nube** haciendo click en el nombre path3336 que aparece en la ventana de la izquierda. El contorno se pondrá de color **verde**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-19.jpg|width=500px]]
+
+
 
 ##Ejemplo 2: Imagen vectorizada: Logo rebelde
 
