@@ -217,7 +217,9 @@ Vamos a ver cómo hacerlo con un ejemplo. Abrimos **Inkscape** y dibujamos un **
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-01.jpg|width=500px]]
 
-TODO
+Desplazamos el dibujo a la **esquina superior izquierda** del marco de la hoja. Ese punto coincide con el **origen** en el programa de diseño 3D
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-02.jpg|width=500px]]
 
 Ejemplo: Dibujo hecho por nosotros
 -Exportar en SVG plano  
