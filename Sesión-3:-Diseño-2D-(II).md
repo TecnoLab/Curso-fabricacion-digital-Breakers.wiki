@@ -213,7 +213,9 @@ Lo que podemos convertir a 3D son **trazos cerrados**. Es importantísimo que es
 
 ## Ejemplo 1: Nube
 
-Vamos a ver cómo hacerlo con un ejemplo. Abrimos **Inkscape** y dibujamos un contorno cerrado, por ejemplo una **nube**
+Vamos a ver cómo hacerlo con un ejemplo. Abrimos **Inkscape** y dibujamos un **contorno cerrado**, por ejemplo una **nube**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/nube-01.jpg|width=500px]]
 
 TODO
 
