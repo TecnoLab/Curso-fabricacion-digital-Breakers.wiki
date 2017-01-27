@@ -347,5 +347,7 @@ Ya tenemos nuestro logotipo de la Alianza rebelde listo para imprimirse :-)
 
 TODO
 
+Fotos de la pieza de Mauricio
+
 # Actividad 3: Haciendo más camisetas
 
