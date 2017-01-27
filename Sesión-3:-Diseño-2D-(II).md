@@ -355,9 +355,9 @@ En este ejemplo queremos que el **tamaño del llavero sera de 30mm** (de anchura
 
 Pinchando en este icono
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/inkscape-icono-rectangulo.png)
 
-hacemos un **rectángulo**
+y hacemos un **rectángulo**. Para ello dejamos apretado el **botón izquierdo** del ratón para determinar la esquina superior izquierda del rectángulo, arrastramos el ratón hacia la esquina inferior derecha y **soltamos** el botón
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-01.jpg|width=500px]]
 
