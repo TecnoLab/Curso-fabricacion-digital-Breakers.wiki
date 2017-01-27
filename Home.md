@@ -80,10 +80,6 @@ Todos los **ficheros fuentes** creados para este curso se encuentran en el [repo
 
 # TODO
 
-## Sesión 3: Diseño en 2D
-Más prácticas con Inkscape
-Paso de inkscape a Freecad. Extrusión desde FreeCAD
-
 ## Sesión 4: Diseño 3D
 FreeCAD: operaciones booleanas. Creación de llaveros simples
 
