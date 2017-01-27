@@ -327,6 +327,9 @@ Lo vectorizamos como ya sabemos y lo **movemos** para que no se superponga con l
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-03.jpg|width=500px]]
 
+Eliminamos el color de bondo y establecemos el negro como color del trazo. Lo movemos a la esquina superior izquierda, donde está el origen
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-04.jpg|width=500px]]
 
 
 ## Las medidas son MUY IMPORTANTES
