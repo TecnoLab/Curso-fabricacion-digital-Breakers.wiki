@@ -327,10 +327,21 @@ Lo vectorizamos como ya sabemos y lo **movemos** para que no se superponga con l
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-03.jpg|width=500px]]
 
-Eliminamos el color de bondo y establecemos el negro como color del trazo. Lo movemos a la esquina superior izquierda, donde está el origen
+**Eliminamos** el color de **fondo** y establecemos el negro como color del **trazo**. Lo movemos a la esquina superior izquierda, donde está el **origen**. Exportamos la imagen a **SVG plano**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-04.jpg|width=500px]]
 
+Importamos el SVG en **FreeCAD**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-05.jpg|width=500px]]
+
+y lo **extruimos**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-06.jpg|width=500px]]
+
+Ya tenemos nuestro logotipo de la Alianza rebelde listo para imprimirse :-)
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-07.jpg|width=500px]]
 
 ## Las medidas son MUY IMPORTANTES
 
