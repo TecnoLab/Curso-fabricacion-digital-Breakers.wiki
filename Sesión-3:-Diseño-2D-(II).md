@@ -417,7 +417,7 @@ En la [sesión 2](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-3/Sesion-3-actividad-3-foto-01.jpg|width=500px]]
 
-Y como todavía no teníamos ni cortadora láser ni de vinilo, seguimos haciéndolo manualmente
+Y como todavía no teníamos ni cortadora láser ni de vinilo, seguimos haciéndolo **manualmente**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-3/Sesion-3-actividad-3-foto-02.jpg|width=500px]]
 
