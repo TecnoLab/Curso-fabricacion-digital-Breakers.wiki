@@ -423,6 +423,6 @@ Y como todavía no teníamos ni cortadora láser ni de vinilo, seguimos haciénd
 
 Al final se montó otra vez el [Icosaedro](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off#actividad-3-construyendo-un-icosaedro) y lo usamos de **tendedero** para que los Breakers pusieras sus camisetas
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-3/Sesion-3-actividad-3-foto-03.jpg|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-3/Sesion-3-actividad-3-foto-04.jpg|width=500px]]
 
 
