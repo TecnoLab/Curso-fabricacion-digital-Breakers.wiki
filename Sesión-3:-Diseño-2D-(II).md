@@ -345,7 +345,11 @@ Ya tenemos nuestro logotipo de la Alianza rebelde listo para imprimirse :-)
 
 ## Las medidas son MUY IMPORTANTES
 
-TODO
+Al **diseñar digitalmente**, tanto en 2D como 3D, es muy común **perder el sentido del tamaño** de los objetos. Por ello, es muy importante tener siempre en la cabeza las **medidas de nuestros objetos**
+
+Si por ejemplo queremos hacernos un llavero con el logo de la alianza rebelde, lo primero que tenemos que hacer es tomar una **regla** o un **calibre** y usarlos para **calcular el tamaño de referencia de nuestro objeto**. Suele ser muy útil dibujar el tamaño aproximado que se quiere en un papel, y tomar las medidas: "Quiero un objeto que más o menos sea de este tamaño, para que me quepa en el bolsillo bien"
+
+[[|width=500px]]
 
 Fotos de la pieza de Mauricio
 
