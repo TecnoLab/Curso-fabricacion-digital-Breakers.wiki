@@ -315,6 +315,9 @@ Con el ratón podemos **cambiar la vista**
 
 ##Ejemplo 2: Imagen vectorizada: Logo rebelde
 
+Como segundo ejemplo de paso del 2D al 3D, vamos a usar el **logo de la alianza rebelde** de Starwars
+
+
 TODO
 
 ## Las medidas son MUY IMPORTANTES
