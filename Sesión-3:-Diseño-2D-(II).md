@@ -413,6 +413,16 @@ y lo **imprimió**:
 
 # Actividad 3: Haciendo más camisetas
 
-TODO
+En la [sesión 2](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-2:-Dise%C3%B1o-2D-(I)) no dió tiempo a que todos los Breakers hiciesen sus camisetas. Además, otros querían repetir, por lo que en la sesión 3 decidimos dejar tiempo para seguir con ellas
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-3/Sesion-3-actividad-3-foto-01.jpg|width=500px]]
+
+Y como todavía no teníamos ni cortadora láser ni de vinilo, seguimos haciéndolo manualmente
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-3/Sesion-3-actividad-3-foto-02.jpg|width=500px]]
+
+Al final se montó otra vez el [Icosaedro](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off#actividad-3-construyendo-un-icosaedro) y lo usamos de **tendedero** para que los Breakers pusieras sus camisetas
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-3/Sesion-3-actividad-3-foto-03.jpg|width=500px]]
 
 
