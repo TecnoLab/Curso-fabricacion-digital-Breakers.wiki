@@ -369,6 +369,16 @@ Ahí **seleccionamos mm**, para establecer como **unidades de medida los milíme
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-03.jpg|width=500px]]
 
+En la casilla de la izquierda, con el nombre de **W**, ponemos el valor de **30**. Es la **anchura del rectángulo**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-04.jpg|width=500px]]
+
+Ahora **establecemos la altura**, rellenando la casilla **H** con 30 también
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-05.jpg|width=500px]]
+
+TODO
+
 Fotos de la pieza de Mauricio
 
 # Actividad 3: Haciendo más camisetas
