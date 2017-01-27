@@ -315,10 +315,19 @@ Con el ratón podemos **cambiar la vista**
 
 ##Ejemplo 2: Imagen vectorizada: Logo rebelde
 
-Como segundo ejemplo de paso del 2D al 3D, vamos a usar el **logo de la alianza rebelde** de Starwars
+Como segundo ejemplo de paso del 2D al 3D, vamos a usar el **logo de la alianza rebelde** de Starwars. Abrimos el navegador y buscamos "Logo alianza rebelde starwars"
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-01.jpg|width=500px]]
+
+Elegimos el primero que aparece, que está en **blanco y negro**. Lo descargamos y lo **importamos en Inkscape**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-02.jpg|width=500px]]
+
+Lo vectorizamos como ya sabemos y lo **movemos** para que no se superponga con la imagen original
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/logo-rebelde-03.jpg|width=500px]]
 
 
-TODO
 
 ## Las medidas son MUY IMPORTANTES
 
