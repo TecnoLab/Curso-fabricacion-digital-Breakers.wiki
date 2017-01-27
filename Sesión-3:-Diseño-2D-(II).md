@@ -357,10 +357,17 @@ Pinchando en este icono
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/inkscape-icono-rectangulo.png)
 
-y hacemos un **rectángulo**. Para ello dejamos apretado el **botón izquierdo** del ratón para determinar la esquina superior izquierda del rectángulo, arrastramos el ratón hacia la esquina inferior derecha y **soltamos** el botón
+y hacemos un **rectángulo**. Para ello dejamos apretado el **botón izquierdo** del ratón para determinar la esquina superior izquierda del rectángulo, arrastramos el ratón hacia la esquina inferior derecha y **soltamos** el botón. Seleccionamos el cuadrado, con la herramienta de selección
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-01.jpg|width=500px]]
 
+Vamos a dar las **medidas al rectángulo**. Lo haremos de **30x30mm**. Nos vamos a la parte superior y buscamos el desplegable que pone **px**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-02.jpg|width=500px]]
+
+Ahí **seleccionamos mm**, para establecer como **unidades de medida los milímetros**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-03.jpg|width=500px]]
 
 Fotos de la pieza de Mauricio
 
