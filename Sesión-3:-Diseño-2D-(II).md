@@ -403,11 +403,16 @@ Uno de los Breakers, Mauricio, vectorizó este logotipo:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-3.png|width=400px]]
 
-Lo pasó a 3D y lo imprimió:
+Lo pasó a **3D**
 
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-1.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-2.jpg|width=400px]]  |
-|----|-----|
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-1.jpg|width=500px]]
 
+y lo **imprimió**:
+ 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-2.jpg|width=500px]]  
 
 # Actividad 3: Haciendo más camisetas
+
+TODO
+
 
