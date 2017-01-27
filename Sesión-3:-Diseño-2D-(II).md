@@ -349,7 +349,18 @@ Al **diseñar digitalmente**, tanto en 2D como 3D, es muy común **perder el sen
 
 Si por ejemplo queremos hacernos un llavero con el logo de la alianza rebelde, lo primero que tenemos que hacer es tomar una **regla** o un **calibre** y usarlos para **calcular el tamaño de referencia de nuestro objeto**. Suele ser muy útil dibujar el tamaño aproximado que se quiere en un papel, y tomar las medidas: "Quiero un objeto que más o menos sea de este tamaño, para que me quepa en el bolsillo bien"
 
-[[|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-0.jpg|width=500px]]
+
+En este ejemplo queremos que el **tamaño del llavero sera de 30mm** (de anchura y altura) aproximadamente. Arrancamos el inkscape y abrimos el fichero de la alianza rebelde, que habíamos vectorizado antes
+
+Pinchando en este icono
+
+![]()
+
+hacemos un **rectángulo**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-01.jpg|width=500px]]
+
 
 Fotos de la pieza de Mauricio
 
