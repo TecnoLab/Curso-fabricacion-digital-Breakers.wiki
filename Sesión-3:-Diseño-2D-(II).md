@@ -429,7 +429,9 @@ Al final se montó otra vez el [Icosaedro](https://github.com/TecnoLab/Curso-fab
 
 | Fichero | Descripción
 |---------|------------|
-| []()    |  |
+| [ejemplo-trazos.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-1/ejemplo-trazos.svg)    | Ejemplo de trazos. Actividad 1. Fichero **SVG** |
+| [trazo-manual.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-1/trazo-manual.svg)    | Ejemplo de trazos manuales. Actividad 2. Fichero **SVG** |
+| [logo-batman-vectorizado.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-1/logo-batman-vectorizado.svg)    | Logo de Batman vectorizado. Actividad 1. Fichero **SVG** |
 | []()    |  |
 | []()    |  |
 | []()    |  |
