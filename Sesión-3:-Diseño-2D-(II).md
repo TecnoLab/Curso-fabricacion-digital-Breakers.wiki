@@ -425,4 +425,26 @@ Al final se montó otra vez el [Icosaedro](https://github.com/TecnoLab/Curso-fab
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-3/Sesion-3-actividad-3-foto-04.jpg|width=500px]]
 
+# Descargas
+
+| Fichero | Descripción
+|---------|------------|
+| []()    |  |
+| []()    |  |
+| []()    |  |
+| []()    |  |
+
+# Autores
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
+
+* [Daniel Cañaveral](https://es.linkedin.com/in/daniel-ca%C3%B1averal-g%C3%A1lvez-38b74187) - [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
+* [Juan González (Obijuan)](https://github.com/Obijuan) -  [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
+
+# Licencia
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
+
+[Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
 
