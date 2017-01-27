@@ -432,9 +432,12 @@ Al final se montó otra vez el [Icosaedro](https://github.com/TecnoLab/Curso-fab
 | [ejemplo-trazos.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-1/ejemplo-trazos.svg)    | Ejemplo de trazos. Actividad 1. Fichero **SVG** |
 | [trazo-manual.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-1/trazo-manual.svg)    | Ejemplo de trazos manuales. Actividad 1. Fichero **SVG** |
 | [logo-batman-vectorizado.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-1/logo-batman-vectorizado.svg)    | Logo de Batman vectorizado. Actividad 1. Fichero **SVG** |
-| []()    |  |
-| []()    |  |
-| []()    |  |
+| [nube.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-2/nube.svg)    | Actividad 2. Nube. Formato **SVG** |
+| [nube.fcstd](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-2/nube.fcstd)    | Actividad 2. Nube en 3D. **FreeCAD** |
+| [logo-alianza-rebelde.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-2/logo-alianza-rebelde.svg)    | Logo de la Alianza rebelde. **SVG** |
+| [Logo-alianza-rebelde.fcstd](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-2/Logo-alianza-rebelde.fcstd)    | Logo de la Alianza Rebelde en 3D. **FreeCAD** |
+| [logo-mauricio.svg](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-2/logo-mauricio.svg)    | Logo de Mauricio. **SVG** |
+| [Logo-mauricio.fcstd](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-3/Actividad-2/Logo-mauricio.fcstd)    | Logo de Mauricio en 3D. **FreeCAD**  |
 
 # Autores
 
