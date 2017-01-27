@@ -377,7 +377,27 @@ Ahora **establecemos la altura**, rellenando la casilla **H** con 30 también
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-05.jpg|width=500px]]
 
-TODO
+Tenemos nuestro cuadrado de exactamente **30mm de lado**. Vemos que el logo de la alianza rebelde es más grande
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-06.jpg|width=500px]]
+
+**Movemos el cuadrado** para que su esquina superior izquierda coincida con la del **logo**. 
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-06.jpg|width=500px]]
+
+Seleccionamos el logo y lo empezamos a **escalar**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-07.jpg|width=500px]]
+
+Hasta que **encaje** en nuestro cuadrado
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-08.jpg|width=500px]]
+
+Ahora **borramos** el cuadrado de referencia. Nuestro logo ya tiene las dimensiones que queremos, y lo podemos convertir a 3D y luego imprimir
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/medidas-09.jpg|width=500px]]
+
+## Fotos
 
 Fotos de la pieza de Mauricio
 
