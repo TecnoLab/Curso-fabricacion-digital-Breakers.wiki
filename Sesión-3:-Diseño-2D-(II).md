@@ -405,7 +405,7 @@ Uno de los Breakers, Mauricio, vectorizó este logotipo:
 
 Lo pasó a 3D y lo imprimió:
 
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-1.jpg|width=400px]]   |  https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-2.jpg  |
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-1.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-3/actividad-2/Paso-2D-3D-2.jpg|width=400px]]  |
 |----|-----|
 
 
