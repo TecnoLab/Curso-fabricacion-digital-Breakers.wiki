@@ -41,6 +41,14 @@ Y esto es lo que veremos:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-02.png|width=500px]]
 
+Lo primero es **crear un documento nuevo**, pinchando en este icono:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/Freecad-new-document.jpg)
+
+Nos aparecerá una **nueva pestaña**, etiquetada como "Sin nombre":
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-03.png|width=500px]]
+
 # Descargas
 
 | Fichero | Descripción
