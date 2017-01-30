@@ -49,6 +49,12 @@ Nos aparecerá una **nueva pestaña**, etiquetada como "Sin nombre":
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-03.png|width=500px]]
 
+FreeCAD tiene todas sus herramientas divididas en **escenarios**. Empezaremos por colocar **piezas básicas**, que se encuentran en el **escenario Part**. Pinchamos el desplegable superior para seleccionarlo:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-04.png|width=500px]]
+
+Observamos que nos aparecen **nuevos iconos** en la barra superior
+
 # Descargas
 
 | Fichero | Descripción
