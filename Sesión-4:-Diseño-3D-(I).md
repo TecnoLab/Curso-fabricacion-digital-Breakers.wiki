@@ -6,6 +6,8 @@ Cuarta sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricacio
 
 # Introducción
 
+En la sesión 1 tuvimos un primer contacto con Freecad. También en la sesión 3, donde lo usamos para extruir diseños de 2D a 3D.  En esta comenzaremos desde cero, por lo más básico
+
 En esta sesión empezados a **diseñar en 3D**, usando el programa libre [FreeCAD](https://www.freecadweb.org/). Es un programa de diseño **muy técnico**, por lo que **requiere práctica**. Tiene muchísimas operaciones, pero sólo enseñaremos las básicas para tener una noción y poder hacer objetos sencillos. Empezaremos por la **navegación básica**, **colocación de objetos** primitivos (cubos, cilindros y esferas) y las **operaciones de fusión y vaciado**. Terminamos la sesión dejando tiempo para que practiquen y hagan un **diseño libre**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Sesion-4-foto-01.jpg)
