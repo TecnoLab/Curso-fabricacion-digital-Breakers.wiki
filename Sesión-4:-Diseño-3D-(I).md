@@ -25,6 +25,8 @@ En esta sesión empezamos a **diseñar en 3D**, usando el programa libre [FreeCA
 
 En la [sesión 1](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off#actividad-2-bol%C3%ADgrafos-personalizados) ya tuvimos un primer contacto con Freecad, donde lo usamos para **personalizar nuestro bolígrafo**. También lo usamos en la [sesión 3](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-3:-Dise%C3%B1o-2D-(II)#actividad-2-paso-del-2d-al-3d) para **pasar de 2D al 3D**. En esta sesión empezaremos con FreeCAD **desde el principio**. Usaremos la **versión estable 0.16 (rev6707)**
 
+## Preparativos iniciales
+
 **Arrancamos** FreeCAD pinchando en este icono:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/Freecad-icono.jpg)
@@ -64,6 +66,27 @@ Antes de empezar a colocar objetos vamos a **visualizar el origen** y los **ejes
 La seleccionamos y nos aparece la **vista superior del sistema de referencia**, donde podemos ver el **eje x**, pintado en **rojo** y en posición **horizontal**, y el **eje y**, de color **verde** y **vertical**. El tercer **eje, z**, es **azul** y en la vista actual es un punto
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-07.png|width=500px]]
+
+## Colocando nuestro primer objeto
+
+
+
+## TODO
+
+- Colocar cilindro
+- Vista axonométrica (3D)
+- Ver/explicar los ejes
+- Navegación Blender
+- Ejercicios de navegación: zoom
+- Ejercicios navegacion: desplazamiento
+- Ejercicios navegación: Rotación
+- Vistas: superior, frontal, lateral...
+- Propiedades del cilindro
+- Lista de objetos
+- Seleccionando cilindro
+- Borrando objeto
+
+
 
 # Descargas
 
