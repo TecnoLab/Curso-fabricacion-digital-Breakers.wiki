@@ -53,7 +53,17 @@ FreeCAD tiene todas sus herramientas divididas en **escenarios**. Empezaremos po
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-04.png|width=500px]]
 
-Observamos que nos aparecen **nuevos iconos** en la barra superior
+Observamos que nos aparecen **nuevos iconos** en la barra superior. 
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-05.png|width=500px]]
+
+Antes de empezar a colocar objetos vamos a **visualizar el origen** y los **ejes de coordenadas x,y,z**. Nos vamos a la **opción Ver/Activar o desactivar cruz de los ejes**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-06.png|width=500px]]
+
+La seleccionamos y nos aparece la **vista superior del sistema de referencia**, donde podemos ver el **eje x**, pintado en **rojo** y en posición **horizontal**, y el **eje y**, de color **verde** y **vertical**. El tercer **eje, z**, es **azul** y en la vista actual es un punto
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-07.png|width=500px]]
 
 # Descargas
 
