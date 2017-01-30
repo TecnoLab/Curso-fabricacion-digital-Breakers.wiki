@@ -23,7 +23,7 @@ En esta sesión empezados a **diseñar en 3D**, usando el programa libre [FreeCA
 
 # Actividad 1: Aprendiendo a usar FreeCAD
 
-
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-01.png|width=500px]]
 
 TODO
 
