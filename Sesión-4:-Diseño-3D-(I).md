@@ -25,6 +25,14 @@ En esta sesión empezados a **diseñar en 3D**, usando el programa libre [FreeCA
 
 # Actividad 1: Aprendiendo a usar FreeCAD
 
+En la [sesión 1](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-1:-Kick-off#actividad-2-bol%C3%ADgrafos-personalizados) ya tuvimos un primer contacto con Freecad, donde lo usamos para personalizar nuestro bolígrafo. También lo usamos en la [sesión 3](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-3:-Dise%C3%B1o-2D-(II)#actividad-2-paso-del-2d-al-3d) para pasar de 2D al 3D. En esta sesión empezaremos con FreeCAD desde el principio.
+
+Arrancamos FreeCAD pinchando en este icono:
+
+![]()
+
+en la barra de la izquierda de la pantalla
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-01.png|width=500px]]
 
 TODO
