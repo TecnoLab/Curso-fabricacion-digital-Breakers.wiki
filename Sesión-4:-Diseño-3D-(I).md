@@ -39,7 +39,7 @@ Es la pantalla de bienvenida. **Cerramos** la pestaña pinchando en la X de la p
 
 Y esto es lo que veremos:
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-01.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-02.png|width=500px]]
 
 # Descargas
 
