@@ -79,7 +79,7 @@ Nos aparece un círculo. Es el cilindro visto desde la parte superior
 
 Para verlo en **3D** le damos a este icono (vista axonométrica):
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/Freecad-icono-vista-axonometrica.jpg)
 
 y ya podemos ver el **cilindro completo** en 3D
 
