@@ -69,7 +69,21 @@ La seleccionamos y nos aparece la **vista superior del sistema de referencia**, 
 
 ## Colocando nuestro primer objeto
 
+Vamos a poner nuestro primer objeto en 3D. Las formas básicas se encuentran accesibles en la parte superior izquierda. Son los iconos amarillos. Pinchamos en el que tiene un cilindro
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-08.png|width=500px]]
+
+Nos aparece un círculo. Es el cilindro visto desde la parte superior
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-09.png|width=500px]]
+
+Para verlo en **3D** le damos a este icono (vista axonométrica):
+
+![]()
+
+y ya podemos ver el **cilindro completo** en 3D
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-10.png|width=500px]]
 
 ## TODO
 
