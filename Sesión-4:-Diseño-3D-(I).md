@@ -87,8 +87,6 @@ y ya podemos ver el **cilindro completo** en 3D
 
 ## TODO
 
-- Colocar cilindro
-- Vista axonométrica (3D)
 - Ver/explicar los ejes
 - Navegación Blender
 - Ejercicios de navegación: zoom
