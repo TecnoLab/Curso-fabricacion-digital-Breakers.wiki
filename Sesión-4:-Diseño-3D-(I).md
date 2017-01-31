@@ -85,6 +85,10 @@ y ya podemos ver el **cilindro completo** en 3D
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-10.png|width=500px]]
 
+## Navegando
+
+
+
 ## TODO
 
 - Ver/explicar los ejes
