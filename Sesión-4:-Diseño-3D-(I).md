@@ -137,6 +137,9 @@ Repetimos pero haciendo **movimientos circulares**, para **practicar**, como se 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-22.gif|width=500px]]
 
+En ocasiones, al navegar podemos **perder la figura** (porque se haya hecho muy pequeña o porque la cámara esté apuntando hacia el otro lado). O simplemente queremos volver a la **vista original**. Como ejemplo partimos de este cilindro:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-23.jpg|width=500px]]
 
 ## TODO
 
