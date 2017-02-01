@@ -119,10 +119,15 @@ Sin soltar el botón central, **arrastramos el ratón hacia la derecha**, para d
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-18.png|width=500px]]
 
+**Arrastramos el ratón hacia abajo** con el botón central **apretado** para colocar el cilindro en la posición inicial
+
+Repetimos estos movimientos, horizontales y verticales para **practicar**, como se muestra en esta animación:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-19.gif|width=500px]]
+
 ## TODO
 
 - Ejercicios navegacion: desplazamiento
-- Ejercicios navegación: Rotación
 - Vistas: superior, frontal, lateral...
 - Propiedades del cilindro
 - Lista de objetos
