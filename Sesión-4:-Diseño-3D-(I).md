@@ -103,9 +103,6 @@ Al ver el objeto más pequeño, podemos ver los tres ejes: x, y, z. Para **acerc
 
 ## TODO
 
-- Ver/explicar los ejes
-- Navegación Blender
-- Ejercicios de navegación: zoom
 - Ejercicios navegacion: desplazamiento
 - Ejercicios navegación: Rotación
 - Vistas: superior, frontal, lateral...
