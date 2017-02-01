@@ -159,15 +159,18 @@ Y tendremos el cilindro en su **estado original**
 
 ### Ejercicios de navegación
 
-Partir del cilindro en su estado inicial, y conseguir verlo como se muestra estas imágenes:
+Partir del cilindro en su **estado inicial**, y conseguir verlo como se muestra estas imágenes:
 
 * **Cilindro 1**:
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-26.png|width=300px]]
 
 * **Cilindro 2**:
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-27.png|width=300px]]
 
 * **Cilindro 3**:
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-28.png|width=300px]]
 
 
