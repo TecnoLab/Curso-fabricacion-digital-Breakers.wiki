@@ -141,9 +141,25 @@ En ocasiones, al navegar podemos **perder la figura** (porque se haya hecho muy 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-23.png|width=500px]]
 
+Primero le damos al icono con la lupa: "**Ajustar el contenido completo a la pantalla**"
+
+![]()
+
+Nuestro **mundo 3D se ajustará y centrará en la pantalla**. Ahora veremos el cilindro con su misma orientación pero en grande:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-24.png|width=500px]]
+
+Después le damos al icono de la **vista axonométrica**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/Freecad-icono-vista-axonometrica.jpg)
+
+Y tendremos el cilindro en su **estado original**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-25.png|width=500px]]
+
+
 ## TODO
 
-- Volver al estado inicial
 - Ejercicios: poner el cilindro en las posiciones indicadas
 - Vistas: superior, frontal, lateral...
 - Propiedades del cilindro
