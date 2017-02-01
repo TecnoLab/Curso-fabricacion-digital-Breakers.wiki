@@ -87,7 +87,15 @@ y ya podemos ver el **cilindro completo** en 3D
 
 ## Navegando
 
+Es muy importante que aprendamos a **navegar por el entorno 3D**, para poder ver nuestros objetos desde todas las perspectivas, desplazarnos, acercarnos y alejarnos
 
+En los ordenadores del Tecnolab, por defecto FreeCAD está configurado para el **modo de navegación** tipo **Blender**. Asegurarse que se está en ese modo antes de continuar. Para ello pinchamos en el botón derecho y nos vamos a **Estilos de navegación/Blender**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-13.png|width=500px]]
+
+Primero aprenderemos a **alejarnos** del objeto. Para ello le damos hacia **abajo** en la **rueda del ratón**.
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-11.png|width=500px]]
 
 ## TODO
 
