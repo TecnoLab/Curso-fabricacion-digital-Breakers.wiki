@@ -97,6 +97,10 @@ Primero aprenderemos a **alejarnos** del objeto. Para ello le damos hacia **abaj
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-11.png|width=500px]]
 
+Al ver el objeto más pequeño, podemos ver los tres ejes: x, y, z. Para **acercarnos** al objeto movemos la **rueda del ratón hacia arriba**. Vamos a practicar este movimiento: **acercarnos / alejarnos**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-12.gif|width=500px]]
+
 ## TODO
 
 - Ver/explicar los ejes
