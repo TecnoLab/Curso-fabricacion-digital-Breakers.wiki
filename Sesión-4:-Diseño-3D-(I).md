@@ -125,9 +125,10 @@ Sin soltar el botón central, **arrastramos el ratón hacia la derecha**, para d
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-19.gif|width=500px]]
 
-TODO
+El último movimiento de navegación es el **desplazamiento**. Se hace pulsando el botón central a la vez que la tecla Mayúsculas (shift). Al hacerlo el cursor se convierte en cuatro flechas
 
-Desplazamiento
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-20.png|width=500px]]
+
 
 ## TODO
 
