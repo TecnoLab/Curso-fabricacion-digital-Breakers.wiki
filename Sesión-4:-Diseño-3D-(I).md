@@ -125,6 +125,10 @@ Repetimos estos movimientos, horizontales y verticales para **practicar**, como 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-19.gif|width=500px]]
 
+TODO
+
+Desplazamiento
+
 ## TODO
 
 - Ejercicios navegacion: desplazamiento
