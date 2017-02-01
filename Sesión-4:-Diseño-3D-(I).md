@@ -143,7 +143,7 @@ En ocasiones, al navegar podemos **perder la figura** (porque se haya hecho muy 
 
 Primero le damos al icono con la lupa: "**Ajustar el contenido completo a la pantalla**"
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/Freecad-icono-zoom-ajustar.jpg)
 
 Nuestro **mundo 3D se ajustará y centrará en la pantalla**. Ahora veremos el cilindro con su misma orientación pero en grande:
 
