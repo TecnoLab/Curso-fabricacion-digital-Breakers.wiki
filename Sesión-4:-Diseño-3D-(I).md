@@ -137,9 +137,10 @@ Repetimos pero haciendo **movimientos circulares**, para **practicar**, como se 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-22.gif|width=500px]]
 
+
 ## TODO
 
-- Ejercicios navegacion: desplazamiento
+- Volver al estado inicial
 - Vistas: superior, frontal, lateral...
 - Propiedades del cilindro
 - Lista de objetos
