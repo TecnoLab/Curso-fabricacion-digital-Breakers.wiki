@@ -105,11 +105,13 @@ El siguiente movimiento que aprenderemos será a **rotar alrededor del objeto**,
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-15.png|width=500px]]
 
-Colocamos el cursor en la *derecha del cilindro*, como se muestra en el pantallazo, *dejamos apretado el botón central* y arrastramos el ratón hacia la **izquierda**. Vemos cómo el objeto rota hacia la izquierda
+Colocamos el cursor en la **derecha del cilindro**, como se muestra en el pantallazo, **dejamos apretado el botón central** y arrastramos el ratón hacia la **izquierda**. Vemos cómo el objeto rota hacia la izquierda
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-16.png|width=500px]]
 
-Sin soltar el botón central, arrastramos el ratón hacia la derecha, para dejar el cilindro en la posición de partida
+Sin soltar el botón central, **arrastramos el ratón hacia la derecha**, para dejar el cilindro en la posición de partida
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-17.png|width=500px]]
 
 ## TODO
 
