@@ -101,6 +101,10 @@ Al ver el objeto más pequeño, podemos ver los tres ejes: x, y, z. Para **acerc
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-12.gif|width=500px]]
 
+El siguiente movimiento que aprenderemos será a **rotar alrededor del objeto**, para **cambiar la perspectiva** y ver los detalles que nos interesen. Nos acercamos o alejamos del objeto hasta que el cilindro se vea como en el pantallazo (queremos que se vean los ejes x,y)
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-15.png|width=500px]]
+
 ## TODO
 
 - Ejercicios navegacion: desplazamiento
