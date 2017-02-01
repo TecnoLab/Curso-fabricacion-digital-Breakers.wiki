@@ -113,6 +113,12 @@ Sin soltar el botón central, **arrastramos el ratón hacia la derecha**, para d
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-17.png|width=500px]]
 
+**Practicar este movimiento de derecha a izquierda e izquierda a derecha**
+
+**Soltamos el botón central** y colocamos el cursor en la posición indicada en el pantallazo. Dejamos apretado el **botón central** nuevamente y **arrastramos el ratón verticalmente**, de forma que vemos la tapa inferior del cilindro
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-18.png|width=500px]]
+
 ## TODO
 
 - Ejercicios navegacion: desplazamiento
