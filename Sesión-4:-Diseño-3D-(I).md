@@ -141,6 +141,7 @@ Repetimos pero haciendo **movimientos circulares**, para **practicar**, como se 
 ## TODO
 
 - Volver al estado inicial
+- Ejercicios: poner el cilindro en las posiciones indicadas
 - Vistas: superior, frontal, lateral...
 - Propiedades del cilindro
 - Lista de objetos
