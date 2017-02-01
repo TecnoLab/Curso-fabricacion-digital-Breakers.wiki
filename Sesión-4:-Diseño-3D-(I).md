@@ -129,6 +129,13 @@ El último movimiento de navegación es el **desplazamiento**. Se hace pulsando 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-20.png|width=500px]]
 
+En este modo, **arrastramos el ratón hacia la derecha**, con lo que el cilindro también se desplazará hacia la derecha, pero sin rotación
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-21.png|width=500px]]
+
+Repetimos pero haciendo **movimientos circulares**, para **practicar**, como se muestra en esta animación
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-22.gif|width=500px]]
 
 ## TODO
 
