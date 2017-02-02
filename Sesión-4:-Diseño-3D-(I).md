@@ -225,4 +225,7 @@ TODO
 
 [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
+# Información adicional
+
+* [Los gif animados se han creado usando la aplicación Silentcast](http://www.atareao.es/ubuntu/como-grabar-video-en-gif-en-ubuntu/#)
 
