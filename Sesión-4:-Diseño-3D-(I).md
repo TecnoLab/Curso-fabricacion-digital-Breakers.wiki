@@ -175,7 +175,21 @@ Partir del cilindro en su **estado inicial**, y conseguir verlo como se muestra 
 
 ## Cambiando el estilo de dibujo
 
-TODO
+Por defecto, los objetos se visualizan como sólidos. Pinchando en este icono:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/Freecad-icono-estilo-visualizacion.jpg)
+
+se cambia el **estilo de dibujo**. Utilizaremos dos, el **sólido** (Como es) y el **modelo de alambres**. Seleccionamos este último
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-30.png|width=500px]]
+
+Apareceran sólo las líneas del cilindro: circunferencia de la **tapa superior**, de la **tapa inferior** y la **recta generatriz**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-31.png|width=500px]]
+
+En esta **animación** se resume todo el proceso:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/Freecad-29.gif|width=500px]]
 
 ## Cambiando las vistas
 
