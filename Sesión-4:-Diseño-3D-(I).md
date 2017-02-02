@@ -173,16 +173,37 @@ Partir del cilindro en su **estado inicial**, y conseguir verlo como se muestra 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-28.png|width=300px]]
 
+## Cambiando las vistas
 
-## TODO
+TODO
 
-- Vistas: superior, frontal, lateral...
-- Propiedades del cilindro
-- Lista de objetos
-- Seleccionando cilindro
-- Borrando objeto
+## Seleccionando el cilindro
 
+TODO
 
+## Propiedades: Cambiando las dimensiones del cilindro
+
+TODO
+
+## Borrando objetos
+
+TODO
+
+## Colocando más objetos
+
+TODO
+
+## Desplazando objetos
+
+TODO
+
+# Actividad 2: Fusionando y vaciando objetos
+
+TODO
+
+# Actividad 3: Proyecto libre
+
+TODO
 
 # Descargas
 
