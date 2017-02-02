@@ -173,6 +173,10 @@ Partir del cilindro en su **estado inicial**, y conseguir verlo como se muestra 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-28.png|width=300px]]
 
+## Cambiando el estilo de dibujo
+
+TODO
+
 ## Cambiando las vistas
 
 TODO
