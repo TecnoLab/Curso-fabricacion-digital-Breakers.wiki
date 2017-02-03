@@ -193,6 +193,8 @@ En esta **animación** se resume todo el proceso:
 
 ## Cambiando las vistas
 
+Las piezas las podemos ver desde distintos puntos de vista. Lo podemos hacer manualmente, como ya hemos visto o bien usando **iconos prefijados** para las vistas estándares: **frontal**, **superior** y **lateral**
+
 TODO
 
 ## Seleccionando el cilindro
