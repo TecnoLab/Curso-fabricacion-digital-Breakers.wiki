@@ -233,6 +233,13 @@ En esta animación se **selecciona el cilindro de diferentes maneras**:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-39.gif|width=500px]]
 
+Al utilizar esta forma de seleccionar, a veces puede ocurrir que sin querer hagamos **doble click**. En ese caso el objeto además de seleccionarse se pone en **modo edición**, apareciendo una esfera con flechas sobre él
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-40.png|width=500px]]
+
+Si esto ocurre, no hay más que pinchar con el **botón derecho** sobre el nombre del objeto (Cilindro) y activar la opción de **Finalizar la edición**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-41.png|width=500px]]
 
 ## Propiedades: Cambiando las dimensiones del cilindro
 
