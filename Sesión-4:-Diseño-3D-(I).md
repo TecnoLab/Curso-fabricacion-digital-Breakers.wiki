@@ -209,7 +209,7 @@ y finalmente en el de la **vista lateral**:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-34.png|width=500px]]
 
-En esta animación se pueden ver las tres vistas:
+En esta animación se pueden ver las **tres vistas**:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-35.gif|width=500px]]
 
