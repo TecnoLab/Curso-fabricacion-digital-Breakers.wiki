@@ -251,6 +251,8 @@ Desde ella podemos cambiar la **información de visualización**: colores del ob
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-43.png|width=500px]]
 
+TODO
+
 ## Borrando objetos
 
 TODO
