@@ -243,7 +243,7 @@ Si esto ocurre, no hay más que pinchar con el **botón derecho** sobre el nombr
 
 ## Propiedades: Cambiando las dimensiones del cilindro
 
-TODO
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-42.png|width=500px]]
 
 ## Borrando objetos
 
