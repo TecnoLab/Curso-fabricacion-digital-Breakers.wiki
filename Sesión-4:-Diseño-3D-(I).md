@@ -243,7 +243,13 @@ Si esto ocurre, no hay más que pinchar con el **botón derecho** sobre el nombr
 
 ## Propiedades: Cambiando las dimensiones del cilindro
 
+Todos los objetos en Freecad tiene **propiedades**, que podemos modificar. Para acceder a ellas hay que **seleccionar** primero el objeto. En la ventana inferior de la izquierda podemos ver la **información**. Hay dos pestañas, **Vista** y **Datos**. En esta imagen vemos la de la Vista:
+
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-42.png|width=500px]]
+
+Desde ella podemos cambiar la **información de visualización**: colores del objeto, de las líneas, estilo de visualización, etc.  Desde la pestaña de **Datos** tenemos acceso a las **dimensiones del cilindro**: Radio, altura y ángulo
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-43.png|width=500px]]
 
 ## Borrando objetos
 
