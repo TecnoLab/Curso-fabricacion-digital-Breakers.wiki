@@ -223,6 +223,13 @@ Si ahora hacemos **click** con el **botón izquierdo** del ratón, la superficie
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-37.png|width=500px]]
 
+Para que el objeto quede **sin seleccionar**, pinchamos con el botón izquierdo sobre el fondo azul de la pantalla 3D, en **algún punto donde no haya objetos**
+
+Otra forma de seleccionar el objeto es hacerlo en la **ventana de la izquierda**, donde aparece el nombre de los objetos que introducimos. Si hacemos **click** con el **botón izquiero** sobre el objeto "Cilindro", queda seleccionado:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-38.png|width=500px]]
+
+
 ## Propiedades: Cambiando las dimensiones del cilindro
 
 TODO
