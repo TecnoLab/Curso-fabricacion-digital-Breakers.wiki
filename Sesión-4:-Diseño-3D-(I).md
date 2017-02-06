@@ -217,7 +217,7 @@ En esta animación se pueden ver las **tres vistas**:
 
 Los objetos que colocamos en el mundo 3D de freecad los podemos **seleccionar** de **dos** maneras distintas. Por un lado lo podemos hacer **gráficamente**, desde la **ventana 3D**. Al pasar el cursor por encima de un objeto, la superficie sobre la que estamos se pone en color **amarillo**
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-34.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-36.png|width=500px]]
 
 
 ## Propiedades: Cambiando las dimensiones del cilindro
