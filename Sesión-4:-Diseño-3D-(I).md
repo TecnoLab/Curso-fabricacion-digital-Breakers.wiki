@@ -229,6 +229,10 @@ Otra forma de seleccionar el objeto es hacerlo en la **ventana de la izquierda**
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-38.png|width=500px]]
 
+En esta animación se **selecciona el cilindro de diferentes maneras**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-39.gif|width=500px]]
+
 
 ## Propiedades: Cambiando las dimensiones del cilindro
 
