@@ -193,9 +193,25 @@ En esta **animación** se resume todo el proceso:
 
 ## Cambiando las vistas
 
-Las piezas las podemos ver desde distintos puntos de vista. Lo podemos hacer manualmente, como ya hemos visto o bien usando **iconos prefijados** para las vistas estándares: **frontal**, **superior** y **lateral**
+Las piezas las podemos ver desde distintos puntos de vista. Lo podemos hacer manualmente, como ya hemos visto o bien usando **iconos prefijados** para las vistas estándares: **frontal**, **superior** y **lateral**:
 
-TODO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/Freecad-icono-vistas.jpg)
+
+Pinchamos en el primero, para obtener la **vista frontal**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-32.png|width=500px]]
+
+Luego en el de la **vista superior**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-33.png|width=500px]]
+
+y finalmente en el de la **vista lateral**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-34.png|width=500px]]
+
+En esta animación se pueden ver las tres vistas:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-35.gif|width=500px]]
 
 ## Seleccionando el cilindro
 
