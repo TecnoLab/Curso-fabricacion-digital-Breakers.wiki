@@ -219,6 +219,9 @@ Los objetos que colocamos en el mundo 3D de freecad los podemos **seleccionar** 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-36.png|width=500px]]
 
+Si ahora hacemos **click** con el **botón izquierdo** del ratón, la superficie pasa a color **verde** y el **objeto completo queda seleccionado** (aunque no se pongan en verde todas sus caras). Podemos ver que está seleccionado porque aparece **información** en la ventana inferior de la izquierda
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-37.png|width=500px]]
 
 ## Propiedades: Cambiando las dimensiones del cilindro
 
