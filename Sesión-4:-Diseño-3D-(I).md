@@ -299,7 +299,17 @@ En esta **animación** se puede ver cómo se mueve en el eje x, y, z
 
 ## Borrando objetos
 
-TODO
+Para borrar un objeto primero **lo seleccionamos**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-53.png|width=500px]]
+
+A continuación le damos al botón derecho, bien en la ventana 3D o en el nombre del objeto en la izquierda:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-54.png|width=500px]]
+
+Seleccionamos la opción de **borrar**, o bien pulsamos la tecla **Supr**. El objeto desaparece
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-55.png|width=500px]]
 
 ## Colocando más objetos
 
