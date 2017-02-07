@@ -325,6 +325,20 @@ Y a continuación un **cilindro**:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-57.png|width=500px]]
 
+Vemos que se **superponen**, porque ambos están en el origen, pero en la parte de la izquierda podemos ver que en la lista de objetos hay 2: cubo y cilindro.  Si ahora colocamos otro cubo más:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-58.png|width=500px]]
+
+no lo veremos en el 3D, porque está justo superpuesto con el anterior. Sin embargo, en la **ventana de la izquierda** sí aparece su nombre: **cubo001**
+
+Para verlo tenemos que **desplazarlo**, como ya sabemos. Editamos su propiedad **Placement** y lo situamos en las coordenadas **x = 9**, **y = 13**, por ejemplo:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-59.png|width=500px]]
+
+Hacemos lo mismo con el **resto de objetos**: los colocamos y los deplazamos a diferentes posiciones para poderlos ver todos juntos, sin que se superpongan
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-60.png|width=500px]]
+
 # Actividad 2: Fusionando y vaciando objetos
 
 TODO
