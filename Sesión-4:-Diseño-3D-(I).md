@@ -251,7 +251,9 @@ Desde ella podemos cambiar la **información de visualización**: colores del ob
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-43.png|width=500px]]
 
-TODO
+Modificamos primero la **altura**, para probar. Hacemos click en la propiedad que pone **Height** y con la rueda del ratón podemos **incrementar o decrementar la altura**. También tenemos la posibilidad de poner el valor numérico
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-44.png|width=500px]]
 
 ## Borrando objetos
 
