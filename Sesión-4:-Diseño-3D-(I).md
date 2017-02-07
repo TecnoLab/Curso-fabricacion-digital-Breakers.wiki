@@ -319,7 +319,7 @@ Utilizando los iconos amarillos de la parte superior, podemos colocar más objet
 
 Vamos a añadir primero un **cubo**:
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-56.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-56.png|width=300px]]
 
 Y a continuación un **cilindro**:
 
