@@ -313,7 +313,17 @@ Seleccionamos la opción de **borrar**, o bien pulsamos la tecla **Supr**. El ob
 
 ## Colocando más objetos
 
-TODO
+Utilizando los iconos amarillos de la parte superior, podemos colocar más objetos: **cubos**, **cilindros**, **esferas**, **conos** y **toros**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-56bis.png|width=500px]]
+
+Vamos a añadir primero un **cubo**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-56.png|width=500px]]
+
+Y a continuación un **cilindro**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-57.png|width=500px]]
 
 # Actividad 2: Fusionando y vaciando objetos
 
