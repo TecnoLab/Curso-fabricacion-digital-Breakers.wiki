@@ -275,7 +275,7 @@ Todos los objetos tienen una **propiedad** llamada **emplazamiento** (Placement)
 
 Ahora pinchamos en el **icono con los tres puntitos** que aparece a la derecha de **Placement**
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-48.png|width=500px]]
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-48.png|width=300px]]
 
 Se nos abre un diálogo nuevo, donde tenemos acceso a las **coordenadas x,y,z** del objeto:
 
