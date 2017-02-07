@@ -281,6 +281,22 @@ Se nos abre un diálogo nuevo, donde tenemos acceso a las **coordenadas x,y,z** 
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-49.png|width=500px]]
 
+Pinchamos en la que queramos cambiar, por ejemplo la **y**. Usamos la rueda del ratón para incrementarla o decrementarla. Veremos cómo el cylindro se desplaza a lo largo del eje y
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-50.png|width=500px]]
+
+Una vez que lo tenemos en la nueva posición, es **muy importante apretar el botón de ACEPTAR**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-51.png|width=500px]]
+
+El diálogo se cerrará y la **nueva posición** del cilindro quedará **fijada**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-52.png|width=500px]]
+
+En esta **animación** se puede ver cómo se mueve en el eje x, y, z
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-53.gif|width=500px]]
+
 ## Borrando objetos
 
 TODO
