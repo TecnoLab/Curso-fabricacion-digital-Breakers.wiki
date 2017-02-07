@@ -267,15 +267,15 @@ En esta **animación** se muestra todo el proceso:
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-46bis.gif|width=500px]]
 
+## Desplazando objetos
+
+TODO
+
 ## Borrando objetos
 
 TODO
 
 ## Colocando más objetos
-
-TODO
-
-## Desplazando objetos
 
 TODO
 
