@@ -255,6 +255,18 @@ Modificamos primero la **altura**, para probar. Hacemos click en la propiedad qu
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-44.png|width=500px]]
 
+Para modificar el **radio** pinchamos en la **propiedad Radius**, y procedemos de la misma manera
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-45.png|width=500px]]
+
+Por último modificamos el **ángulo** de las tapas con la **propiedad Angle**. Por defecto es un cilindro cerrado, de 360 grados. Si ponemos un ángulo menor, obtenemos un sector
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-46.png|width=500px]]
+
+En esta **animación** se muestra todo el proceso:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-46bis.gif|width=500px]]
+
 ## Borrando objetos
 
 TODO
