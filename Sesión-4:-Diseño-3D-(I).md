@@ -269,6 +269,10 @@ En esta **animación** se muestra todo el proceso:
 
 ## Desplazando objetos
 
+Todos los objetos tienen una **propiedad** llamada **emplazamiento** (Placement) que determina su **posición en el espacio** y su **orientación**. Para desplazar un objeto tenemos que modificarla. Para ello seleccionamos el objeto y pinchamos en propiedad **Placement**:
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-1/freecad-47.gif|width=500px]]
+
 TODO
 
 ## Borrando objetos
