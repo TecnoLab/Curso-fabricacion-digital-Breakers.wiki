@@ -341,7 +341,11 @@ Hacemos lo mismo con el **resto de objetos**: los colocamos y los deplazamos a d
 
 # Actividad 2: Fusionando y vaciando objetos
 
-TODO
+## Introducción
+
+## Pacman: Diferencia
+## Fantasma: Unión y diferencia
+## Castillo?
 
 # Actividad 3: Proyecto libre
 
