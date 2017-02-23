@@ -341,7 +341,7 @@ Hacemos lo mismo con el **resto de objetos**: los colocamos y los deplazamos a d
 
 # Actividad 2: Fusionando y vaciando objetos
 
-## Introducción
+Hay muchas técnicas para diseñar en 3D. Una de ellas es conocida como **Geometría constructiva**, que se basa en utilizar **cuepos simples**, como cubos, cilindros, esferas, toros... para construir otros más complejos mediante **operaciones** de **unión** y **diferencia** (también denominadas fusiones y vaciados)
 
 ## Pacman: Diferencia
 ## Fantasma: Unión y diferencia
