@@ -393,6 +393,10 @@ Colocamos una **caja** y cambiamos sus dimensiones a **40mm**, **40mm**, **4mm**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-09.jpg)
 
+A continuación colocamos un **cilindro**, de **20mm** de radio y **4mm** de altura
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-10.jpg)
+
 
 # Actividad 3: Proyecto libre
 
