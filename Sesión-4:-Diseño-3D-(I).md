@@ -373,13 +373,13 @@ Ahora realizaremos la **operación de resta**. A la cabeza del pacman le quitamo
 
 Pinchamos en el icono de **realizar el corte**:
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/Freecad-icono-diferencia.png)
 
 y nos aparece nuestro ojo
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-07.jpg|width=500px]]
 
-Cambiamos el color a amarillo para que quede más realista
+Cambiamos el color a **amarillo** para que quede más realista
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-08.jpg|width=500px]]
 
