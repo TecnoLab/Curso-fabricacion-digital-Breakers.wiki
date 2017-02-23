@@ -347,7 +347,9 @@ En esta actividad modelaremos en 3D un **pacman** y un **fantasma**
 
 ## Pacman
 
+Partimos de un **documento nuevo** en Freecad, con el escenario **Part** seleccionado. Colocamos un cilindro y cambiamos sus propiedades: radio de 20mm y altura de 4mm. Será el cuerpo del pacman
 
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-01.jpg|witdh=500px]]
 
 
 ## Fantasma: Unión y diferencia
