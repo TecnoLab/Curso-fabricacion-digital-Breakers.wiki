@@ -384,7 +384,12 @@ Cambiamos el color a **amarillo** para que quede más realista
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-08.jpg|width=500px]]
 
 ## Fantasma: Unión y diferencia
-## Castillo?
+
+La siguiente figura que haremos será el **fantasma**. Para crear su cuerpo utiliaremos la **operación de unión** entre un cilindro y una caja
+
+Partimos de un documento nuevo, con los ejes de referencia colocados y el **escenario part** seleccionado
+
+
 
 # Actividad 3: Proyecto libre
 
