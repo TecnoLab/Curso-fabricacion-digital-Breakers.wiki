@@ -389,6 +389,9 @@ La siguiente figura que haremos será el **fantasma**. Para crear su cuerpo util
 
 Partimos de un documento nuevo, con los ejes de referencia colocados y el **escenario part** seleccionado
 
+Colocamos una **caja** y cambiamos sus dimensiones a **40mm**, **40mm**, **4mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-09.jpg)
 
 
 # Actividad 3: Proyecto libre
