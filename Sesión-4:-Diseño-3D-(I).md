@@ -351,6 +351,37 @@ Partimos de un **documento nuevo** en Freecad, con el escenario **Part** selecci
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-01.jpg|witdh=500px]]
 
+Cambiamos la propiedad **angle** para que el cilindro se abra. Ponemos por ejemplo un valor de 315 grados. Será la **boca** del pacman
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-02.jpg|width=500px]]
+
+Para hacer el **ojo** colocamos otro **cilindro**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-03.jpg|width=500px]]
+
+Y lo **desplazamos** hacia la posición donde queremos que esté el ojo. En este ejemplo se ha puesto en las coordenadas **x=-4**, **y=11**, **z=-2**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-04.jpg|width=500px]]
+
+Asegurarse que **el cilindro atraviesa completamente la cabeza del pacman**. Es una buena práctica hacerlo
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-05.jpg|widht=500px]]
+
+Ahora realizaremos la **operación de resta**. A la cabeza del pacman le quitamos el cilindro, generando un **vaciado* que será el ojo. **Primero seleccionamos la cabeza del paman** y luego, manteniendo la **tecla control pulsada**, el cilindro, de forma que queden los dos elementos seleccionados. **¡Es muy importante el orden!! ¡¡Primero se selecciona la cabeza del pacman y luego el cilindro!!**
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-06.jpg|width=500px]]
+
+Pinchamos en el icono de **realizar el corte**:
+
+![]()
+
+y nos aparece nuestro ojo
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-07.jpg|width=500px]]
+
+Cambiamos el color a amarillo para que quede más realista
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-08.jpg|width=500px]]
 
 ## Fantasma: Unión y diferencia
 ## Castillo?
