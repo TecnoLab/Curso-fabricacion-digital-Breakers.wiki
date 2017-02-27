@@ -461,7 +461,7 @@ Y por último hacemos la diferencia entre el cuerpo del fantasma y los cilindros
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-25.jpg)
 
-Le damos un color al fantasma, por ejemplo rojo:
+Le damos un **color** al fantasma, por ejemplo rojo:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-26.jpg)
 
