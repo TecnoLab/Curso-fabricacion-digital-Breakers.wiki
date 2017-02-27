@@ -413,13 +413,21 @@ Obtenemos el **cuerpo del fantasma**:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-13.jpg)
 
-Ahora hacemos la parte inferior. **Colocamos un cubo**:
+Ahora hacemos la parte inferior. **Colocamos un cubo** y cambiamos su dimensión en x (length) a 8mm:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-14.jpg)
 
 Lo desplazamos a la posición **x = 2mm**, **y = -1mm**, **z = -1mm**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-15.jpg)
+
+Colocamos otra caja igual que la anterior, con las mismas dimensiones, y lo movemos a **x = 15**, **y = -1**, **z = -1**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-16.jpg)
+
+Y una tercera también igual, pero en **x = 29mm**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-17.jpg)
 
 # Actividad 3: Proyecto libre
 
