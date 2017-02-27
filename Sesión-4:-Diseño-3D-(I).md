@@ -15,7 +15,7 @@ En esta sesión empezamos a **diseñar en 3D**, usando el programa libre [FreeCA
 * [Actividad 1: Aprendiendo Freecad](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-4:-Dise%C3%B1o-3D-(I)#actividad-1-aprendiendo-a-usar-freecad) (1h)
 * [Actividad 2: Fusionando y vaciando objetos (1h)](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-4:-Dise%C3%B1o-3D-(I)#actividad-2-fusionando-y-vaciando-objetos)
 * Descanso (30min)
-* Actividad 3: Diseño libre (1h30min)
+* [Actividad 3: Diseño libre](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-4:-Dise%C3%B1o-3D-(I)#actividad-3-proyecto-libre) (1h30min)
 
 # Fotos
 
