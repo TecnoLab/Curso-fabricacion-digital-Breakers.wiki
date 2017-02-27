@@ -429,6 +429,42 @@ Y una tercera también igual, pero en **x = 29mm**:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-17.jpg)
 
+Seleccionamos los 3 cubos, en la ventana de la izquierda, con la tecla Control apretada
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-18.jpg)
+
+Y aplicamos otra **unión**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-19.jpg)
+
+Seleccionamos ahora el cuerpo del fantasma primero, luego las 3 cajas anteriores:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-20.jpg)
+
+y aplicamos una **diferencia**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-21.jpg)
+
+Colocamos **2 cilindros** que usaremos para los ojos. Desplazamos uno a la posición **x = 13mm**, **y = 41mm**, **z = -2mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-22.jpg)
+
+El otro en las mismas coordenadas pero cambiando x por **x = 39mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-23.jpg)
+
+Hacemos la unión de los dos cilindros
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-24.jpg)
+
+Y por último hacemos la diferencia entre el cuerpo del fantasma y los cilindros, para vaciar los ojos:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-25.jpg)
+
+Le damos un color al fantasma, por ejemplo rojo:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-26.jpg)
+
 # Actividad 3: Proyecto libre
 
 TODO
