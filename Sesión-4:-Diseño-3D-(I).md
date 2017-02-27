@@ -413,6 +413,13 @@ Obtenemos el **cuerpo del fantasma**:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-13.jpg)
 
+Ahora hacemos la parte inferior. **Colocamos un cubo**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-14.jpg)
+
+Lo desplazamos a la posición **x = 2mm**, **y = -1mm**, **z = -1mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-15.jpg)
 
 # Actividad 3: Proyecto libre
 
