@@ -80,9 +80,6 @@ Todos los **ficheros fuentes** creados para este curso se encuentran en el [repo
 
 # TODO
 
-## Sesión 4: Diseño 3D
-FreeCAD: operaciones booleanas. Creación de llaveros simples
-
 ## Sesión 5: Diseño 3D
 
 Diseño por Bocetos
