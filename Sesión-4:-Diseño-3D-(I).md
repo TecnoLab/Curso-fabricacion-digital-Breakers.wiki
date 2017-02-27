@@ -467,7 +467,11 @@ Le damos un **color** al fantasma, por ejemplo rojo:
 
 # Actividad 3: Proyecto libre
 
-TODO
+En esta actividad se les deja que practiquen realizando un proyecto libre
+
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-3/foto-01.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Sesion-4-foto-01.jpg|width=400px]]  |
+|---|----|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-3/foto-02.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-3/foto-03.jpg|width=400px]]  |
 
 # Descargas
 
