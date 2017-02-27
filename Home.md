@@ -82,16 +82,16 @@ Todos los **ficheros fuentes** creados para este curso se encuentran en el [repo
 
 ## Sesión 5: Diseño 3D
 
-Castillo
-Llavero con letras
-Propuesta: Hacer su perfil para una moneda
-Propuesta: Calcar su mano
+Castillo  
+Llavero con letras  
+Propuesta: Hacer su perfil para una moneda  
+Propuesta: Calcar su mano  
 
 Reto: (De Areeb): 
 
-  https://www.loveoyloquiero.es/producto/calzador-de-medias-y-calcetines-sin-esfuerzo/
+  https://www.loveoyloquiero.es/producto/calzador-de-medias-y-calcetines-sin-esfuerzo/  
 
-  https://youtu.be/9GFOqlAmJUc
+  https://youtu.be/9GFOqlAmJUc  
 
 ## Sesión 6: Electrónica
 
