@@ -397,6 +397,22 @@ A continuación colocamos un **cilindro**, de **20mm** de radio y **4mm** de alt
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-10.jpg)
 
+Lo desplazamos a la posición **x=20mm**, **y=40mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-11.jpg)
+
+Seleccionamos los dos objetos:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-12.jpg)
+
+y hacemos una unión, pinchando en este icono:
+
+ICOnO
+
+Obtenemos el **cuerpo del fantasma**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Actividad-2/pantallazo-13.jpg)
+
 
 # Actividad 3: Proyecto libre
 
