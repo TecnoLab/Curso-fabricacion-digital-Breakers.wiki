@@ -11,13 +11,25 @@ Quinta sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricacio
 
 # Contenido de la sesión
 
+* [Actividad 1: Castillo]() (1h)
+* [Actividad 2: Llavero]() (1h)
+* Descanso (30min)
+* [Actividad 3: Diseño libre / Reto]() (1h30min)
+
 # Fotos
 
  * [Album con todas las fotos de la Sesión 5](https://photos.google.com/share/AF1QipNdxt9y1ueSNUOQ4kY2EtfoBMFWUChNrQWwCJ1GgCpVTDq0I2LSkFyILBenMhyb-g?key=cnpyUHlfUTFNSzJCU3ZaNUNHZmxaZHlmVk9jZFhR) 
 
-# Actividad 1: 
+# Actividad 1: Castillo
+TODO
 
 
+# Actividad 2: Llavero
+TODO
+
+
+# Actividad 3: Diseño Libre / Reto
+TODO
 
 # Autores
 
