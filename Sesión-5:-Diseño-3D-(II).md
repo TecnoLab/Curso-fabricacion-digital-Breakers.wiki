@@ -13,7 +13,7 @@ Quinta sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricacio
 
 # Fotos
 
- * [Album con todas las fotos de la Sesión 5]() 
+ * [Album con todas las fotos de la Sesión 5](https://photos.google.com/share/AF1QipNdxt9y1ueSNUOQ4kY2EtfoBMFWUChNrQWwCJ1GgCpVTDq0I2LSkFyILBenMhyb-g?key=cnpyUHlfUTFNSzJCU3ZaNUNHZmxaZHlmVk9jZFhR) 
 
 # Actividad 1: 
 
