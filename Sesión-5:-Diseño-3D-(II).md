@@ -21,6 +21,9 @@ En esta segunda sesión dedicada al 3D seguiremos usando el [FreeCAD](https://ww
  * [Album con todas las fotos de la Sesión 5](https://photos.google.com/share/AF1QipNdxt9y1ueSNUOQ4kY2EtfoBMFWUChNrQWwCJ1GgCpVTDq0I2LSkFyILBenMhyb-g?key=cnpyUHlfUTFNSzJCU3ZaNUNHZmxaZHlmVk9jZFhR) 
 
 # Actividad 1: Castillo
+
+Utilizando las operaciones que ya conocemos: **uniones**, **diferencias** y **traslaciones**, y alguna más que aprenderemos, diseñaremos un castillo
+
 TODO
 
 
