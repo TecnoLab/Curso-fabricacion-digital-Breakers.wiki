@@ -5,7 +5,7 @@ Quinta sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricacio
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=400px]]
 
 # Introducción
-
+En esta segunda sesión dedicada al 3D seguiremos usando el [FreeCAD](https://www.freecadweb.org/) para practicar las **operaciones booleanas** (uniones y vaciados). Con ellas construiremos un **castillo** muy sencillo. También aprenderemos a meter **textos** en FreeCAD, lo que nos permitirá crear nuestros propios **llaveros personalizados**. Finalmente, terminaremos haciendo **diseños libres**, donde cada Breakers podrá diseñar y experimentar con lo que quiera
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Sesion5-foto-01.jpg)
 
