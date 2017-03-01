@@ -7,7 +7,7 @@ Quinta sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricacio
 # Introducción
 
 
-![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-4/Sesion-4-foto-01.jpg)
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Sesion5-foto-01.jpg)
 
 # Contenido de la sesión
 
