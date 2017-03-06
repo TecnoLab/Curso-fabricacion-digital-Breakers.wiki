@@ -24,7 +24,13 @@ En esta segunda sesión dedicada al 3D seguiremos usando el [FreeCAD](https://ww
 
 Utilizando las operaciones que ya conocemos: **uniones**, **diferencias** y **traslaciones**, y alguna más que aprenderemos, diseñaremos un castillo
 
-TODO
+Comenzamos como siempre desde el escenario **Parts** y con el sistema de referencia visible
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-01.jpg)
+
+Colocamos un **cubo**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-02.jpg)
 
 
 # Actividad 2: Llavero
