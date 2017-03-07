@@ -170,9 +170,15 @@ En este **gif animado** se puede ver todo el proceso:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-anim.gif)
 
-# Actividad 2: Llavero
+# Actividad 2: Llavero personalizado, con texto
 
-Llavero simple con letras: Descarga de las letras de google fonts. Creación de un llavero básico, personalizado
+En esta actividad aprenderemos a hacernos **un llavero personalizado**, con un **nombre**,  frase o inscripción. Haremos un **modelo muy básico**, para aprender, que luego cada uno puede hacer más elaborado aplicando todo lo visto de 3D
+
+## Descargando tipos de letras libres
+
+Para crear **las inscripciones con letras en 3D**, lo primero que necesitamos es un tipo de letra. Siguiendo con la filosofía libre de nuestro curso, **usaremos una tipografía libre**, descargada de [Google fonts](https://fonts.google.com/). Al tener una licencia libre, las podemos emplear **para cualquier uso**, comercial o no. Y no nos tendremos que preocupar por **problemas de derechos de autor**.
+
+
 
 TODO
 
