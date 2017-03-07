@@ -96,8 +96,79 @@ Seleccionamos **las dos torres** y realizamos otra **copia simple**, para tener 
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-16.jpg)
 
+Las movemos a la coordenada **y=120mm**, cada una por separado:
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-17.jpg)
 
+y ya tenemos nuestras cuatro torres, una en cada esquina del castillo
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-18.jpg)
+
+Ahora crearemos **los muros**. Colocamos un **cubo**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-19.jpg)
+
+Lo posicionamos en la las coordenadas **x=30**, **y=10**, en una de las caras de la primera torre
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-20.jpg)
+
+Cambiamos las **dimensiones del cubo** para convertirlo en **el muro frontal**: length=90, width=10mm, height=40mm
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-21.jpg)
+
+Hacemos un **duplicado del muro** con **Copy & paste** (o con **copia simple**, que en este caso daría igual):
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-22.jpg)
+
+Y lo desplazamos a la parte posterior, en **y=130mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-23.jpg)
+
+Repetimos la operación para **los muros laterales**. Colocamos **un cubo**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-25.jpg)
+
+Lo desplazamos a la cara de la torre original:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-26.jpg)
+
+y cambiamos las dimensiones:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-27.jpg)
+
+**Duplicamos el muro** y lo llevamos **al otro lado**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-28.jpg)
+
+Nos falta por crear **el hueco de la puerta**. Colocamos un **cubo** y lo llevamos a la posición **x=65mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-29.jpg)
+
+Cambiamos las **dimensiones del cubo**:  length=20, width=30, Height=25
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-30.jpg)
+
+Seleccionamos el muro y el Cubo:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-31.jpg)
+
+Y aplicamos la **operación de diferencia**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-32.jpg)
+
+Ya tenemos nuestro castillo casi listo. Si lo queremos imprmir, tenemos que **convertirlo en una única pieza**, haciendo la **fusión de todo**. Seleccionamos todas las torres y los muros:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-34.jpg)
+
+y **fusionamos**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-35.jpg)
+
+**Nuestro boceto de castillo está terminado**. Y lo podemos imprimir
+
+En este **gif animado** se puede ver todo el proceso:
+
+TODO
 
 # Actividad 2: Llavero
 TODO
