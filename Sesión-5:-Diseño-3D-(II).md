@@ -60,6 +60,21 @@ Nos aparece una **copia de cubo**, llamada **Cubo002**, que se coloca justo enci
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-07.jpg)
 
+Lo seleccionamos en la ventana de la izquierda y lo desplazamos a la coordenada **x=20**, para ponerlo en la **esquina frontal derecha** de la torre
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-08.jpg)
+
+Hacemos otro "Copy" & "Paste" para obtener el **Cubo003**. Y lo desplazamos a la esquina trasera derecha
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-09.jpg)
+
+Repetimos la operación para obtener el **Cubo004** y ponerlo en la **esquina izquierda trasera**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-10.jpg)
+
+Seleccionamos todos los objetos: Cubo, Cubo001, Cubo002, Cubo003 y Cubo004 y los **fusionamos** (aplicando la operación de unión, como ya sabemos hacer)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-11.jpg)
 
 
 
