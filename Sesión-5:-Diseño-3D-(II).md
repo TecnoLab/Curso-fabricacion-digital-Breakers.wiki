@@ -200,8 +200,33 @@ Pinchamos en ella para que se **maximice**:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-05.jpg)
 
+Y luego pinchamos en el **icono de descarga** de la parte superior derecha
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-06.jpg)
 
+Se nos abrirá una ventana de diálogo. Marcamos "Guardar Archivo" y pulsamos aceptar. Comenzará la descarga del fichero **Open_Sans.zip**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-07.jpg)
+
+Una vez finalizada la descarga pinchamos en el **icono de las descargas** (flecha hacia abajo)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-08.jpg)
+
+y dentro de la ventana que aparece, en el **icono de la carpeta**, para que se nos abra la carpeta que lo contiene
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-09.jpg)
+
+Buscamos el fichero descargado: **Open_Sans.zip**, y lo descomprimimos pulsando el **botón derecho** y seleccionando la opción **Extraer aquí**
+
+Nos aparecerá una carpeta nueva: **Open_Sans**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-10.jpg)
+
+Si entramos en ella, veremos todas las **letras de la familia** Open Sans
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-11.jpg)
+
+Ya lo tenemos todo listo para usar la tipografía para crear **letras 3D en FreeCAD**
 
 ## Haciendo el llavero
 
