@@ -168,7 +168,7 @@ y **fusionamos**:
 
 En este **gif animado** se puede ver todo el proceso:
 
-TODO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-anim.gif)
 
 # Actividad 2: Llavero
 TODO
