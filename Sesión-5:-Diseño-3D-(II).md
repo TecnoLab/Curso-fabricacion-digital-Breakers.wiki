@@ -172,6 +172,8 @@ En este **gif animado** se puede ver todo el proceso:
 
 # Actividad 2: Llavero personalizado, con texto
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/Actividad-2-foto-01.jpg)
+
 En esta actividad aprenderemos a hacernos **un llavero personalizado**, con un **nombre**,  frase o inscripción. Haremos un **modelo muy básico**, para aprender. Luego, cada uno puede hacer un llavero más elaborado aplicando todo lo visto de 3D
 
 ## Descargando tipos de letras libres
