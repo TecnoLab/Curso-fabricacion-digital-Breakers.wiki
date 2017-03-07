@@ -32,6 +32,20 @@ Colocamos un **cubo**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-02.jpg)
 
+Cambiamos las dimensiones a **x=30** (length), **y=30** (width), **z=30** (height). Esta pieza será el **cuerpo** de una de las **torres del castillo**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-03.jpg)
+
+Colocamos otro **cubo**, que será una de las **almenas de la torre**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-04.jpg)
+
+Lo **desplazamos** a la componente **z=50mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-05.jpg)
+
+
+
 
 # Actividad 2: Llavero
 TODO
