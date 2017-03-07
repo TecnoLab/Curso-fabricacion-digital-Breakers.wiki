@@ -192,9 +192,14 @@ Pinchamos en la esquina superior derecha del cuadro donde aparece la OpenSans, e
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-03.jpg)
 
-Aparece una ventana minimizada en el navegador, con el texto **1 Family Selected**. Pinchamos en ella para que se maximice
+Aparece una ventana minimizada en el navegador, con el texto **1 Family Selected** 
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-04.jpg)
+
+Pinchamos en ella para que se **maximice**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-05.jpg)
+
 
 
 
