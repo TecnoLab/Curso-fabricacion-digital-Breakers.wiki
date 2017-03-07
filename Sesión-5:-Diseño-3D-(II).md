@@ -76,6 +76,22 @@ Seleccionamos todos los objetos: Cubo, Cubo001, Cubo002, Cubo003 y Cubo004 y los
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-11.jpg)
 
+El nuevo objeto lo renombramos a **Torre**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-12.jpg)
+
+Ahora haremos copias de la torre, para colocar una en cada esquina del castillo. Como la torre está formada por la unión de varios objetos, hay varias maneras de crear la copia. Utilizaremos la **copia simple**, accesible desde el menú **Pieza/Crear copia Simple**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-13.jpg)
+
+Esto nos crea un nuevo objeto, **Torre001**, que no depende de otros objetos. Al igual que con las almenas, al hacer la copia simple se crea la nueva torre **encima de la original**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-14.jpg)
+
+La desplazamos a la coordenada x=120mm
+
+
+
 
 
 # Actividad 2: Llavero
