@@ -171,6 +171,9 @@ En este **gif animado** se puede ver todo el proceso:
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-anim.gif)
 
 # Actividad 2: Llavero
+
+Llavero simple con letras: Descarga de las letras de google fonts. Creación de un llavero básico, personalizado
+
 TODO
 
 
