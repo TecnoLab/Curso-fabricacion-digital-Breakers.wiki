@@ -180,6 +180,8 @@ En esta actividad aprenderemos a hacernos **un llavero personalizado**, con un *
 
 Para crear **las inscripciones con letras en 3D**, lo primero que necesitamos es un tipo de letra. Siguiendo con la filosofía libre de nuestro curso, **usaremos una tipografía libre**, descargada de [Google fonts](https://fonts.google.com/). Al tener una licencia libre, las podemos emplear **para cualquier uso**, comercial o no. Y no nos tendremos que preocupar por **problemas de derechos de autor**.
 
+TODO
+
 ## Haciendo el llavero
 
 TODO
