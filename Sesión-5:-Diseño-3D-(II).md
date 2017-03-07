@@ -185,6 +185,12 @@ TODO
 
 # Actividad 3: Diseño Libre / Reto
 
+TODO
+
+## Diseño libre
+
+## Reto
+
 Reto: (De Areeb): 
 
   https://www.loveoyloquiero.es/producto/calzador-de-medias-y-calcetines-sin-esfuerzo/  
