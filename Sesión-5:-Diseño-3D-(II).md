@@ -88,8 +88,13 @@ Esto nos crea un nuevo objeto, **Torre001**, que no depende de otros objetos. Al
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-14.jpg)
 
-La desplazamos a la coordenada x=120mm
+La desplazamos a la coordenada **x=120mm**
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-15.jpg)
+
+Seleccionamos **las dos torres** y realizamos otra **copia simple**, para tener 4 torres en total, aunque dos de ellas están situadas sobre las originales (y no se ven)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-16.jpg)
 
 
 
