@@ -172,7 +172,7 @@ En este **gif animado** se puede ver todo el proceso:
 
 # Actividad 2: Llavero personalizado, con texto
 
-En esta actividad aprenderemos a hacernos **un llavero personalizado**, con un **nombre**,  frase o inscripción. Haremos un **modelo muy básico**, para aprender, que luego cada uno puede hacer más elaborado aplicando todo lo visto de 3D
+En esta actividad aprenderemos a hacernos **un llavero personalizado**, con un **nombre**,  frase o inscripción. Haremos un **modelo muy básico**, para aprender. Luego, cada uno puede hacer un llavero más elaborado aplicando todo lo visto de 3D
 
 ## Descargando tipos de letras libres
 
