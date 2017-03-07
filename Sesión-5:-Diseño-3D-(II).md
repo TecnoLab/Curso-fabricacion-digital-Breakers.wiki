@@ -56,6 +56,10 @@ y luego al de **Pegar**:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/Freecad-icono-pegar.png)
 
+Nos aparece una **copia de cubo**, llamada **Cubo002**, que se coloca justo encima del cubo original, por eso no se ve (aunque en la ventana de la izquierda sí se puede ver)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-07.jpg)
+
 
 
 
