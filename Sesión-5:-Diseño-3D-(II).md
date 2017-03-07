@@ -204,7 +204,7 @@ Y luego pinchamos en el **icono de descarga** de la parte superior derecha
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-06.jpg)
 
-Se nos abrirá una ventana de diálogo. Marcamos "Guardar Archivo" y pulsamos aceptar. Comenzará la descarga del fichero **Open_Sans.zip**
+Se nos abrirá una ventana de diálogo. Marcamos **Guardar Archivo** y pulsamos **aceptar**. Comenzará la descarga del fichero **Open_Sans.zip**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-07.jpg)
 
