@@ -50,6 +50,12 @@ Vamos a **crear más almenas** copiando la existente. Seleccionamos el **Cubo001
 
 Le damos al icono de **Copiar**:
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/Freecad-icono-copiar.png)
+
+y luego al de **Pegar**:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/Freecad-icono-pegar.png)
+
 
 
 
