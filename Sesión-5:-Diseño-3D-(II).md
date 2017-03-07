@@ -47,7 +47,7 @@ Lo **desplazamos** a la componente **z=50mm**
 Vamos a **crear más almenas** copiando la existente
 Seleccionamos el **Cubo001**
 
-![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-05.jpg)
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-1-castillo/castillo-06.jpg)
 
 Le damos al icono de **Copiar**:
 
