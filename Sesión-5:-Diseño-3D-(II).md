@@ -188,11 +188,15 @@ Esta es la página de **tipografía libre de Google**. Hay más de **818 familia
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-02.jpg)
 
-Pinchamos en la esquina superior derecha del cuadro donde aparece la OpenSans, en el símbolo del +
+Pinchamos en la esquina superior derecha del cuadro donde aparece la OpenSans, en **el símbolo del +**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-03.jpg)
 
-TODO
+Aparece una ventana minimizada en el navegador, con el texto **1 Family Selected**. Pinchamos en ella para que se maximice
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-04.jpg)
+
+
 
 ## Haciendo el llavero
 
