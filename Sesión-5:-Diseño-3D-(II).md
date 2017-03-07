@@ -180,6 +180,14 @@ En esta actividad aprenderemos a hacernos **un llavero personalizado**, con un *
 
 Para crear **las inscripciones con letras en 3D**, lo primero que necesitamos es un tipo de letra. Siguiendo con la filosofía libre de nuestro curso, **usaremos una tipografía libre**, descargada de [Google fonts](https://fonts.google.com/). Al tener una licencia libre, las podemos emplear **para cualquier uso**, comercial o no. Y no nos tendremos que preocupar por **problemas de derechos de autor**.
 
+Abrimos el navegador y nos vamos a la página [https://fonts.google.com/](https://fonts.google.com/)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-01.jpg)
+
+Esta es la página de **tipografía libre de Google**. Hay más de **818 familias** de letras libres, que podemos usar. En este ejemplo vamos a utilizar la **Open Sans**. En la zona de la derecha, en el buscador, **escribimos open** y en la parte de la izquierda podemos ver cómo aparece la **Open Sans**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/letras-02.jpg)
+
 TODO
 
 ## Haciendo el llavero
