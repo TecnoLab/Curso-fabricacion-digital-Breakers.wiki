@@ -12,7 +12,7 @@ En esta segunda sesión dedicada al 3D seguiremos usando el [FreeCAD](https://ww
 # Contenido de la sesión
 
 * [Actividad 1: Castillo](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-5:-Dise%C3%B1o-3D-(II)#actividad-1-castillo) (1h)
-* [Actividad 2: Llavero](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-5:-Dise%C3%B1o-3D-(II)#actividad-2-llavero) (1h)
+* [Actividad 2: Llavero personalizado con texto](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-5:-Dise%C3%B1o-3D-(II)#actividad-2-llavero-personalizado-con-texto) (1h)
 * Descanso (30min)
 * [Actividad 3: Diseño libre / Reto](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-5:-Dise%C3%B1o-3D-(II)#actividad-3-dise%C3%B1o-libre--reto) (1h30min)
 
