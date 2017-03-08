@@ -310,9 +310,22 @@ Lo seleccionamos y lo **desplazamos** a las coordenadas **x=9**, **y=6**, **z=2*
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-20.png)
 
-Cambiamos al escenario Part, seleccionamos el texto y pinchamos en el icono de extruir
+Cambiamos al escenario **Part**, seleccionamos el texto y pinchamos en el icono de **extruir**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-22.png)
+
+Marcamos la casilla de "Crear sólido" y damos una longitud de 1mm (es la que viene por defecto)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-23.png)
+
+Hacemos una unión para que el llavero, junto con las letras, sea una única pieza
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-25.png)
+
+Seleccionamos las **4 líneas verticales** de las esquinas, con el botón izquierdo del ratón y la tecla control. Se pondrán en verde. Pinchamos en el **icono de redondeo**
+
+
+
 
 TODO
 
