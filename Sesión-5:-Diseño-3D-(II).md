@@ -310,6 +310,10 @@ Lo seleccionamos y lo **desplazamos** a las coordenadas **x=9**, **y=6**, **z=2*
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-20.png)
 
+Cambiamos al escenario Part, seleccionamos el texto y pinchamos en el icono de extruir
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-22.png)
+
 TODO
 
 # Actividad 3: Diseño Libre / Reto
