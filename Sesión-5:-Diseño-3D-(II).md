@@ -230,7 +230,19 @@ Ya lo tenemos todo listo para usar la tipografía para crear **letras 3D en Free
 
 ## Haciendo el llavero
 
-TODO
+Arrancamos **FreeCAD**, nos vamos al escenario **Parts** y colocamos un **cubo**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-02.png)
+
+Le damos las dimensiones **length=50**, **width=20** y **Height=3** para convertirlo en la base de nuestro llavero
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-03.png)
+
+Duplicamos la pieza, seleccionándola y pinchando en **Copy** y luego en **Paste**. Modificamos las dimensiones a **Length=42** y **Width=16**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-05.png)
+
+
 
 
 # Actividad 3: Diseño Libre / Reto
