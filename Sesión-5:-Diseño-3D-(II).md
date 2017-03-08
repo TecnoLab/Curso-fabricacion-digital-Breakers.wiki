@@ -282,6 +282,12 @@ y seleccionamos la **posición del texto en la rejilla** haciendo click con el b
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-13.png)
 
+Nos aparecerá en la parte de la izquierda una **caja de texto**. Ahí es donde introducimos el nombre o **texto** que queremos poner en el llavero. En este ejemplo usaremos el nombre de mi hija, **ALICIA** :-)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-14.png)
+
+TODO
+
 # Actividad 3: Diseño Libre / Reto
 
 
