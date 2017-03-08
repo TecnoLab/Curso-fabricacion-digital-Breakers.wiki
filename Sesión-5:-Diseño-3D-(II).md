@@ -242,6 +242,34 @@ Duplicamos la pieza, seleccionándola y pinchando en **Copy** y luego en **Paste
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-05.png)
 
+Desplazamos la nueva pieza a **x=6**, **y=2**, **z=2**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-05_1.png)
+
+Será la pieza que utilicemos para hacer el **vaciado interior**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-05_2.png)
+
+Aplicamos una resta:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-06.png)
+
+Este será nuestro llavero base. Cambiamos el nombre a "Llavero-base" para identificarlo
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-07.png)
+
+Ponemos un **cilindro**, que lo usaremos para hacer el **taladro** del llavero
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-08.png)
+
+Lo **desplazamos** a la posición **x=3**, **y=10**, **z=-2**  (para que atraviese el llevero por completo)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-09.png)
+
+Y lo restamos para hacer el **taladro**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-11.png)
+
 
 
 
