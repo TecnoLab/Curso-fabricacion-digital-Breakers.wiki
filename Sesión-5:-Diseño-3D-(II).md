@@ -306,6 +306,10 @@ Nos aparece el **texto**, aunque todavía está plano (no tiene volumen)
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-19.png)
 
+Lo seleccionamos y lo **desplazamos** a las coordenadas **x=9**, **y=6**, **z=2**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-20.png)
+
 TODO
 
 # Actividad 3: Diseño Libre / Reto
