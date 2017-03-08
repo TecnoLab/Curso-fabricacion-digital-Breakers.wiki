@@ -274,16 +274,17 @@ Cambiamos al **escenario draft**, para colocar el texto. Nos aparecerá la **rej
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-12.png)
 
-Para colocar el texto, pinchamos primero en el icono 
+Para **colocar el texto**, pinchamos primero en el icono 
 
-TODO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/Freecad-icono-String.png)
 
-y seleccionamos la posición del texto en la rejilla. Podemos elegir cualquier punto, porque luego lo moveremos
+y seleccionamos la **posición del texto en la rejilla** haciendo click con el botón izquierdo. Podemos elegir cualquier punto, porque luego lo moveremos
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-13.png)
 
-
 # Actividad 3: Diseño Libre / Reto
+
+
 
 TODO
 
