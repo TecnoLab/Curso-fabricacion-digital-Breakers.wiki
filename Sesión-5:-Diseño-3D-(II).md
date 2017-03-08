@@ -270,7 +270,17 @@ Y lo restamos para hacer el **taladro**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-11.png)
 
+Cambiamos al **escenario draft**, para colocar el texto. Nos aparecerá la **rejilla** en el plano xy
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-12.png)
+
+Para colocar el texto, pinchamos primero en el icono 
+
+TODO
+
+y seleccionamos la posición del texto en la rejilla. Podemos elegir cualquier punto, porque luego lo moveremos
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-13.png)
 
 
 # Actividad 3: Diseño Libre / Reto
