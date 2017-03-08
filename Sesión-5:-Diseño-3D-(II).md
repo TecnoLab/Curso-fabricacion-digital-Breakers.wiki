@@ -286,6 +286,26 @@ Nos aparecerá en la parte de la izquierda una **caja de texto**. Ahí es donde 
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-14.png)
 
+Le damos al enter. Como altura del texto introducimos **10mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-15.png)
+
+Pulsamos enter de nuevo. Nos pide el espaciado entre letras (seguimiento). Lo dejamos en **0mm**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-16.png)
+
+Pulsamos enter de nuevo. Ahora tenemos que pasarle el fichero .ttf con las fuentes que queremos usar. Ese fichero ya lo habíamos descargado en el apartado anterior. Pinchamos en el botón con los 3 puntos
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-17.png)
+
+Se nos abre el **explorar de ficheros**. Nos vamos al directorio **Descargas/OPen_Sans** y cargamos el fichero **OpenSans-Bold.ttf**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-18.png)
+
+Nos aparece el **texto**, aunque todavía está plano (no tiene volumen)
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-19.png)
+
 TODO
 
 # Actividad 3: Diseño Libre / Reto
