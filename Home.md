@@ -1,12 +1,13 @@
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto.jpg)
 
-# Curso Breakers 1
+# Curso de creación digital: Breakers 1
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-breakers.jpg)
 
 [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=400px]]
 
 ## Ficha
+* **Nombre**: Curso de Creación digital. Breakers
 * **Fecha comienzo**: Lunes, 21-Nov-2016
 * **Fecha de fin**: Lunes, 19-Dic-2016
 * **Apuntados al curso**: 9
