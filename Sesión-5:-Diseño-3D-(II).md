@@ -382,7 +382,7 @@ Este reto lo propuso **Areeb**, trabajador en La Rueca Asociación. Navegando po
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-reto-01.jpg)
 
-En este vídeo se puede su **funcionamiento**
+En este vídeo se muestra su **funcionamiento**
     
 [![Click to see the youtube video](http://img.youtube.com/vi/9GFOqlAmJUc/0.jpg)](https://www.youtube.com/watch?v=9GFOqlAmJUc)
 
