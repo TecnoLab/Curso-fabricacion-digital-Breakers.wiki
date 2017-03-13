@@ -83,15 +83,6 @@ Todos los **ficheros fuentes** creados para este curso se encuentran en el [repo
 
 # TODO  
 
-## Sesión 6: Electrónica
-
-* Polímetro
-* Pelacables
-* Actividad: Conectar un cable USB a la tira de leds
-* Actividad: Soldadura
-* Actividad: Caja de luz
-* Actividad: Diseño de linterna USB
-
 ## Sesión 7-9: Proyectos
 ## Sesión 10: Excursión
 
