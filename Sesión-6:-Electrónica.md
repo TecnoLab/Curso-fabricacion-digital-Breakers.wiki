@@ -8,22 +8,25 @@ Sexta sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricacion
 
 TODO
 
-* Polímetro
-* Pelacables
-* Actividad: Conectar un cable USB a la tira de leds
-* Actividad: Soldadura
-* Actividad: Caja de luz
-* Actividad: Diseño de linterna USB
-
 # Contenido de la sesión
 
-* Actividad 1:
+* Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB
+* Actividad 2: Linterna por USB
+* Actividad 3: Diseño libre
 
 # Fotos
 
  * [Album con todas las fotos de la Sesión 6](https://photos.google.com/share/AF1QipOnTcs9IdL2OXD1_lyrVr48b7qqZRd0w6NimDbivF68NBIFGQo0uSrBm8xyJ7KOeA?key=NjdFQXVRTEpUdnlpNzhETHhLM005ZzF1QWlwQzhB) 
 
-# Actividad 1
+# Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB
+
+TODO
+
+* Actividad 2: Linterna por USB
+
+TODO
+
+* Actividad 3: Diseño libre
 
 TODO
 
