@@ -414,6 +414,10 @@ Este es el diseño realizado por Mauricio
 | [castillo.stl](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/castillo.stl)            | Castillo de ejemplo. Fichero **STL** para imprimir |
 | [Alicia.fcstd](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/Alicia.fcstd)  | Llavero personalizado de ejemplo. Alicia. Fuentes en **FreeCAD**   |
 | [Alicia.stl](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/Alicia.stl)  | Llavero personalizado de ejemplo. Alicia. Fichero **STL** para imprimir   |
+| [Calzador-Dani.fcstd](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/Calzador-Dani.fcstd) | Reto. Calzador de Dani. **FreeCAD** |
+| [Calzador-Dani.stl](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/Calzador-Dani.stl) | Reto. Calzador de dani. **STL** |
+| [Calcetines-Mauricio.fcstd](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/Calcetines-Mauricio.fcstd) | Reto. Calzador de Mauricio. **FreeCAD** |
+| [Calcetines-Mauricio.stl](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/Calcetines-Mauricio.stl ) | Reto. Calzador de Mauricio. **FreeCAD** |
 
 
 # Autores
