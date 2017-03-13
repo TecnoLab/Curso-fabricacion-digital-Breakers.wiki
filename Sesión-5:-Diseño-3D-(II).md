@@ -330,10 +330,23 @@ En la zona de la izquierda nos aparece información sobre el redondeo
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-26.png)
 
-En la parte inferior indicamos un valor de **2mm** para el radio de redondeo y pinchamos en aceptar
+En la parte inferior indicamos un valor de **2mm** para el **radio de redondeo** y pinchamos en aceptar
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-27.png)
 
+Las esquinas exteriores se nos redondean. Ahora haremos lo mismo para las interiorer. Seleccionamos las **líneas verticales interiores**. Esta tarea se facilita si pasamos a la **vista del modelo de alhambres**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-28.png)
+
+Pinchamos de nuevo en el **icono de rendodeo**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-29.png)
+
+Seleccionamos un **radio de redondeo de 1mm** y pulsamos en aceptar
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-30.png)
+
+¡Ya tenemos nuestro llavero listo!
 
 TODO
 
