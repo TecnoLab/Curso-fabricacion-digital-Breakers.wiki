@@ -352,9 +352,9 @@ Podemos cambiarle el **color**
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-31.png)
 
-y exportarlo a STL e imprimirlo en 3D
+y exportarlo a **STL** e **imprimirlo en 3D**
 
-![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-32.png)
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-32.jpg)
 
 En esta **animación** se ha resumido todo el **proceso de diseño** del llavero
 
