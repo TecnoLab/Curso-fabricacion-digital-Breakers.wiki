@@ -398,6 +398,10 @@ Aquí vemos a Dani **midiéndose el ancho del pie** con un calibre, para determi
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-reto-03.jpg)
 
+Y este es su diseño final, en FreeCAD:
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-reto-04.jpg)
+
 TODO
 
 # Descargas
