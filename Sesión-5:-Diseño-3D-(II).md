@@ -366,7 +366,7 @@ En este actividad se les deja **tiempo libre** para que hagan los diseños que q
 
 ## Diseño libre
 
-Estos son algunos de los diseños libres realizados por los Breakers. Parece que lo que más les ha gustado hasta ahora es el **calcar figuras** y **pasar del 2D al 3D**
+Estos son algunos de los **diseños libres** realizados por los Breakers. Parece que lo que más les ha gustado hasta ahora es el **calcar figuras** y **pasar del 2D al 3D**
 
 |  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-01.jpg) | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/Foto-02.jpg)  |
 |----------------------|-------|
