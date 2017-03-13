@@ -370,8 +370,7 @@ Estos son algunos de los diseños libres realizados por los Breakers. Parece que
 
 |  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-01.jpg) | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/Foto-02.jpg)  |
 |----------------------|-------|
-|                      |       |
-
+|   ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/Foto-03.jpg)   |  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/Foto-04.jpg)     |
 
 
 ## Reto
