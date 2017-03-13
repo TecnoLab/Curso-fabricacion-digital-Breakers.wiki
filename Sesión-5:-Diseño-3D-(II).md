@@ -366,7 +366,7 @@ En este actividad se les deja tiempo libre para que hagan los diseños que quier
 
 ## Diseño libre
 
-|  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-01.jpg) |   |
+|  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-01.jpg) | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/Foto-02.jpg)  |
 |----------------------|-------|
 |                      |       |
 
