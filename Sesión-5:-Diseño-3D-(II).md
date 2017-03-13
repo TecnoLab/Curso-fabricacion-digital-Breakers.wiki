@@ -348,6 +348,12 @@ Seleccionamos un **radio de redondeo de 1mm** y pulsamos en aceptar
 
 ¡Ya tenemos nuestro llavero listo!
 
+Podemos cambiarle el **color**
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-31.png)
+
+y exportarlo a STL e imprimirlo en 3D
+
 TODO
 
 # Actividad 3: Diseño Libre / Reto
