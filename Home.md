@@ -92,10 +92,8 @@ Todos los **ficheros fuentes** creados para este curso se encuentran en el [repo
 * Actividad: Caja de luz
 * Actividad: Diseño de linterna USB
 
-## Sesión 7: Visita
-## Sesión 8: Proyectos
-## Sesión 9: Proyectos
-## Sesión 10: Proyectos
+## Sesión 7-9: Proyectos
+## Sesión 10: Excursión
 
 # Descargas
 
