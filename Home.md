@@ -75,7 +75,7 @@ Todos los **ficheros fuentes** creados para este curso se encuentran en el [repo
 | [Sesión 3](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-3:-Dise%C3%B1o-2D-(II)) | Diseño en 2D (II) |
 | [Sesión 4](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-4:-Dise%C3%B1o-3D-(I)) | Diseño en 3D (I) |
 | [Sesión 5](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-5:-Dise%C3%B1o-3D-(II)) | Diseño en 3D (II) |
-| Sesión 6 | Electrónica  |
+| [Sesión 6](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-6:-Electr%C3%B3nica) | Electrónica  |
 | Sesión 7 | Proyecto     |
 | Sesión 8 | Proyecto     |
 | Sesión 9 | Proyecto     |
