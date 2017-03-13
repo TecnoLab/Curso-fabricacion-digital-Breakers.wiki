@@ -34,6 +34,8 @@
 
 ## Máquinas y Equipos
 
+* **Espacio Local**: 40 m2, a pie de calle
+
 Relación de máquinas y equipos disponibles en el **Fablab Tecnolab** de La Rueca
 
 |  Foto   | Cantidad | Descripción |
