@@ -378,9 +378,10 @@ Se propuso un **reto para hacer en 3D**, y **dos Breakers** lo aceptaron
 
 ### Descripción
 
-Reto: (De Areeb): 
+Este reto lo propuso **Areeb**, trabajador en La Rueca Asociación. Navegando por internet se encontró con el diseño de [este calzador de medias y calcetines](https://www.loveoyloquiero.es/producto/calzador-de-medias-y-calcetines-sin-esfuerzo/) que permite a personas mayores con **poca movilidad** colocarse los calcetines/medias sentados en una silla. Esta es una foto del diseño:
 
-  https://www.loveoyloquiero.es/producto/calzador-de-medias-y-calcetines-sin-esfuerzo/  
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-reto-01.jpg)
+    
 
   https://youtu.be/9GFOqlAmJUc
 
