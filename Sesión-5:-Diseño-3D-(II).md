@@ -402,7 +402,9 @@ Y este es su diseño final, en FreeCAD:
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-reto-04.jpg)
 
-TODO
+Este es el diseño realizado por Mauricio
+
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-reto-05.jpg)
 
 # Descargas
 
