@@ -431,5 +431,5 @@ Este es el diseño realizado por Mauricio
 
 # Información adicional
 
-* [Los gif animados se han creado usando la aplicación Silentcast](http://www.atareao.es/ubuntu/como-grabar-video-en-gif-en-ubuntu/#)
+* [Los gif animados se han creado con GIMP](https://www.gimp.org/)
 
