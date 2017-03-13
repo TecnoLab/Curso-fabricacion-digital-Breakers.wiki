@@ -408,7 +408,10 @@ Este es el diseño realizado por Mauricio
 
 # Descargas
 
-TODO
+| Fichero   | Descripción    |
+|-----------|-----------------|
+| [castillo.fcstd](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/castillo.fcstd) | Castillo de ejemplo. Fuentes en FreeCAD |
+| []()            | Castillo de ejemplo. Fichero STL para imprimir |
 
 # Autores
 
