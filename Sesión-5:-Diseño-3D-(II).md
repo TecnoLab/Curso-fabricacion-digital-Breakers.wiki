@@ -390,7 +390,9 @@ Areeb propuso hacer un modelo similar, para poder **imprimirlo en 3D**
 
 ### Diseños
 
+Dos de los Breakers, Mauricio y Dani, decidieron afrontar el reto, cada uno por su cuenta
 
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-reto-03.jpg)
 
 
 TODO
