@@ -324,13 +324,13 @@ Hacemos una **unión** para que el llavero, junto con las letras, sea una **úni
 
 Seleccionamos las **4 líneas verticales** de las esquinas, con el botón izquierdo del ratón y la tecla control. Se pondrán en verde. Pinchamos en el **icono de redondeo**
 
-TODO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/Freecad-icono-redondeo.png)
 
 En la zona de la izquierda nos aparece información sobre el redondeo
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-26.png)
 
-En la parte inferior indicamos un valor de 2mm para el radio de redondeo y pinchamos en aceptar
+En la parte inferior indicamos un valor de **2mm** para el radio de redondeo y pinchamos en aceptar
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-2-llavero/llavero-27.png)
 
