@@ -362,11 +362,15 @@ En esta **animación** se ha resumido todo el **proceso de diseño** del llavero
 
 # Actividad 3: Diseño Libre / Reto
 
-
-
-TODO
+En este actividad se les deja tiempo libre para que hagan los diseños que quieran, usando todo lo aprendido hasta ahora. En paralelo se les propone un reto para hacer en 3D, para los que les apetezca
 
 ## Diseño libre
+
+|  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-5/Actividad-3-libre-reto/foto-01.jpg) |   |
+|----------------------|-------|
+|                      |       |
+
+
 
 ## Reto
 
