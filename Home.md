@@ -47,7 +47,7 @@ Relación de máquinas y equipos disponibles en el **Fablab Tecnolab** de La Rue
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-foto-pantallas.jpg|width=400px]] | 2 | **Pantallas de 48''**. Marca: Samsung, inalámbricas | 600€
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-witbox.jpg|width=400px]] | 1 | **Impresora 3D**. Modelo: BQ Witbox I. Nozzle 0.4. PLA 1.75mm. Cama fría | 1500€ 
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-Foto-Prusa-i3.jpg|width=400px]] | 1 | **Impresora 3D**. Prusa i3. Marca: [Kit de Tecnofactorum](http://www.tecnofactorum.com/), ensamblado en el Tecnolab. Nozzle 0.5. PLA/ABS 3mm | 500€ |
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg|width=400px]]   | 1  | **Impresora Láser**. Modelo: [HP Laserjet-P2055dn](http://h20564.www2.hp.com/hpsc/swd/public/readIndex?sp4ts.oid=3662059). Blanco y negro
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg|width=400px]]   | 1  | **Impresora Láser**. Modelo: [HP Laserjet-P2055dn](http://h20564.www2.hp.com/hpsc/swd/public/readIndex?sp4ts.oid=3662059). Blanco y negro | 200€ (aprox.)
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/altavoces-philips-spa-5300.jpg|width=400px]]  |  1  |  **Altavoces multimedia 2.1 para PC**. Modelo: [Philips SPA5300](http://www.philips.es/c-p/SPA5300_10/altavoces-multimedia-2.1). Potencia de 100W. Es fundamental tener música en el Tecnolab :-)
 
 
