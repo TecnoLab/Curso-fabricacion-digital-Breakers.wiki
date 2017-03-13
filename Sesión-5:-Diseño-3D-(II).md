@@ -411,7 +411,7 @@ Este es el diseño realizado por Mauricio
 | Fichero   | Descripción    |
 |-----------|-----------------|
 | [castillo.fcstd](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/castillo.fcstd) | Castillo de ejemplo. Fuentes en FreeCAD |
-| []()            | Castillo de ejemplo. Fichero STL para imprimir |
+| [castillo.stl](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/Sesion-5/castillo.stl)            | Castillo de ejemplo. Fichero STL para imprimir |
 
 # Autores
 
