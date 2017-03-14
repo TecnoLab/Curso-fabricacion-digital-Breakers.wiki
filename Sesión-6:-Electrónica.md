@@ -12,15 +12,16 @@ En la **sesión 6** nos familiarizaremos un poquito con la **electrónica** y su
 
 # Contenido de la sesión
 
-* Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB
-* Actividad 2: Linterna por USB
-* Actividad 3: Diseño libre
+* Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB... (1h)
+* Actividad 2: Linterna por USB (1h)
+* Descanso (30 min)
+* Actividad 3: Diseño libre (1h:30)
 
 # Fotos
 
  * [Album con todas las fotos de la Sesión 6](https://photos.google.com/share/AF1QipOnTcs9IdL2OXD1_lyrVr48b7qqZRd0w6NimDbivF68NBIFGQo0uSrBm8xyJ7KOeA?key=NjdFQXVRTEpUdnlpNzhETHhLM005ZzF1QWlwQzhB) 
 
-# Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB
+# Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB...
 
 TODO
 
