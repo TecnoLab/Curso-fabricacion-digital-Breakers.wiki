@@ -25,7 +25,7 @@ En la **sesión 6** nos familiarizaremos un poquito con la **electrónica** y su
 
 TODO
 
-* Actividad 2: Linterna por USB
+* Actividad 2: Linterna LED por USB
 
 TODO
 
