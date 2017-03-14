@@ -35,8 +35,18 @@ Comenzamos familiarizándonos con algunas de las **herramientas** y **componente
 |  [[|width=200px]] | Led         |
 |  [[|width=200px]] | Pila de 9v  |
 
-TODO
+## El Pelacables
 
+## El Polímetro
+
+## La resistencia
+
+## El led
+
+TODO
+* Polímetro: Medir Tensión pila 9v.
+* Polímetro: Medir resistencia 100ohm
+* Polímetro: Medir continuidad
 
 # Actividad 2: Linterna LED por USB
 
