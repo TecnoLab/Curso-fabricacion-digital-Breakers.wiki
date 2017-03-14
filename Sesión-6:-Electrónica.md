@@ -21,7 +21,7 @@ En la **sesión 6** nos familiarizaremos un poquito con la **electrónica** y su
 
  * [Album con todas las fotos de la Sesión 6](https://photos.google.com/share/AF1QipOnTcs9IdL2OXD1_lyrVr48b7qqZRd0w6NimDbivF68NBIFGQo0uSrBm8xyJ7KOeA?key=NjdFQXVRTEpUdnlpNzhETHhLM005ZzF1QWlwQzhB) 
 
-# Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB...
+# Actividad 1: Conociendo los elementos: Pelacables, Polímetro, resistencias...
 
 TODO
 
