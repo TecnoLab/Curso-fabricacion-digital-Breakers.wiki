@@ -23,7 +23,20 @@ En la **sesión 6** nos familiarizaremos un poquito con la **electrónica** y su
 
 # Actividad 1: Conociendo los elementos: Pelacables, Polímetro, resistencias...
 
+Comenzamos familiarizándonos con algunas de las **herramientas** y **componentes** que utilizaremos en las próximas actividades: el **pelacables**, el **polímetro**, las **resistencias** y los **leds**
+
+## Material necesario
+
+|                 |              |
+|-----------------|--------------|
+|  [[|width=200px]] | Pelacables  |
+|  [[|width=200px]] | Polímetro   |
+|  [[|width=200px]] | Resistencia |
+|  [[|width=200px]] | Led         |
+|  [[|width=200px]] | Pila de 9v  |
+
 TODO
+
 
 # Actividad 2: Linterna LED por USB
 
