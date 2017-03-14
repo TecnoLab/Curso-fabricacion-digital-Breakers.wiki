@@ -6,7 +6,7 @@ Sexta sesión del curso [Breakers](https://github.com/TecnoLab/Curso-fabricacion
 
 # Introducción
 
-En la *sesión 6* nos familiarizaremos un poquito con la **electrónica** y sus herramientas. Aprenderemos a montar nuestras propias **luces con leds**, alimentándolas a través de un **cable de USB**. Con ellas podremos *tunear* nuestros diseños 3D :-)
+En la **sesión 6** nos familiarizaremos un poquito con la **electrónica** y sus herramientas. Aprenderemos a montar nuestras propias **luces con leds**, alimentándolas a través de un **cable de USB**. Con ellas podremos *tunear* nuestros diseños 3D :-)
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Sesion6-foto-01.jpg)
 
