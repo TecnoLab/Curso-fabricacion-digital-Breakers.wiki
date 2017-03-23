@@ -46,7 +46,7 @@ Los cables **se pelan muy fácilmente** usando el pelacables. Tomamos el cable q
 
 **Apretamos** con un golpe seco para pelar el cable
 
-FOTO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/componentes-03.jpg)
 
 y liberamos
 
