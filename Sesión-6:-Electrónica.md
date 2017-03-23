@@ -40,11 +40,11 @@ Los cables **se pelan muy fácilmente** usando el pelacables. Tomamos el cable q
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/componentes-01.jpg)
 
-Introducimos el cable en el pelacables, la distancia que queremos pelar. Normalmente estará entre 3 - 5mm. Presionamos ligeramente hasta que la parte superior toque el cable
+**Introducimos** el cable en el pelacables, la distancia que queremos pelar. Normalmente estará entre 3 - 5mm. Presionamos ligeramente hasta que la parte superior toque el cable
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/componentes-02.jpg)
 
-Apretamos con un golpe seco para pelar el cable
+**Apretamos** con un golpe seco para pelar el cable
 
 FOTO
 
