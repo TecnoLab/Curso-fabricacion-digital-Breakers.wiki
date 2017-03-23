@@ -31,8 +31,8 @@ Comenzamos familiarizándonos con algunas de las **herramientas** y **componente
 |-----------------|--------------|
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/Pelacables.jpg|width=200px]] | Pelacables  |
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/polimetro.jpg|width=200px]] | Polímetro   |
-|  [[|width=200px]] | Resistencia |
-|  [[|width=200px]] | Led         |
+|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/resistencia.jpg|width=200px]] | Resistencia |
+|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/led.jpg|width=200px]] | Led         |
 |  [[|width=200px]] | Pila de 9v  |
 
 ## El Pelacables
