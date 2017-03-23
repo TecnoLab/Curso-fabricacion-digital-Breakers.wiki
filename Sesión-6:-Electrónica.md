@@ -36,8 +36,31 @@ Comenzamos familiarizándonos con algunas de las **herramientas** y **componente
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/pila-9v.jpg|width=200px]] | Pila de 9v  |
 
 ## El Pelacables
+Los cables **se pelan muy fácilmente** usando el pelacables. Tomamos el cable que queremos pelar
+
+FOTO
+
+Introducimos el cable en el pelacables, la distancia que queremos pelar. Normalmente estará entre 3 - 5mm. Presionamos ligeramente hasta que la parte superior toque el cable
+
+FOTO
+
+Apretamos con un golpe seco
+
+FOTO
+
+y liberamos
+
+FOTO
+
+Ya tenemos nuestro cable pelado
+
+FOTO
 
 ## El Polímetro
+
+El **polímetro** incluye varias herramientas de medición en una. Nos permite leer el voltaje (voltios), la corriente (amperios), la resistencia (ohmnios) y la continuidad, entre otras cosas
+
+ 
 
 ## La resistencia
 
