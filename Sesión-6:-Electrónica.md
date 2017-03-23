@@ -58,7 +58,7 @@ FOTO
 
 ## El Polímetro
 
-El **polímetro** incluye varias herramientas de medición en una. Nos permite leer el voltaje (voltios), la corriente (amperios), la resistencia (ohmnios) y la continuidad, entre otras cosas
+El **polímetro** incluye varias herramientas de medición en una. Nos permite leer el **voltaje** (voltios), la **corriente** (amperios), la **resistencia** (ohmnios) y la **continuidad**, entre otras cosas
 
  
 
