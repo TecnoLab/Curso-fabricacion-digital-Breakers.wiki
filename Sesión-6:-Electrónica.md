@@ -60,7 +60,13 @@ FOTO
 
 El **polímetro** incluye varias herramientas de medición en una. Nos permite leer el **voltaje** (voltios), la **corriente** (amperios), la **resistencia** (ohmnios) y la **continuidad**, entre otras cosas
 
- 
+### Midiendo continuidad
+
+La continuidad nos permite saber si hay contacto eléctrico entre dos puntos. Por ejemplo para saber si un cable está roto o si hay conexión eléctrica entre dos partes de un circuito
+
+Para medir continuidad colocamos el polímetro en este modo, seleccionando con la ruleta el símbolo correspondiente
+
+FOTO
 
 ## La resistencia
 
