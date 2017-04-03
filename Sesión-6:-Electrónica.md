@@ -62,11 +62,11 @@ El **polímetro** incluye varias herramientas de medición en una. Nos permite l
 
 ### Midiendo continuidad
 
-La continuidad nos permite saber si hay contacto eléctrico entre dos puntos. Por ejemplo para saber si un cable está roto o si hay conexión eléctrica entre dos partes de un circuito
+La continuidad nos permite saber si hay **contacto eléctrico entre dos puntos**. Por ejemplo para saber si un cable está roto o si hay conexión eléctrica entre dos partes de un circuito
 
-Para medir continuidad colocamos el polímetro en este modo, seleccionando con la ruleta el símbolo correspondiente
+Para **medir continuidad** colocamos el polímetro en este modo, seleccionando con la ruleta el símbolo correspondiente
 
-FOTO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/foto-polimetro-1.jpg)
 
 ## La resistencia
 
