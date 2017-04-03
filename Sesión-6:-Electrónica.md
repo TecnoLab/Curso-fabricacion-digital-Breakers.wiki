@@ -72,9 +72,9 @@ Colocamos cada una de las **puntas del polímetro** en un extremo y observamos c
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/foto-polimetro-02.jpg)
 
-Si levantamos una de las puntas, dejará de pitar y en la pantalla aprecerá el **símbolo 0L**, que indica que la resistencia es muy grande
+Si levantamos una de las puntas, **dejará de pitar** y en la pantalla aprecerá el **símbolo 0L**, que indica que la **resistencia es muy grande**
 
-FOTO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/foto-polimetro-03.jpg)
 
 ## La resistencia
 
