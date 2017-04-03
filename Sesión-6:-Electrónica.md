@@ -12,7 +12,7 @@ En la **sesión 6** nos familiarizaremos un poquito con la **electrónica** y su
 
 # Contenido de la sesión
 
-* [Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB...](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-6:-Electr%C3%B3nica#actividad-1-conociendo-los-elementos-pelacables-pol%C3%ADmetro-resistencias) (1h)
+* [Actividad 1: Conociendo los elementos: Pelacables, Polímetro, cable USB, protoboard...](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki/Sesi%C3%B3n-6:-Electr%C3%B3nica#actividad-1-conociendo-los-elementos-pelacables-pol%C3%ADmetro-resistencias) (1h)
 * Actividad 2: Linterna LED por USB (1h)
 * Descanso (30 min)
 * Actividad 3: Diseño libre (1h:30)
@@ -55,6 +55,10 @@ y liberamos
 ¡Ya tenemos nuestro cable pelado!
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/componentes-05.jpg)
+
+## La protoboard (Placa de pruebas)
+
+TODO
 
 ## El Polímetro
 
