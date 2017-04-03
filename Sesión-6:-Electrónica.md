@@ -68,7 +68,11 @@ Para **medir continuidad** colocamos el polímetro en este modo, seleccionando c
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/foto-polimetro-1.jpg)
 
+TODO
+
 ## La resistencia
+
+TODO
 
 ## El led
 
