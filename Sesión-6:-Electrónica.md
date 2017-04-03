@@ -50,9 +50,9 @@ Los cables **se pelan muy fácilmente** usando el pelacables. Tomamos el cable q
 
 y liberamos
 
-FOTO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/componentes-04.jpg)
 
-Ya tenemos nuestro cable pelado
+¡Ya tenemos nuestro cable pelado!
 
 FOTO
 
