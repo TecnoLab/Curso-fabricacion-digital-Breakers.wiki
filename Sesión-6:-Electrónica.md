@@ -54,7 +54,7 @@ y liberamos
 
 ¡Ya tenemos nuestro cable pelado!
 
-FOTO
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/componentes-05.jpg)
 
 ## El Polímetro
 
