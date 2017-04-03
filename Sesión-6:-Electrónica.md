@@ -68,7 +68,13 @@ Para **medir continuidad** colocamos el polímetro en este modo, seleccionando c
 
 ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-6/Actividad1-conociendo/foto-polimetro-1.jpg)
 
-TODO
+Colocamos cada una de las puntas del polímetro en un extremo y observamos cómo empieza a pintar. En la pantalla veremos que aparece el valor 0 ohm. Esto significa que efectivamente hay continuidad eléctrica en los puntos del cable. 
+
+FOTO
+
+Si levantamos una de las puntas, dejará de pitar y en la pantalla aprecerá el símbolo 0L, que indica que la resistencia es muy grande
+
+FOTO
 
 ## La resistencia
 
