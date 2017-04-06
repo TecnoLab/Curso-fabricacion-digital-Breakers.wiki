@@ -59,6 +59,10 @@ y liberamos
 
 ## La protoboard (Placa de pruebas)
 
+Foto montaje
+
+Foto esquema eléctrico protoboard
+
 TODO
 
 ## El Polímetro
