@@ -120,8 +120,8 @@ Estas son algunas **fotos del montaje**:
 
 |  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-02.jpg)  |  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-03.jpg)   |
 |-----|------|
-|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-04.jpg|width=400px]]   | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-05.jpg|width=400px]]   |
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-06.jpg|width=400px]]   | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-07.jpg|width=400px]] |
+|  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-04.jpg)  | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-05.jpg)   |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-06.jpg)  | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/icosaedro-foto-07.jpg) |
 
 # Actividad 4: Construyendo un domo
 
@@ -131,15 +131,15 @@ Finalizamos la primera sesión **construyendo un domo**: una cúpula geodésica 
 
 |                 |              |
 |-----------------|--------------|
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-ordenador.jpg|width=200px]]             |  Ordenador con el **modelo 3D del domo 3D en Freecad** para usar de consulta mientras se construye          |
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-nodo-pentagonal.jpg|width=200px]] | **6 piezas de unión pentagonales**, impresas en 3D, con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-nodo-hexagonal.jpg|width=200px]]  | **20 piezas de unión hexagonales**, impresas en 3D,  con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-varillas-madera.jpg|width=200px]] |  **65 Listones de madera**, de 10cm de sección. **30** son de **1m de largo** y **35 de 1.14m** |
-|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/destornilladores.jpg|width=200px]] | Destornilladores  |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-ordenador.jpg)|             |  Ordenador con el **modelo 3D del domo 3D en Freecad** para usar de consulta mientras se construye          |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-nodo-pentagonal.jpg) | **6 piezas de unión pentagonales**, impresas en 3D, con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-nodo-hexagonal.jpg)  | **20 piezas de unión hexagonales**, impresas en 3D,  con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-varillas-madera.jpg) |  **65 Listones de madera**, de 10cm de sección. **30** son de **1m de largo** y **35 de 1.14m** |
+|  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/destornilladores.jpg) | Destornilladores  |
 
 ## Documentación técnica
 
-[[https://github.com/TecnoLab/domocraft/raw/master/images/domo-01.png|width=400px]]
+![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-01.png)
 
 Toda la documentación del domo está disponible: planos 3D en Freecad, fotos, dibujos, piezas, instrucciones de montaje, etc.
 
