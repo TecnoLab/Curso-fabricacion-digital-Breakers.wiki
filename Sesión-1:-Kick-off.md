@@ -97,10 +97,10 @@ El objetivo es **construir un icosaedro entre todos**, como equipo. Se les da to
 
 |                 |              |
 |-----------------|--------------|
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/ordenador-freecad-icosaedro.jpg|width=200px]]             |  Ordenador con el **modelo 3D del icosaedro en Freecad**, o una imagen fija, para usar de consulta mientras se construye          |
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/piezas-union-icosaedro.jpg|width=200px]] | **12 piezas de unión**, impresas en 3D, de 5 ó 6 tetones (es indiferente), con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/varillas-madera-icosaedro.jpg|width=200px]] |  30 listones de madera, de 1m de largo y sección de 10cm  |
-|  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/destornilladores.jpg|width=200px]] | Destornilladores  |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/ordenador-freecad-icosaedro.jpg)             |  Ordenador con el **modelo 3D del icosaedro en Freecad**, o una imagen fija, para usar de consulta mientras se construye          |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/piezas-union-icosaedro.jpg) | **12 piezas de unión**, impresas en 3D, de 5 ó 6 tetones (es indiferente), con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/varillas-madera-icosaedro.jpg)|  30 listones de madera, de 1m de largo y sección de 10cm  |
+|  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/destornilladores.jpg) | Destornilladores  |
 
 ## Documentación técnica
 
