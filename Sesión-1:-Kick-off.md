@@ -131,8 +131,8 @@ Finalizamos la primera sesión **construyendo un domo**: una cúpula geodésica 
 
 |                 |              |
 |-----------------|--------------|
-| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-ordenador.jpg)|             |  Ordenador con el **modelo 3D del domo 3D en Freecad** para usar de consulta mientras se construye          |
-| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-nodo-pentagonal.jpg) | **6 piezas de unión pentagonales**, impresas en 3D, con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-ordenador.jpg)|  Ordenador con el **modelo 3D del domo 3D en Freecad** para usar de consulta mientras se construye |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-nodo-pentagonal.jpg) | **6 piezas de unión pentagonales**, impresas en 3D, con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados |
 | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-nodo-hexagonal.jpg)  | **20 piezas de unión hexagonales**, impresas en 3D,  con sus tetones impresos y acoplados, y con sus tuercas y tornillos también montados   |
 | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-4-domo/domo-3D-material-varillas-madera.jpg) |  **65 Listones de madera**, de 10cm de sección. **30** son de **1m de largo** y **35 de 1.14m** |
 |  ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-3-icosaedro/destornilladores.jpg) | Destornilladores  |
