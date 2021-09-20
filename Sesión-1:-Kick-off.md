@@ -34,7 +34,7 @@ Cada asistente crea su **propia acreditación**, a partir de unas plantillas pro
 |                 |              |
 |-----------------|--------------|
 | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg) | Ordenador con [Inkscape](https://inkscape.org/es/) instalado  |
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg|width=200px]] | Impresora 2D                      |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/equipos-maquinas/impresora-hp-laserjet-P2055dn.jpg) | Impresora 2D                      |
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/tijeras.jpg|width=200px]] | Tijeras      |
 |  [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cuter.jpg|width=200px]]   | Cuter
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/cartones.jpg|width=200px]]   | Cajas de cartón (de 4mm de grosor). Cuerpo de la acreditación
