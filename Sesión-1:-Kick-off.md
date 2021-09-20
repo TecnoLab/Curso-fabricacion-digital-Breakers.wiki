@@ -50,7 +50,7 @@ La [plantilla facilitada](https://github.com/TecnoLab/Curso-fabricacion-digital-
 
 Cada plantilla de la acreditación contiene un **QR único**. En él hemos puesto la dirección web de algún proyecto interesante, relacionado con el mundo maker, para que ellos investiguen: [Arduino](https://www.arduino.cc/), [CloneWars](http://www.reprap.org/wiki/Proyecto_Clone_Wars), [Reprap](http://www.reprap.org/wiki/Main_Page), [Dome Calculator](https://simplydifferently.org/Geodesic_Dome_Notes?page=3#2V/L2), [Github](https://github.com/), [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), [Instructables](http://www.instructables.com/), [Thingiverse](https://www.thingiverse.com/), [Youmagine](https://www.youmagine.com/)
 
-[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-9.jpg|width=400px]]
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-9.jpg)
 
 Algunos de los **diseños de los Breakers**:
 
@@ -62,8 +62,8 @@ Algunos de los **diseños de los Breakers**:
 
 Como todavía no disponemos de cortadora láser, el proceso de fabricación ha sido **manual**: Se imprimen los diseños 2D en **papel** y se pegan sobre un trozo de **cartón de 4mm**, usando el **pegamento en barra**. Se hacen un par de agujeros para pasar las **cintas** y poder colgarse la acreditación al cuello.
 
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-8.jpg|width=200px]]  | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-7.jpg|width=200px]] |
-|---|---|
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-8.jpg) | ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-7.jpg) |
+|-----|-----|
 | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-10.jpg|width=200px]] | [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Breakers-1-acreditacion-11.jpg|width=200px]] | 
 
 # Actividad 2: Bolígrafos personalizados
