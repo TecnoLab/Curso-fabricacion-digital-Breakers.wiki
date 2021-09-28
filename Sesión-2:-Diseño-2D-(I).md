@@ -30,7 +30,7 @@ Aprendizaje de la herramienta Inkscape, de forma práctica
 
 |                 |              |
 |-----------------|--------------|
-| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg|width=200px]] | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
+| ![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/sesion-1/actividad-1-acreditaciones/ordenador-inkscape.jpg) | Ordenadores con [Inkscape](https://inkscape.org/es/) instalado. Una persona por cada ordenador  |
 
 ## Guión
 
